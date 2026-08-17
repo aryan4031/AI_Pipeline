@@ -1,0 +1,6002 @@
+[
+  {
+    "raw_name": "CircuitHub",
+    "canonical_name": "CircuitHub",
+    "source_url": "https://www.ycombinator.com/companies/circuithub",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "iCracked",
+    "canonical_name": "iCracked",
+    "source_url": "https://www.ycombinator.com/companies/icracked",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "42Floors",
+    "canonical_name": "42Floors",
+    "source_url": "https://www.ycombinator.com/companies/42floors",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "PlanGrid",
+    "canonical_name": "PlanGrid",
+    "source_url": "https://www.ycombinator.com/companies/plangrid",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "WireOver",
+    "canonical_name": "WireOver",
+    "source_url": "https://www.ycombinator.com/companies/wireover",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "The Muse",
+    "canonical_name": "The Muse",
+    "source_url": "https://www.ycombinator.com/companies/the-muse",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "SendHub",
+    "canonical_name": "SendHub",
+    "source_url": "https://www.ycombinator.com/companies/sendhub",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Hipmob",
+    "canonical_name": "Hipmob",
+    "source_url": "https://www.ycombinator.com/companies/hipmob",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "MyVR",
+    "canonical_name": "MyVR",
+    "source_url": "https://www.ycombinator.com/companies/myvr",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "HireArt",
+    "canonical_name": "HireArt",
+    "source_url": "https://www.ycombinator.com/companies/hireart",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Amiato",
+    "canonical_name": "Amiato",
+    "source_url": "https://www.ycombinator.com/companies/amiato",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Medigram",
+    "canonical_name": "Medigram",
+    "source_url": "https://www.ycombinator.com/companies/medigram",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Couple",
+    "canonical_name": "Couple",
+    "source_url": "https://www.ycombinator.com/companies/couple",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "HackPad",
+    "canonical_name": "HackPad",
+    "source_url": "https://www.ycombinator.com/companies/hackpad",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Rescale",
+    "canonical_name": "Rescale",
+    "source_url": "https://www.ycombinator.com/companies/rescale",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "SlidePay",
+    "canonical_name": "SlidePay",
+    "source_url": "https://www.ycombinator.com/companies/slidepay",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Tap to Learn",
+    "canonical_name": "Tap to Learn",
+    "source_url": "https://www.ycombinator.com/companies/tap-to-learn",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Optilly/Installmonetizer",
+    "canonical_name": "Optilly/Installmonetizer",
+    "source_url": "https://www.ycombinator.com/companies/optilly-installmonetizer",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "BookSolid",
+    "canonical_name": "BookSolid",
+    "source_url": "https://www.ycombinator.com/companies/booksolid",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Gusto",
+    "canonical_name": "Gusto",
+    "source_url": "https://www.ycombinator.com/companies/gusto",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "FamilyLeaf",
+    "canonical_name": "FamilyLeaf",
+    "source_url": "https://www.ycombinator.com/companies/familyleaf",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Marft",
+    "canonical_name": "Marft",
+    "source_url": "https://www.ycombinator.com/companies/marft",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Minefold",
+    "canonical_name": "Minefold",
+    "source_url": "https://www.ycombinator.com/companies/minefold",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Zipio",
+    "canonical_name": "Zipio",
+    "source_url": "https://www.ycombinator.com/companies/zipio",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Chute",
+    "canonical_name": "Chute",
+    "source_url": "https://www.ycombinator.com/companies/chute",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Matterport",
+    "canonical_name": "Matterport",
+    "source_url": "https://www.ycombinator.com/companies/matterport",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Shoptiques",
+    "canonical_name": "Shoptiques",
+    "source_url": "https://www.ycombinator.com/companies/shoptiques",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "CleverDeck",
+    "canonical_name": "CleverDeck",
+    "source_url": "https://www.ycombinator.com/companies/cleverdeck",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Make School",
+    "canonical_name": "Make School",
+    "source_url": "https://www.ycombinator.com/companies/make-school",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Pixelapse",
+    "canonical_name": "Pixelapse",
+    "source_url": "https://www.ycombinator.com/companies/pixelapse",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Screenleap",
+    "canonical_name": "Screenleap",
+    "source_url": "https://www.ycombinator.com/companies/screenleap-inc",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Talkray (TiKL)",
+    "canonical_name": "Talkray (TiKL)",
+    "source_url": "https://www.ycombinator.com/companies/talkray-tikl",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Zillabyte",
+    "canonical_name": "Zillabyte",
+    "source_url": "https://www.ycombinator.com/companies/zillabyte",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Exec",
+    "canonical_name": "Exec",
+    "source_url": "https://www.ycombinator.com/companies/exec",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Grouper",
+    "canonical_name": "Grouper",
+    "source_url": "https://www.ycombinator.com/companies/grouper",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Amplitude",
+    "canonical_name": "Amplitude",
+    "source_url": "https://www.ycombinator.com/companies/amplitude",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "LendUp",
+    "canonical_name": "LendUp",
+    "source_url": "https://www.ycombinator.com/companies/lendup",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Tilt",
+    "canonical_name": "Tilt",
+    "source_url": "https://www.ycombinator.com/companies/tilt",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Brace",
+    "canonical_name": "Brace",
+    "source_url": "https://www.ycombinator.com/companies/brace",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Swiftype",
+    "canonical_name": "Swiftype",
+    "source_url": "https://www.ycombinator.com/companies/swiftype",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "LVL6",
+    "canonical_name": "LVL6",
+    "source_url": "https://www.ycombinator.com/companies/lvl6",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "BarSense",
+    "canonical_name": "BarSense",
+    "source_url": "https://www.ycombinator.com/companies/barsense",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "FarmLogs",
+    "canonical_name": "FarmLogs",
+    "source_url": "https://www.ycombinator.com/companies/farmlogs",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "99dresses",
+    "canonical_name": "99dresses",
+    "source_url": "https://www.ycombinator.com/companies/99dresses",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Authy",
+    "canonical_name": "Authy",
+    "source_url": "https://www.ycombinator.com/companies/authy",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Flutter",
+    "canonical_name": "Flutter",
+    "source_url": "https://www.ycombinator.com/companies/flutter",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Fond",
+    "canonical_name": "Fond",
+    "source_url": "https://www.ycombinator.com/companies/fond",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Per Vices",
+    "canonical_name": "Per Vices",
+    "source_url": "https://www.ycombinator.com/companies/per-vices",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Loom",
+    "canonical_name": "Loom",
+    "source_url": "https://www.ycombinator.com/companies/loom",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Documents.Me",
+    "canonical_name": "Documents.Me",
+    "source_url": "https://www.ycombinator.com/companies/documents-me",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Ark",
+    "canonical_name": "Ark",
+    "source_url": "https://www.ycombinator.com/companies/ark",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "SolidStage",
+    "canonical_name": "SolidStage",
+    "source_url": "https://www.ycombinator.com/companies/solidstage",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "YourMechanic",
+    "canonical_name": "YourMechanic",
+    "source_url": "https://www.ycombinator.com/companies/yourmechanic",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Priceonomics",
+    "canonical_name": "Priceonomics",
+    "source_url": "https://www.ycombinator.com/companies/priceonomics",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Sendwave",
+    "canonical_name": "Sendwave",
+    "source_url": "https://www.ycombinator.com/companies/sendwave",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Glider",
+    "canonical_name": "Glider",
+    "source_url": "https://www.ycombinator.com/companies/glider",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Medmonk",
+    "canonical_name": "Medmonk",
+    "source_url": "https://www.ycombinator.com/companies/medmonk",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Carsabi",
+    "canonical_name": "Carsabi",
+    "source_url": "https://www.ycombinator.com/companies/carsabi",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Y Combinator",
+    "canonical_name": "Y Combinator",
+    "source_url": "https://www.ycombinator.com/companies/y-combinator",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Socialcam",
+    "canonical_name": "Socialcam",
+    "source_url": "https://www.ycombinator.com/companies/socialcam",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "GiveSpark",
+    "canonical_name": "GiveSpark",
+    "source_url": "https://www.ycombinator.com/companies/givespark",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Shopular",
+    "canonical_name": "Shopular",
+    "source_url": "https://www.ycombinator.com/companies/shopular",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Picplum",
+    "canonical_name": "Picplum",
+    "source_url": "https://www.ycombinator.com/companies/picplum",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Freshplum",
+    "canonical_name": "Freshplum",
+    "source_url": "https://www.ycombinator.com/companies/freshplum",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Clutch",
+    "canonical_name": "Clutch",
+    "source_url": "https://www.ycombinator.com/companies/clutch",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Apollo",
+    "canonical_name": "Apollo",
+    "source_url": "https://www.ycombinator.com/companies/apollo",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "HackerRank",
+    "canonical_name": "HackerRank",
+    "source_url": "https://www.ycombinator.com/companies/hackerrank",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Stypi",
+    "canonical_name": "Stypi",
+    "source_url": "https://www.ycombinator.com/companies/stypi",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Genius",
+    "canonical_name": "Genius",
+    "source_url": "https://www.ycombinator.com/companies/genius",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "OneSignal",
+    "canonical_name": "OneSignal",
+    "source_url": "https://www.ycombinator.com/companies/onesignal",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Zigfu",
+    "canonical_name": "Zigfu",
+    "source_url": "https://www.ycombinator.com/companies/zigfu",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "PayDragon",
+    "canonical_name": "PayDragon",
+    "source_url": "https://www.ycombinator.com/companies/paydragon",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Aisle50",
+    "canonical_name": "Aisle50",
+    "source_url": "https://www.ycombinator.com/companies/aisle50",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Debteye",
+    "canonical_name": "Debteye",
+    "source_url": "https://www.ycombinator.com/companies/debteye",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Proxino",
+    "canonical_name": "Proxino",
+    "source_url": "https://www.ycombinator.com/companies/proxino",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Streak",
+    "canonical_name": "Streak",
+    "source_url": "https://www.ycombinator.com/companies/streak",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Science Exchange",
+    "canonical_name": "Science Exchange",
+    "source_url": "https://www.ycombinator.com/companies/science-exchange",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "PhoneSys",
+    "canonical_name": "PhoneSys",
+    "source_url": "https://www.ycombinator.com/companies/phonesys",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Quartzy",
+    "canonical_name": "Quartzy",
+    "source_url": "https://www.ycombinator.com/companies/quartzy",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Codecademy",
+    "canonical_name": "Codecademy",
+    "source_url": "https://www.ycombinator.com/companies/codecademy",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Cryptoseal",
+    "canonical_name": "Cryptoseal",
+    "source_url": "https://www.ycombinator.com/companies/cryptoseal",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Segment",
+    "canonical_name": "Segment",
+    "source_url": "https://www.ycombinator.com/companies/segment",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Citus Data",
+    "canonical_name": "Citus Data",
+    "source_url": "https://www.ycombinator.com/companies/citus-data",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "AgileMD",
+    "canonical_name": "AgileMD",
+    "source_url": "https://www.ycombinator.com/companies/agilemd",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Clerky",
+    "canonical_name": "Clerky",
+    "source_url": "https://www.ycombinator.com/companies/clerky",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Quad",
+    "canonical_name": "Quad",
+    "source_url": "https://www.ycombinator.com/companies/quad",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Dubjoy",
+    "canonical_name": "Dubjoy",
+    "source_url": "https://www.ycombinator.com/companies/dubjoy",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Zenbox",
+    "canonical_name": "Zenbox",
+    "source_url": "https://www.ycombinator.com/companies/zenbox",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Realm",
+    "canonical_name": "Realm",
+    "source_url": "https://www.ycombinator.com/companies/realm",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Firebase",
+    "canonical_name": "Firebase",
+    "source_url": "https://www.ycombinator.com/companies/firebase",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "GoCardless",
+    "canonical_name": "GoCardless",
+    "source_url": "https://www.ycombinator.com/companies/gocardless",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Pagelever",
+    "canonical_name": "Pagelever",
+    "source_url": "https://www.ycombinator.com/companies/pagelever",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "MarketBrief",
+    "canonical_name": "MarketBrief",
+    "source_url": "https://www.ycombinator.com/companies/marketbrief",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Fobo",
+    "canonical_name": "Fobo",
+    "source_url": "https://www.ycombinator.com/companies/fobo",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Sift",
+    "canonical_name": "Sift",
+    "source_url": "https://www.ycombinator.com/companies/sift",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Verbling",
+    "canonical_name": "Verbling",
+    "source_url": "https://www.ycombinator.com/companies/verbling",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Embark",
+    "canonical_name": "Embark",
+    "source_url": "https://www.ycombinator.com/companies/embark",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "LeadGenius",
+    "canonical_name": "LeadGenius",
+    "source_url": "https://www.ycombinator.com/companies/leadgenius",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Caviar",
+    "canonical_name": "Caviar",
+    "source_url": "https://www.ycombinator.com/companies/caviar",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Interstate",
+    "canonical_name": "Interstate",
+    "source_url": "https://www.ycombinator.com/companies/interstate",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Everyme",
+    "canonical_name": "Everyme",
+    "source_url": "https://www.ycombinator.com/companies/everyme",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Opez",
+    "canonical_name": "Opez",
+    "source_url": "https://www.ycombinator.com/companies/opez",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "MixRank",
+    "canonical_name": "MixRank",
+    "source_url": "https://www.ycombinator.com/companies/mixrank",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Kicksend",
+    "canonical_name": "Kicksend",
+    "source_url": "https://www.ycombinator.com/companies/kicksend",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Videopixie",
+    "canonical_name": "Videopixie",
+    "source_url": "https://www.ycombinator.com/companies/videopixie",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Vapor",
+    "canonical_name": "Vapor",
+    "source_url": "https://www.ycombinator.com/companies/vapor",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Launchpad Toys",
+    "canonical_name": "Launchpad Toys",
+    "source_url": "https://www.ycombinator.com/companies/launchpad-toys",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Imgix",
+    "canonical_name": "Imgix",
+    "source_url": "https://www.ycombinator.com/companies/imgix",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Compose",
+    "canonical_name": "Compose",
+    "source_url": "https://www.ycombinator.com/companies/compose",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "GlassMap",
+    "canonical_name": "GlassMap",
+    "source_url": "https://www.ycombinator.com/companies/glassmap",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Vidyard",
+    "canonical_name": "Vidyard",
+    "source_url": "https://www.ycombinator.com/companies/vidyard",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Leaky",
+    "canonical_name": "Leaky",
+    "source_url": "https://www.ycombinator.com/companies/leaky",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Ridejoy",
+    "canonical_name": "Ridejoy",
+    "source_url": "https://www.ycombinator.com/companies/ridejoy",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "TapEngage",
+    "canonical_name": "TapEngage",
+    "source_url": "https://www.ycombinator.com/companies/tapengage",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Snapjoy",
+    "canonical_name": "Snapjoy",
+    "source_url": "https://www.ycombinator.com/companies/snapjoy",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Perfect Audience",
+    "canonical_name": "Perfect Audience",
+    "source_url": "https://www.ycombinator.com/companies/perfect-audience",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Rentobo",
+    "canonical_name": "Rentobo",
+    "source_url": "https://www.ycombinator.com/companies/rentobo",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Draft",
+    "canonical_name": "Draft",
+    "source_url": "https://www.ycombinator.com/companies/draft",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Parse",
+    "canonical_name": "Parse",
+    "source_url": "https://www.ycombinator.com/companies/parse",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Zeus",
+    "canonical_name": "Zeus",
+    "source_url": "https://www.ycombinator.com/companies/zeus",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Userfox",
+    "canonical_name": "Userfox",
+    "source_url": "https://www.ycombinator.com/companies/userfox",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Automatic",
+    "canonical_name": "Automatic",
+    "source_url": "https://www.ycombinator.com/companies/automatic",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Hungry Labs",
+    "canonical_name": "Hungry Labs",
+    "source_url": "https://www.ycombinator.com/companies/hungry-labs",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Inporia",
+    "canonical_name": "Inporia",
+    "source_url": "https://www.ycombinator.com/companies/inporia",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Upverter",
+    "canonical_name": "Upverter",
+    "source_url": "https://www.ycombinator.com/companies/upverter",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "SingleStore",
+    "canonical_name": "SingleStore",
+    "source_url": "https://www.ycombinator.com/companies/singlestore",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Beetailer",
+    "canonical_name": "Beetailer",
+    "source_url": "https://www.ycombinator.com/companies/beetailer",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "TellFi",
+    "canonical_name": "TellFi",
+    "source_url": "https://www.ycombinator.com/companies/tellfi",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Assembled",
+    "canonical_name": "Assembled",
+    "source_url": "https://www.ycombinator.com/companies/assembled",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Talkable",
+    "canonical_name": "Talkable",
+    "source_url": "https://www.ycombinator.com/companies/talkable",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "FitFu",
+    "canonical_name": "FitFu",
+    "source_url": "https://www.ycombinator.com/companies/fitfu",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "AppHarbor",
+    "canonical_name": "AppHarbor",
+    "source_url": "https://www.ycombinator.com/companies/appharbor",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Tumult",
+    "canonical_name": "Tumult",
+    "source_url": "https://www.ycombinator.com/companies/tumult",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Earbits",
+    "canonical_name": "Earbits",
+    "source_url": "https://www.ycombinator.com/companies/earbits",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Acunote",
+    "canonical_name": "Acunote",
+    "source_url": "https://www.ycombinator.com/companies/acunote",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Sendoid",
+    "canonical_name": "Sendoid",
+    "source_url": "https://www.ycombinator.com/companies/sendoid",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "HelloSign",
+    "canonical_name": "HelloSign",
+    "source_url": "https://www.ycombinator.com/companies/hellosign",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Instapainting",
+    "canonical_name": "Instapainting",
+    "source_url": "https://www.ycombinator.com/companies/instapainting",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "You Got Listings",
+    "canonical_name": "You Got Listings",
+    "source_url": "https://www.ycombinator.com/companies/you-got-listings-inc",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Hotspots",
+    "canonical_name": "Hotspots",
+    "source_url": "https://www.ycombinator.com/companies/hotspots",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Tremendous",
+    "canonical_name": "Tremendous",
+    "source_url": "https://www.ycombinator.com/companies/tremendous",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Custora",
+    "canonical_name": "Custora",
+    "source_url": "https://www.ycombinator.com/companies/custora",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Comprehend",
+    "canonical_name": "Comprehend",
+    "source_url": "https://www.ycombinator.com/companies/comprehend",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Humble Bundle",
+    "canonical_name": "Humble Bundle",
+    "source_url": "https://www.ycombinator.com/companies/humble-bundle",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Pebble",
+    "canonical_name": "Pebble",
+    "source_url": "https://www.ycombinator.com/companies/pebble",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Hyperink",
+    "canonical_name": "Hyperink",
+    "source_url": "https://www.ycombinator.com/companies/hyperink",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Insight Data Science",
+    "canonical_name": "Insight Data Science",
+    "source_url": "https://www.ycombinator.com/companies/insight-data-science",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Convore",
+    "canonical_name": "Convore",
+    "source_url": "https://www.ycombinator.com/companies/convore",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Flotype",
+    "canonical_name": "Flotype",
+    "source_url": "https://www.ycombinator.com/companies/flotype",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Fivestars",
+    "canonical_name": "Fivestars",
+    "source_url": "https://www.ycombinator.com/companies/fivestars",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Apportable",
+    "canonical_name": "Apportable",
+    "source_url": "https://www.ycombinator.com/companies/apportable",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Close",
+    "canonical_name": "Close",
+    "source_url": "https://www.ycombinator.com/companies/close",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Balanced",
+    "canonical_name": "Balanced",
+    "source_url": "https://www.ycombinator.com/companies/balanced",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Mailgun",
+    "canonical_name": "Mailgun",
+    "source_url": "https://www.ycombinator.com/companies/mailgun",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Tutorspree",
+    "canonical_name": "Tutorspree",
+    "source_url": "https://www.ycombinator.com/companies/tutorspree",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Mino Games",
+    "canonical_name": "Mino Games",
+    "source_url": "https://www.ycombinator.com/companies/mino-games",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Lanyrd",
+    "canonical_name": "Lanyrd",
+    "source_url": "https://www.ycombinator.com/companies/lanyrd",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "TrustEgg",
+    "canonical_name": "TrustEgg",
+    "source_url": "https://www.ycombinator.com/companies/trustegg",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Siasto",
+    "canonical_name": "Siasto",
+    "source_url": "https://www.ycombinator.com/companies/siasto",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "GOAT Group",
+    "canonical_name": "GOAT Group",
+    "source_url": "https://www.ycombinator.com/companies/goat-group",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "OrderAhead",
+    "canonical_name": "OrderAhead",
+    "source_url": "https://www.ycombinator.com/companies/orderahead",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "DrChrono",
+    "canonical_name": "DrChrono",
+    "source_url": "https://www.ycombinator.com/companies/drchrono",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Zerocater",
+    "canonical_name": "Zerocater",
+    "source_url": "https://www.ycombinator.com/companies/zerocater",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Storyworth",
+    "canonical_name": "Storyworth",
+    "source_url": "https://www.ycombinator.com/companies/storyworth",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "TalkBin",
+    "canonical_name": "TalkBin",
+    "source_url": "https://www.ycombinator.com/companies/talkbin",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Venuetastic",
+    "canonical_name": "Venuetastic",
+    "source_url": "https://www.ycombinator.com/companies/venuetastic",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "SimplyListed",
+    "canonical_name": "SimplyListed",
+    "source_url": "https://www.ycombinator.com/companies/simplylisted",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Chartio",
+    "canonical_name": "Chartio",
+    "source_url": "https://www.ycombinator.com/companies/chartio",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Presto",
+    "canonical_name": "Presto",
+    "source_url": "https://www.ycombinator.com/companies/presto",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Hipmunk",
+    "canonical_name": "Hipmunk",
+    "source_url": "https://www.ycombinator.com/companies/hipmunk",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Teevox",
+    "canonical_name": "Teevox",
+    "source_url": "https://www.ycombinator.com/companies/teevox",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Rapportive",
+    "canonical_name": "Rapportive",
+    "source_url": "https://www.ycombinator.com/companies/rapportive",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Recurse Center",
+    "canonical_name": "Recurse Center",
+    "source_url": "https://www.ycombinator.com/companies/recurse-center",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Simperium",
+    "canonical_name": "Simperium",
+    "source_url": "https://www.ycombinator.com/companies/simperium",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "AeroFS",
+    "canonical_name": "AeroFS",
+    "source_url": "https://www.ycombinator.com/companies/aerofs",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Chirply",
+    "canonical_name": "Chirply",
+    "source_url": "https://www.ycombinator.com/companies/chirply",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Habit Labs",
+    "canonical_name": "Habit Labs",
+    "source_url": "https://www.ycombinator.com/companies/habit-labs",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "PadMapper",
+    "canonical_name": "PadMapper",
+    "source_url": "https://www.ycombinator.com/companies/padmapper",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "DemandSphere",
+    "canonical_name": "DemandSphere",
+    "source_url": "https://www.ycombinator.com/companies/demandsphere",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "AnyList",
+    "canonical_name": "AnyList",
+    "source_url": "https://www.ycombinator.com/companies/anylist",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Brushes",
+    "canonical_name": "Brushes",
+    "source_url": "https://www.ycombinator.com/companies/brushes",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Gantto",
+    "canonical_name": "Gantto",
+    "source_url": "https://www.ycombinator.com/companies/gantto",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Homejoy",
+    "canonical_name": "Homejoy",
+    "source_url": "https://www.ycombinator.com/companies/homejoy",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "1000Memories",
+    "canonical_name": "1000Memories",
+    "source_url": "https://www.ycombinator.com/companies/1000memories",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "GazeHawk",
+    "canonical_name": "GazeHawk",
+    "source_url": "https://www.ycombinator.com/companies/gazehawk",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Leftronic",
+    "canonical_name": "Leftronic",
+    "source_url": "https://www.ycombinator.com/companies/leftronic",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Upbeat",
+    "canonical_name": "Upbeat",
+    "source_url": "https://www.ycombinator.com/companies/upbeat",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Opzi",
+    "canonical_name": "Opzi",
+    "source_url": "https://www.ycombinator.com/companies/opzi",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "FutureAdvisor",
+    "canonical_name": "FutureAdvisor",
+    "source_url": "https://www.ycombinator.com/companies/futureadvisor",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Docker",
+    "canonical_name": "Docker",
+    "source_url": "https://www.ycombinator.com/companies/docker",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Post.fm",
+    "canonical_name": "Post.fm",
+    "source_url": "https://www.ycombinator.com/companies/post-fm",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "inDinero",
+    "canonical_name": "inDinero",
+    "source_url": "https://www.ycombinator.com/companies/indinero",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "WorkFlowy",
+    "canonical_name": "WorkFlowy",
+    "source_url": "https://www.ycombinator.com/companies/workflowy",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "PagerDuty",
+    "canonical_name": "PagerDuty",
+    "source_url": "https://www.ycombinator.com/companies/pagerduty",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Ready For Zero",
+    "canonical_name": "Ready For Zero",
+    "source_url": "https://www.ycombinator.com/companies/ready-for-zero",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "MessageParty",
+    "canonical_name": "MessageParty",
+    "source_url": "https://www.ycombinator.com/companies/messageparty",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Fanvibe",
+    "canonical_name": "Fanvibe",
+    "source_url": "https://www.ycombinator.com/companies/fanvibe",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Fridge",
+    "canonical_name": "Fridge",
+    "source_url": "https://www.ycombinator.com/companies/fridge",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Tapzilla",
+    "canonical_name": "Tapzilla",
+    "source_url": "https://www.ycombinator.com/companies/tapzilla",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Whereoscope",
+    "canonical_name": "Whereoscope",
+    "source_url": "https://www.ycombinator.com/companies/whereoscope",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "AdGrok",
+    "canonical_name": "AdGrok",
+    "source_url": "https://www.ycombinator.com/companies/adgrok",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Pribbit",
+    "canonical_name": "Pribbit",
+    "source_url": "https://www.ycombinator.com/companies/pribbit",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Koduco",
+    "canonical_name": "Koduco",
+    "source_url": "https://www.ycombinator.com/companies/koduco",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Mertado",
+    "canonical_name": "Mertado",
+    "source_url": "https://www.ycombinator.com/companies/mertado",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "500Friends",
+    "canonical_name": "500Friends",
+    "source_url": "https://www.ycombinator.com/companies/500friends",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "All Screen",
+    "canonical_name": "All Screen",
+    "source_url": "https://www.ycombinator.com/companies/all-screen",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Crocodoc",
+    "canonical_name": "Crocodoc",
+    "source_url": "https://www.ycombinator.com/companies/crocodoc",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Bitplay",
+    "canonical_name": "Bitplay",
+    "source_url": "https://www.ycombinator.com/companies/bitplay",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Fabricly",
+    "canonical_name": "Fabricly",
+    "source_url": "https://www.ycombinator.com/companies/fabricly",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Embedly",
+    "canonical_name": "Embedly",
+    "source_url": "https://www.ycombinator.com/companies/embedly",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Creative Market",
+    "canonical_name": "Creative Market",
+    "source_url": "https://www.ycombinator.com/companies/creative-market",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Nowmov",
+    "canonical_name": "Nowmov",
+    "source_url": "https://www.ycombinator.com/companies/nowmov",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Optimizely",
+    "canonical_name": "Optimizely",
+    "source_url": "https://www.ycombinator.com/companies/optimizely",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "LaunchHear",
+    "canonical_name": "LaunchHear",
+    "source_url": "https://www.ycombinator.com/companies/launchhear",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Zencoder",
+    "canonical_name": "Zencoder",
+    "source_url": "https://www.ycombinator.com/companies/zencoder",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Cue",
+    "canonical_name": "Cue",
+    "source_url": "https://www.ycombinator.com/companies/cue",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Answerly",
+    "canonical_name": "Answerly",
+    "source_url": "https://www.ycombinator.com/companies/answerly",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "OwnLocal",
+    "canonical_name": "OwnLocal",
+    "source_url": "https://www.ycombinator.com/companies/ownlocal",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Zenedy",
+    "canonical_name": "Zenedy",
+    "source_url": "https://www.ycombinator.com/companies/zenedy",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Gamador",
+    "canonical_name": "Gamador",
+    "source_url": "https://www.ycombinator.com/companies/gamador",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Fithub",
+    "canonical_name": "Fithub",
+    "source_url": "https://www.ycombinator.com/companies/fithub",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Cardpool",
+    "canonical_name": "Cardpool",
+    "source_url": "https://www.ycombinator.com/companies/cardpool",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Movity",
+    "canonical_name": "Movity",
+    "source_url": "https://www.ycombinator.com/companies/movity",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Etacts",
+    "canonical_name": "Etacts",
+    "source_url": "https://www.ycombinator.com/companies/etacts",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Data Marketplace",
+    "canonical_name": "Data Marketplace",
+    "source_url": "https://www.ycombinator.com/companies/data-marketplace",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Newslabs",
+    "canonical_name": "Newslabs",
+    "source_url": "https://www.ycombinator.com/companies/newslabs",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Newcope",
+    "canonical_name": "Newcope",
+    "source_url": "https://www.ycombinator.com/companies/newcope",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Infoharmoni",
+    "canonical_name": "Infoharmoni",
+    "source_url": "https://www.ycombinator.com/companies/infoharmoni",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Notifo",
+    "canonical_name": "Notifo",
+    "source_url": "https://www.ycombinator.com/companies/notifo",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Listia",
+    "canonical_name": "Listia",
+    "source_url": "https://www.ycombinator.com/companies/listia",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Stripe",
+    "canonical_name": "Stripe",
+    "source_url": "https://www.ycombinator.com/companies/stripe",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "HighlightCam",
+    "canonical_name": "HighlightCam",
+    "source_url": "https://www.ycombinator.com/companies/highlightcam",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "DailyBooth",
+    "canonical_name": "DailyBooth",
+    "source_url": "https://www.ycombinator.com/companies/dailybooth",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Bump",
+    "canonical_name": "Bump",
+    "source_url": "https://www.ycombinator.com/companies/bump",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "WePay",
+    "canonical_name": "WePay",
+    "source_url": "https://www.ycombinator.com/companies/wepay",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Directed Edge",
+    "canonical_name": "Directed Edge",
+    "source_url": "https://www.ycombinator.com/companies/directed-edge",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "RethinkDB",
+    "canonical_name": "RethinkDB",
+    "source_url": "https://www.ycombinator.com/companies/rethinkdb",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Jobspice",
+    "canonical_name": "Jobspice",
+    "source_url": "https://www.ycombinator.com/companies/jobspice",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Mixpanel",
+    "canonical_name": "Mixpanel",
+    "source_url": "https://www.ycombinator.com/companies/mixpanel",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Olark",
+    "canonical_name": "Olark",
+    "source_url": "https://www.ycombinator.com/companies/olark",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Lockitron",
+    "canonical_name": "Lockitron",
+    "source_url": "https://www.ycombinator.com/companies/lockitron",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "CarWoo",
+    "canonical_name": "CarWoo",
+    "source_url": "https://www.ycombinator.com/companies/carwoo",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Tuxebo",
+    "canonical_name": "Tuxebo",
+    "source_url": "https://www.ycombinator.com/companies/tuxebo",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Fanchatter",
+    "canonical_name": "Fanchatter",
+    "source_url": "https://www.ycombinator.com/companies/fanchatter",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Plurchase",
+    "canonical_name": "Plurchase",
+    "source_url": "https://www.ycombinator.com/companies/plurchase",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "GraffitiGeo",
+    "canonical_name": "GraffitiGeo",
+    "source_url": "https://www.ycombinator.com/companies/graffitigeo",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Flightcaster",
+    "canonical_name": "Flightcaster",
+    "source_url": "https://www.ycombinator.com/companies/flightcaster",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "NudgePad",
+    "canonical_name": "NudgePad",
+    "source_url": "https://www.ycombinator.com/companies/nudgepad",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "RentHop",
+    "canonical_name": "RentHop",
+    "source_url": "https://www.ycombinator.com/companies/renthop",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Lingt",
+    "canonical_name": "Lingt",
+    "source_url": "https://www.ycombinator.com/companies/lingt",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "RoboHR",
+    "canonical_name": "RoboHR",
+    "source_url": "https://www.ycombinator.com/companies/robohr",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "AdThrow",
+    "canonical_name": "AdThrow",
+    "source_url": "https://www.ycombinator.com/companies/adthrow",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Stackq",
+    "canonical_name": "Stackq",
+    "source_url": "https://www.ycombinator.com/companies/stackq",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Wakemate",
+    "canonical_name": "Wakemate",
+    "source_url": "https://www.ycombinator.com/companies/wakemate",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Instantq",
+    "canonical_name": "Instantq",
+    "source_url": "https://www.ycombinator.com/companies/instantq",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Recurious",
+    "canonical_name": "Recurious",
+    "source_url": "https://www.ycombinator.com/companies/recurious",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Skysheet",
+    "canonical_name": "Skysheet",
+    "source_url": "https://www.ycombinator.com/companies/skysheet",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Heyzap",
+    "canonical_name": "Heyzap",
+    "source_url": "https://www.ycombinator.com/companies/heyzap",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Wattvision",
+    "canonical_name": "Wattvision",
+    "source_url": "https://www.ycombinator.com/companies/wattvision",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Foodoro",
+    "canonical_name": "Foodoro",
+    "source_url": "https://www.ycombinator.com/companies/foodoro",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Volantio",
+    "canonical_name": "Volantio",
+    "source_url": "https://www.ycombinator.com/companies/volantio",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Airbnb",
+    "canonical_name": "Airbnb",
+    "source_url": "https://www.ycombinator.com/companies/airbnb",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Divvyshot",
+    "canonical_name": "Divvyshot",
+    "source_url": "https://www.ycombinator.com/companies/divvyshot",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "reMail",
+    "canonical_name": "reMail",
+    "source_url": "https://www.ycombinator.com/companies/remail",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Echodio",
+    "canonical_name": "Echodio",
+    "source_url": "https://www.ycombinator.com/companies/echodio",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Cloudkick",
+    "canonical_name": "Cloudkick",
+    "source_url": "https://www.ycombinator.com/companies/cloudkick",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Spaces Life",
+    "canonical_name": "Spaces Life",
+    "source_url": "https://www.ycombinator.com/companies/spaces-life",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Picurio",
+    "canonical_name": "Picurio",
+    "source_url": "https://www.ycombinator.com/companies/picurio",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Nambii",
+    "canonical_name": "Nambii",
+    "source_url": "https://www.ycombinator.com/companies/nambii",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Voxli",
+    "canonical_name": "Voxli",
+    "source_url": "https://www.ycombinator.com/companies/voxli",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "PetaSales",
+    "canonical_name": "PetaSales",
+    "source_url": "https://www.ycombinator.com/companies/petasales",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Posterous",
+    "canonical_name": "Posterous",
+    "source_url": "https://www.ycombinator.com/companies/posterous",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Poll Everywhere",
+    "canonical_name": "Poll Everywhere",
+    "source_url": "https://www.ycombinator.com/companies/poll-everywhere",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "OhLife",
+    "canonical_name": "OhLife",
+    "source_url": "https://www.ycombinator.com/companies/ohlife",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Cloudant",
+    "canonical_name": "Cloudant",
+    "source_url": "https://www.ycombinator.com/companies/cloudant",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Job Alchemist",
+    "canonical_name": "Job Alchemist",
+    "source_url": "https://www.ycombinator.com/companies/job-alchemist",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Frogmetrics",
+    "canonical_name": "Frogmetrics",
+    "source_url": "https://www.ycombinator.com/companies/frogmetrics",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Anyvite",
+    "canonical_name": "Anyvite",
+    "source_url": "https://www.ycombinator.com/companies/anyvite",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "CO2Stats",
+    "canonical_name": "CO2Stats",
+    "source_url": "https://www.ycombinator.com/companies/co2stats",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "JustSpotted",
+    "canonical_name": "JustSpotted",
+    "source_url": "https://www.ycombinator.com/companies/justspotted",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Picwing",
+    "canonical_name": "Picwing",
+    "source_url": "https://www.ycombinator.com/companies/picwing",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "BackType",
+    "canonical_name": "BackType",
+    "source_url": "https://www.ycombinator.com/companies/backtype",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Precognate",
+    "canonical_name": "Precognate",
+    "source_url": "https://www.ycombinator.com/companies/precognate",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Youlicit",
+    "canonical_name": "Youlicit",
+    "source_url": "https://www.ycombinator.com/companies/youlicit",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Team Apart",
+    "canonical_name": "Team Apart",
+    "source_url": "https://www.ycombinator.com/companies/team-apart",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Claimspotting",
+    "canonical_name": "Claimspotting",
+    "source_url": "https://www.ycombinator.com/companies/claimspotting",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Ticket Stumbler",
+    "canonical_name": "Ticket Stumbler",
+    "source_url": "https://www.ycombinator.com/companies/ticket-stumbler",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Snipd",
+    "canonical_name": "Snipd",
+    "source_url": "https://www.ycombinator.com/companies/snipd",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Popcuts",
+    "canonical_name": "Popcuts",
+    "source_url": "https://www.ycombinator.com/companies/popcuts",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "People & Pages",
+    "canonical_name": "People & Pages",
+    "source_url": "https://www.ycombinator.com/companies/people-and-pages",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "PlayReader",
+    "canonical_name": "PlayReader",
+    "source_url": "https://www.ycombinator.com/companies/playreader",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Treehouse",
+    "canonical_name": "Treehouse",
+    "source_url": "https://www.ycombinator.com/companies/treehouse",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Slinkset",
+    "canonical_name": "Slinkset",
+    "source_url": "https://www.ycombinator.com/companies/slinkset",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Trigger",
+    "canonical_name": "Trigger",
+    "source_url": "https://www.ycombinator.com/companies/trigger",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "RescueTime",
+    "canonical_name": "RescueTime",
+    "source_url": "https://www.ycombinator.com/companies/rescuetime",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "A Thinking Ape",
+    "canonical_name": "A Thinking Ape",
+    "source_url": "https://www.ycombinator.com/companies/a-thinking-ape",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Ninite",
+    "canonical_name": "Ninite",
+    "source_url": "https://www.ycombinator.com/companies/ninite",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Machine Zone",
+    "canonical_name": "Machine Zone",
+    "source_url": "https://www.ycombinator.com/companies/machine-zone",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "MightyQuiz",
+    "canonical_name": "MightyQuiz",
+    "source_url": "https://www.ycombinator.com/companies/mightyquiz",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "FathomDB",
+    "canonical_name": "FathomDB",
+    "source_url": "https://www.ycombinator.com/companies/fathomdb",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Omnisio",
+    "canonical_name": "Omnisio",
+    "source_url": "https://www.ycombinator.com/companies/omnisio",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Heroku",
+    "canonical_name": "Heroku",
+    "source_url": "https://www.ycombinator.com/companies/heroku",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "280 North",
+    "canonical_name": "280 North",
+    "source_url": "https://www.ycombinator.com/companies/280-north",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Wundrbar",
+    "canonical_name": "Wundrbar",
+    "source_url": "https://www.ycombinator.com/companies/wundrbar",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Socialbrowse",
+    "canonical_name": "Socialbrowse",
+    "source_url": "https://www.ycombinator.com/companies/socialbrowse",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Mixwit",
+    "canonical_name": "Mixwit",
+    "source_url": "https://www.ycombinator.com/companies/mixwit",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Tipjoy",
+    "canonical_name": "Tipjoy",
+    "source_url": "https://www.ycombinator.com/companies/tipjoy",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Kirkland North",
+    "canonical_name": "Kirkland North",
+    "source_url": "https://www.ycombinator.com/companies/kirkland-north",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Deluux",
+    "canonical_name": "Deluux",
+    "source_url": "https://www.ycombinator.com/companies/deluux",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "YumDots",
+    "canonical_name": "YumDots",
+    "source_url": "https://www.ycombinator.com/companies/yumdots",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Snaptalent",
+    "canonical_name": "Snaptalent",
+    "source_url": "https://www.ycombinator.com/companies/snaptalent",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Insoshi",
+    "canonical_name": "Insoshi",
+    "source_url": "https://www.ycombinator.com/companies/insoshi",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Joberator",
+    "canonical_name": "Joberator",
+    "source_url": "https://www.ycombinator.com/companies/joberator",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "BitSample",
+    "canonical_name": "BitSample",
+    "source_url": "https://www.ycombinator.com/companies/bitsample",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Songkick",
+    "canonical_name": "Songkick",
+    "source_url": "https://www.ycombinator.com/companies/songkick",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Dropbox",
+    "canonical_name": "Dropbox",
+    "source_url": "https://www.ycombinator.com/companies/dropbox",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Blue Frog Gaming",
+    "canonical_name": "Blue Frog Gaming",
+    "source_url": "https://www.ycombinator.com/companies/blue-frog-gaming",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Disqus",
+    "canonical_name": "Disqus",
+    "source_url": "https://www.ycombinator.com/companies/disqus",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Bountii",
+    "canonical_name": "Bountii",
+    "source_url": "https://www.ycombinator.com/companies/bountii",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Hello Chair",
+    "canonical_name": "Hello Chair",
+    "source_url": "https://www.ycombinator.com/companies/hello-chair",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "iJigg/Top440",
+    "canonical_name": "iJigg/Top440",
+    "source_url": "https://www.ycombinator.com/companies/ijigg-top440",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Splashup",
+    "canonical_name": "Splashup",
+    "source_url": "https://www.ycombinator.com/companies/splashup",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "ContestMachine",
+    "canonical_name": "ContestMachine",
+    "source_url": "https://www.ycombinator.com/companies/contestmachine",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "ZumoDrive",
+    "canonical_name": "ZumoDrive",
+    "source_url": "https://www.ycombinator.com/companies/zumodrive",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "SocialPicks",
+    "canonical_name": "SocialPicks",
+    "source_url": "https://www.ycombinator.com/companies/socialpicks",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Clickpass",
+    "canonical_name": "Clickpass",
+    "source_url": "https://www.ycombinator.com/companies/clickpass",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Appjet",
+    "canonical_name": "Appjet",
+    "source_url": "https://www.ycombinator.com/companies/appjet",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Anywhere.FM",
+    "canonical_name": "Anywhere.FM",
+    "source_url": "https://www.ycombinator.com/companies/anywhere-fm",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Reble",
+    "canonical_name": "Reble",
+    "source_url": "https://www.ycombinator.com/companies/reble",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Meetyu",
+    "canonical_name": "Meetyu",
+    "source_url": "https://www.ycombinator.com/companies/meetyu",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Fuzzwich",
+    "canonical_name": "Fuzzwich",
+    "source_url": "https://www.ycombinator.com/companies/fuzzwich",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Eivod",
+    "canonical_name": "Eivod",
+    "source_url": "https://www.ycombinator.com/companies/eivod",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Biographicon",
+    "canonical_name": "Biographicon",
+    "source_url": "https://www.ycombinator.com/companies/biographicon",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Virtualmin",
+    "canonical_name": "Virtualmin",
+    "source_url": "https://www.ycombinator.com/companies/virtualmin",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Weebly",
+    "canonical_name": "Weebly",
+    "source_url": "https://www.ycombinator.com/companies/weebly",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Tsumobi",
+    "canonical_name": "Tsumobi",
+    "source_url": "https://www.ycombinator.com/companies/tsumobi",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Octopart",
+    "canonical_name": "Octopart",
+    "source_url": "https://www.ycombinator.com/companies/octopart",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Buxfer",
+    "canonical_name": "Buxfer",
+    "source_url": "https://www.ycombinator.com/companies/buxfer",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Zenter",
+    "canonical_name": "Zenter",
+    "source_url": "https://www.ycombinator.com/companies/zenter",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Auctomatic",
+    "canonical_name": "Auctomatic",
+    "source_url": "https://www.ycombinator.com/companies/auctomatic",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "WriteWith",
+    "canonical_name": "WriteWith",
+    "source_url": "https://www.ycombinator.com/companies/writewith",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Whitenoise",
+    "canonical_name": "Whitenoise",
+    "source_url": "https://www.ycombinator.com/companies/whitenoise",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "View3",
+    "canonical_name": "View3",
+    "source_url": "https://www.ycombinator.com/companies/view3",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Socialmoth",
+    "canonical_name": "Socialmoth",
+    "source_url": "https://www.ycombinator.com/companies/socialmoth",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Heysan",
+    "canonical_name": "Heysan",
+    "source_url": "https://www.ycombinator.com/companies/heysan",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Xobni",
+    "canonical_name": "Xobni",
+    "source_url": "https://www.ycombinator.com/companies/xobni",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Scribd",
+    "canonical_name": "Scribd",
+    "source_url": "https://www.ycombinator.com/companies/scribd",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "OMGPop",
+    "canonical_name": "OMGPop",
+    "source_url": "https://www.ycombinator.com/companies/omgpop",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Jamglue",
+    "canonical_name": "Jamglue",
+    "source_url": "https://www.ycombinator.com/companies/jamglue",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Thinkature",
+    "canonical_name": "Thinkature",
+    "source_url": "https://www.ycombinator.com/companies/thinkature",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Talkito",
+    "canonical_name": "Talkito",
+    "source_url": "https://www.ycombinator.com/companies/talkito",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Shoutfit",
+    "canonical_name": "Shoutfit",
+    "source_url": "https://www.ycombinator.com/companies/shoutfit",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Pollground",
+    "canonical_name": "Pollground",
+    "source_url": "https://www.ycombinator.com/companies/pollground",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Zanbazaar",
+    "canonical_name": "Zanbazaar",
+    "source_url": "https://www.ycombinator.com/companies/zanbazaar",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Likebetter",
+    "canonical_name": "Likebetter",
+    "source_url": "https://www.ycombinator.com/companies/likebetter",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Jumpchat",
+    "canonical_name": "Jumpchat",
+    "source_url": "https://www.ycombinator.com/companies/jumpchat",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Inkling",
+    "canonical_name": "Inkling",
+    "source_url": "https://www.ycombinator.com/companies/inkling",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Clustrix",
+    "canonical_name": "Clustrix",
+    "source_url": "https://www.ycombinator.com/companies/clustrix",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Snipshot",
+    "canonical_name": "Snipshot",
+    "source_url": "https://www.ycombinator.com/companies/snipshot",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Project Wedding",
+    "canonical_name": "Project Wedding",
+    "source_url": "https://www.ycombinator.com/companies/project-wedding",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Wufoo",
+    "canonical_name": "Wufoo",
+    "source_url": "https://www.ycombinator.com/companies/wufoo",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Flagr",
+    "canonical_name": "Flagr",
+    "source_url": "https://www.ycombinator.com/companies/flagr",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Audiobeta",
+    "canonical_name": "Audiobeta",
+    "source_url": "https://www.ycombinator.com/companies/audiobeta",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Loopt",
+    "canonical_name": "Loopt",
+    "source_url": "https://www.ycombinator.com/companies/loopt",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "TextPayMe",
+    "canonical_name": "TextPayMe",
+    "source_url": "https://www.ycombinator.com/companies/textpayme",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Clickfacts",
+    "canonical_name": "Clickfacts",
+    "source_url": "https://www.ycombinator.com/companies/clickfacts",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Simmery",
+    "canonical_name": "Simmery",
+    "source_url": "https://www.ycombinator.com/companies/simmery",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Memamp",
+    "canonical_name": "Memamp",
+    "source_url": "https://www.ycombinator.com/companies/memamp",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Kiko",
+    "canonical_name": "Kiko",
+    "source_url": "https://www.ycombinator.com/companies/kiko",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Reddit",
+    "canonical_name": "Reddit",
+    "source_url": "https://www.ycombinator.com/companies/reddit",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Infogami",
+    "canonical_name": "Infogami",
+    "source_url": "https://www.ycombinator.com/companies/infogami",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Mixed Media Labs",
+    "canonical_name": "Mixed Media Labs",
+    "source_url": "https://www.ycombinator.com/companies/mixed-media-labs",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Twitch",
+    "canonical_name": "Twitch",
+    "source_url": "https://www.ycombinator.com/companies/twitch",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Parakey",
+    "canonical_name": "Parakey",
+    "source_url": "https://www.ycombinator.com/companies/parakey",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "TomoGuides",
+    "canonical_name": "TomoGuides",
+    "source_url": "https://www.ycombinator.com/companies/tomoguides",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Pixate",
+    "canonical_name": "Pixate",
+    "source_url": "https://www.ycombinator.com/companies/pixate",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Knowmia",
+    "canonical_name": "Knowmia",
+    "source_url": "https://www.ycombinator.com/companies/knowmia",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Boosted",
+    "canonical_name": "Boosted",
+    "source_url": "https://www.ycombinator.com/companies/boosted",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "ZeroMailer",
+    "canonical_name": "ZeroMailer",
+    "source_url": "https://www.ycombinator.com/companies/zeromailer",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Canopy Labs",
+    "canonical_name": "Canopy Labs",
+    "source_url": "https://www.ycombinator.com/companies/canopy-labs",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "LeanMarket",
+    "canonical_name": "LeanMarket",
+    "source_url": "https://www.ycombinator.com/companies/leanmarket",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Kamcord",
+    "canonical_name": "Kamcord",
+    "source_url": "https://www.ycombinator.com/companies/kamcord",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Statwing",
+    "canonical_name": "Statwing",
+    "source_url": "https://www.ycombinator.com/companies/statwing",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Rainforest",
+    "canonical_name": "Rainforest",
+    "source_url": "https://www.ycombinator.com/companies/rainforest",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Imgfave",
+    "canonical_name": "Imgfave",
+    "source_url": "https://www.ycombinator.com/companies/imgfave",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Fullstack Academy",
+    "canonical_name": "Fullstack Academy",
+    "source_url": "https://www.ycombinator.com/companies/fullstack-academy",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "OmniVirt",
+    "canonical_name": "OmniVirt",
+    "source_url": "https://www.ycombinator.com/companies/omnivirt",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Arc",
+    "canonical_name": "Arc",
+    "source_url": "https://www.ycombinator.com/companies/arc",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Streem",
+    "canonical_name": "Streem",
+    "source_url": "https://www.ycombinator.com/companies/streem",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Mth Sense",
+    "canonical_name": "Mth Sense",
+    "source_url": "https://www.ycombinator.com/companies/mth-sense",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Human Dx",
+    "canonical_name": "Human Dx",
+    "source_url": "https://www.ycombinator.com/companies/human-dx",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Testmunk",
+    "canonical_name": "Testmunk",
+    "source_url": "https://www.ycombinator.com/companies/testmunk",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "HealthSherpa",
+    "canonical_name": "HealthSherpa",
+    "source_url": "https://www.ycombinator.com/companies/healthsherpa",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Framebase",
+    "canonical_name": "Framebase",
+    "source_url": "https://www.ycombinator.com/companies/framebase",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Mattermost",
+    "canonical_name": "Mattermost",
+    "source_url": "https://www.ycombinator.com/companies/mattermost",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Airshared",
+    "canonical_name": "Airshared",
+    "source_url": "https://www.ycombinator.com/companies/airshared",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Zentail",
+    "canonical_name": "Zentail",
+    "source_url": "https://www.ycombinator.com/companies/zentail",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Soylent",
+    "canonical_name": "Soylent",
+    "source_url": "https://www.ycombinator.com/companies/soylent",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "DataNitro",
+    "canonical_name": "DataNitro",
+    "source_url": "https://www.ycombinator.com/companies/datanitro",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Clever",
+    "canonical_name": "Clever",
+    "source_url": "https://www.ycombinator.com/companies/clever",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Vayable",
+    "canonical_name": "Vayable",
+    "source_url": "https://www.ycombinator.com/companies/vayable",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "SmartAsset",
+    "canonical_name": "SmartAsset",
+    "source_url": "https://www.ycombinator.com/companies/smartasset",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "FundersClub",
+    "canonical_name": "FundersClub",
+    "source_url": "https://www.ycombinator.com/companies/fundersclub",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Grid",
+    "canonical_name": "Grid",
+    "source_url": "https://www.ycombinator.com/companies/binary-thumb",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Eligible",
+    "canonical_name": "Eligible",
+    "source_url": "https://www.ycombinator.com/companies/eligible",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Crohnology (by Healthy Labs)",
+    "canonical_name": "Crohnology (by Healthy Labs)",
+    "source_url": "https://www.ycombinator.com/companies/crohnology-by-healthy-labs",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "BrainTripping",
+    "canonical_name": "BrainTripping",
+    "source_url": "https://www.ycombinator.com/companies/braintripping",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Markupwand",
+    "canonical_name": "Markupwand",
+    "source_url": "https://www.ycombinator.com/companies/markupwand",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Hiptype",
+    "canonical_name": "Hiptype",
+    "source_url": "https://www.ycombinator.com/companies/hiptype",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Kippt",
+    "canonical_name": "Kippt",
+    "source_url": "https://www.ycombinator.com/companies/kippt",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Easel",
+    "canonical_name": "Easel",
+    "source_url": "https://www.ycombinator.com/companies/easel",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Hipset",
+    "canonical_name": "Hipset",
+    "source_url": "https://www.ycombinator.com/companies/hipset",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "FileStack",
+    "canonical_name": "FileStack",
+    "source_url": "https://www.ycombinator.com/companies/filestack",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Collections",
+    "canonical_name": "Collections",
+    "source_url": "https://www.ycombinator.com/companies/collections",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Dreamforge",
+    "canonical_name": "Dreamforge",
+    "source_url": "https://www.ycombinator.com/companies/dreamforge",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Upwave",
+    "canonical_name": "Upwave",
+    "source_url": "https://www.ycombinator.com/companies/upwave",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Lever",
+    "canonical_name": "Lever",
+    "source_url": "https://www.ycombinator.com/companies/lever",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "ReelSurfer",
+    "canonical_name": "ReelSurfer",
+    "source_url": "https://www.ycombinator.com/companies/reelsurfer",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Keychain Logistics",
+    "canonical_name": "Keychain Logistics",
+    "source_url": "https://www.ycombinator.com/companies/keychain-logistics",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "OctaveWealth",
+    "canonical_name": "OctaveWealth",
+    "source_url": "https://www.ycombinator.com/companies/octavewealth",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "BufferBox",
+    "canonical_name": "BufferBox",
+    "source_url": "https://www.ycombinator.com/companies/bufferbox",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Natero",
+    "canonical_name": "Natero",
+    "source_url": "https://www.ycombinator.com/companies/natero",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Profig",
+    "canonical_name": "Profig",
+    "source_url": "https://www.ycombinator.com/companies/profig",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Partnered",
+    "canonical_name": "Partnered",
+    "source_url": "https://www.ycombinator.com/companies/partnered",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "NewsBlur",
+    "canonical_name": "NewsBlur",
+    "source_url": "https://www.ycombinator.com/companies/newsblur",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Coinbase",
+    "canonical_name": "Coinbase",
+    "source_url": "https://www.ycombinator.com/companies/coinbase",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Submittable",
+    "canonical_name": "Submittable",
+    "source_url": "https://www.ycombinator.com/companies/submittable",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Mattermark",
+    "canonical_name": "Mattermark",
+    "source_url": "https://www.ycombinator.com/companies/mattermark",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Zapier",
+    "canonical_name": "Zapier",
+    "source_url": "https://www.ycombinator.com/companies/zapier",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "VoiceGem",
+    "canonical_name": "VoiceGem",
+    "source_url": "https://www.ycombinator.com/companies/voicegem",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "BackerKit",
+    "canonical_name": "BackerKit",
+    "source_url": "https://www.ycombinator.com/companies/backerkit",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Benchling",
+    "canonical_name": "Benchling",
+    "source_url": "https://www.ycombinator.com/companies/benchling",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Flightfox",
+    "canonical_name": "Flightfox",
+    "source_url": "https://www.ycombinator.com/companies/flightfox",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Coco Controller",
+    "canonical_name": "Coco Controller",
+    "source_url": "https://www.ycombinator.com/companies/coco-controller",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Tastemaker",
+    "canonical_name": "Tastemaker",
+    "source_url": "https://www.ycombinator.com/companies/tastemaker",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "GoScale",
+    "canonical_name": "GoScale",
+    "source_url": "https://www.ycombinator.com/companies/goscale",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "RegistryLove",
+    "canonical_name": "RegistryLove",
+    "source_url": "https://www.ycombinator.com/companies/registrylove",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Credictive",
+    "canonical_name": "Credictive",
+    "source_url": "https://www.ycombinator.com/companies/credictive",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "MicroEval",
+    "canonical_name": "MicroEval",
+    "source_url": "https://www.ycombinator.com/companies/microeval",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Everyday.me",
+    "canonical_name": "Everyday.me",
+    "source_url": "https://www.ycombinator.com/companies/everyday-me",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Celery",
+    "canonical_name": "Celery",
+    "source_url": "https://www.ycombinator.com/companies/celery",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Virool",
+    "canonical_name": "Virool",
+    "source_url": "https://www.ycombinator.com/companies/virool",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Parallel Universe",
+    "canonical_name": "Parallel Universe",
+    "source_url": "https://www.ycombinator.com/companies/parallel-universe",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Viacycle",
+    "canonical_name": "Viacycle",
+    "source_url": "https://www.ycombinator.com/companies/viacycle",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Assorted Bits",
+    "canonical_name": "Assorted Bits",
+    "source_url": "https://www.ycombinator.com/companies/assorted-bits",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Scoutzie",
+    "canonical_name": "Scoutzie",
+    "source_url": "https://www.ycombinator.com/companies/scoutzie",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Vastrm",
+    "canonical_name": "Vastrm",
+    "source_url": "https://www.ycombinator.com/companies/vastrm",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Double Robotics",
+    "canonical_name": "Double Robotics",
+    "source_url": "https://www.ycombinator.com/companies/double-robotics",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Study Edge",
+    "canonical_name": "Study Edge",
+    "source_url": "https://www.ycombinator.com/companies/study-edge",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "GetGoing",
+    "canonical_name": "GetGoing",
+    "source_url": "https://www.ycombinator.com/companies/getgoing",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Plivo",
+    "canonical_name": "Plivo",
+    "source_url": "https://www.ycombinator.com/companies/plivo",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Thread",
+    "canonical_name": "Thread",
+    "source_url": "https://www.ycombinator.com/companies/thread",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Light Table/Eve",
+    "canonical_name": "Light Table/Eve",
+    "source_url": "https://www.ycombinator.com/companies/light-table-eve",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Svbtle",
+    "canonical_name": "Svbtle",
+    "source_url": "https://www.ycombinator.com/companies/svbtle",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Instacart",
+    "canonical_name": "Instacart",
+    "source_url": "https://www.ycombinator.com/companies/instacart",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "9gag",
+    "canonical_name": "9gag",
+    "source_url": "https://www.ycombinator.com/companies/9gag",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "StyleUp",
+    "canonical_name": "StyleUp",
+    "source_url": "https://www.ycombinator.com/companies/styleup",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "CircuitLab",
+    "canonical_name": "CircuitLab",
+    "source_url": "https://www.ycombinator.com/companies/circuitlab",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Screenhero",
+    "canonical_name": "Screenhero",
+    "source_url": "https://www.ycombinator.com/companies/screenhero",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Scuba",
+    "canonical_name": "Scuba",
+    "source_url": "https://www.ycombinator.com/companies/interana",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Appcubator",
+    "canonical_name": "Appcubator",
+    "source_url": "https://www.ycombinator.com/companies/appcubator",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "North",
+    "canonical_name": "North",
+    "source_url": "https://www.ycombinator.com/companies/north",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Swish",
+    "canonical_name": "Swish",
+    "source_url": "https://www.ycombinator.com/companies/swish",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "PayTango",
+    "canonical_name": "PayTango",
+    "source_url": "https://www.ycombinator.com/companies/paytango",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "VaycayHero",
+    "canonical_name": "VaycayHero",
+    "source_url": "https://www.ycombinator.com/companies/vaycayhero",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "BuildZoom",
+    "canonical_name": "BuildZoom",
+    "source_url": "https://www.ycombinator.com/companies/buildzoom",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Trainzen",
+    "canonical_name": "Trainzen",
+    "source_url": "https://www.ycombinator.com/companies/trainzen",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Padlet",
+    "canonical_name": "Padlet",
+    "source_url": "https://www.ycombinator.com/companies/padlet",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Fivetran",
+    "canonical_name": "Fivetran",
+    "source_url": "https://www.ycombinator.com/companies/fivetran",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "GrepData",
+    "canonical_name": "GrepData",
+    "source_url": "https://www.ycombinator.com/companies/grepdata",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Lawdingo",
+    "canonical_name": "Lawdingo",
+    "source_url": "https://www.ycombinator.com/companies/lawdingo",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Bitnami",
+    "canonical_name": "Bitnami",
+    "source_url": "https://www.ycombinator.com/companies/bitnami",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Cheetah",
+    "canonical_name": "Cheetah",
+    "source_url": "https://www.ycombinator.com/companies/cheetah",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Medisas",
+    "canonical_name": "Medisas",
+    "source_url": "https://www.ycombinator.com/companies/medisas",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Etleap",
+    "canonical_name": "Etleap",
+    "source_url": "https://www.ycombinator.com/companies/etleap",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "RoverRide",
+    "canonical_name": "RoverRide",
+    "source_url": "https://www.ycombinator.com/companies/roverride",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "InfluxData",
+    "canonical_name": "InfluxData",
+    "source_url": "https://www.ycombinator.com/companies/influxdata",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Strikingly",
+    "canonical_name": "Strikingly",
+    "source_url": "https://www.ycombinator.com/companies/strikingly",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Lollipuff",
+    "canonical_name": "Lollipuff",
+    "source_url": "https://www.ycombinator.com/companies/lollipuff",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "RADAR",
+    "canonical_name": "RADAR",
+    "source_url": "https://www.ycombinator.com/companies/radar",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Meldium",
+    "canonical_name": "Meldium",
+    "source_url": "https://www.ycombinator.com/companies/meldium",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "BeatDeck",
+    "canonical_name": "BeatDeck",
+    "source_url": "https://www.ycombinator.com/companies/beatdeck",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Swapbox",
+    "canonical_name": "Swapbox",
+    "source_url": "https://www.ycombinator.com/companies/swapbox",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Experiment",
+    "canonical_name": "Experiment",
+    "source_url": "https://www.ycombinator.com/companies/experiment",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Heap",
+    "canonical_name": "Heap",
+    "source_url": "https://www.ycombinator.com/companies/heap",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "MedXT",
+    "canonical_name": "MedXT",
+    "source_url": "https://www.ycombinator.com/companies/medxt",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "SimplyInsured",
+    "canonical_name": "SimplyInsured",
+    "source_url": "https://www.ycombinator.com/companies/simplyinsured",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "FlightCar",
+    "canonical_name": "FlightCar",
+    "source_url": "https://www.ycombinator.com/companies/flightcar",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "CrowdMed",
+    "canonical_name": "CrowdMed",
+    "source_url": "https://www.ycombinator.com/companies/crowdmed",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Wefunder",
+    "canonical_name": "Wefunder",
+    "source_url": "https://www.ycombinator.com/companies/wefunder",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Coin",
+    "canonical_name": "Coin",
+    "source_url": "https://www.ycombinator.com/companies/coin",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Wevorce",
+    "canonical_name": "Wevorce",
+    "source_url": "https://www.ycombinator.com/companies/wevorce",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Kalibrr",
+    "canonical_name": "Kalibrr",
+    "source_url": "https://www.ycombinator.com/companies/kalibrr",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Zenefits",
+    "canonical_name": "Zenefits",
+    "source_url": "https://www.ycombinator.com/companies/zenefits",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Goldbelly",
+    "canonical_name": "Goldbelly",
+    "source_url": "https://www.ycombinator.com/companies/goldbelly",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Logiblock",
+    "canonical_name": "Logiblock",
+    "source_url": "https://www.ycombinator.com/companies/logiblock",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Semantics3",
+    "canonical_name": "Semantics3",
+    "source_url": "https://www.ycombinator.com/companies/semantics3",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Teespring",
+    "canonical_name": "Teespring",
+    "source_url": "https://www.ycombinator.com/companies/teespring",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Airware",
+    "canonical_name": "Airware",
+    "source_url": "https://www.ycombinator.com/companies/airware",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Posmetrics",
+    "canonical_name": "Posmetrics",
+    "source_url": "https://www.ycombinator.com/companies/posmetrics",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Prophecy Sciences",
+    "canonical_name": "Prophecy Sciences",
+    "source_url": "https://www.ycombinator.com/companies/prophecy-sciences",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Watsi",
+    "canonical_name": "Watsi",
+    "source_url": "https://www.ycombinator.com/companies/watsi",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "7cups",
+    "canonical_name": "7cups",
+    "source_url": "https://www.ycombinator.com/companies/7cups",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "URX",
+    "canonical_name": "URX",
+    "source_url": "https://www.ycombinator.com/companies/urx",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Teleborder",
+    "canonical_name": "Teleborder",
+    "source_url": "https://www.ycombinator.com/companies/teleborder",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "FanHero",
+    "canonical_name": "FanHero",
+    "source_url": "https://www.ycombinator.com/companies/fanhero",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Apptimize",
+    "canonical_name": "Apptimize",
+    "source_url": "https://www.ycombinator.com/companies/apptimize",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Asseta",
+    "canonical_name": "Asseta",
+    "source_url": "https://www.ycombinator.com/companies/asseta",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Standard Treasury",
+    "canonical_name": "Standard Treasury",
+    "source_url": "https://www.ycombinator.com/companies/standard-treasury",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "BloomThat",
+    "canonical_name": "BloomThat",
+    "source_url": "https://www.ycombinator.com/companies/bloomthat",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "StackMachine",
+    "canonical_name": "StackMachine",
+    "source_url": "https://www.ycombinator.com/companies/stackmachine",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Hackermeter",
+    "canonical_name": "Hackermeter",
+    "source_url": "https://www.ycombinator.com/companies/hackermeter",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Buttercoin",
+    "canonical_name": "Buttercoin",
+    "source_url": "https://www.ycombinator.com/companies/buttercoin",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "CoreOS",
+    "canonical_name": "CoreOS",
+    "source_url": "https://www.ycombinator.com/companies/coreos",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Crowdery",
+    "canonical_name": "Crowdery",
+    "source_url": "https://www.ycombinator.com/companies/crowdery",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "GoComm",
+    "canonical_name": "GoComm",
+    "source_url": "https://www.ycombinator.com/companies/gocomm",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "DoorDash",
+    "canonical_name": "DoorDash",
+    "source_url": "https://www.ycombinator.com/companies/doordash",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "EasyPost",
+    "canonical_name": "EasyPost",
+    "source_url": "https://www.ycombinator.com/companies/easypost",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "SimpleLegal",
+    "canonical_name": "SimpleLegal",
+    "source_url": "https://www.ycombinator.com/companies/simplelegal",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Estimote, Inc.",
+    "canonical_name": "Estimote, Inc.",
+    "source_url": "https://www.ycombinator.com/companies/estimote-inc",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Floobits",
+    "canonical_name": "Floobits",
+    "source_url": "https://www.ycombinator.com/companies/floobits",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Glio",
+    "canonical_name": "Glio",
+    "source_url": "https://www.ycombinator.com/companies/glio",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Graft Concepts",
+    "canonical_name": "Graft Concepts",
+    "source_url": "https://www.ycombinator.com/companies/graft-concepts",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Hum",
+    "canonical_name": "Hum",
+    "source_url": "https://www.ycombinator.com/companies/hum",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Cratejoy",
+    "canonical_name": "Cratejoy",
+    "source_url": "https://www.ycombinator.com/companies/cratejoy",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "SpoonRocket",
+    "canonical_name": "SpoonRocket",
+    "source_url": "https://www.ycombinator.com/companies/spoonrocket",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Casetext",
+    "canonical_name": "Casetext",
+    "source_url": "https://www.ycombinator.com/companies/casetext",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Layer By Layer",
+    "canonical_name": "Layer By Layer",
+    "source_url": "https://www.ycombinator.com/companies/layer-by-layer",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Le Tote",
+    "canonical_name": "Le Tote",
+    "source_url": "https://www.ycombinator.com/companies/le-tote",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "LocalOn",
+    "canonical_name": "LocalOn",
+    "source_url": "https://www.ycombinator.com/companies/localon",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Senic",
+    "canonical_name": "Senic",
+    "source_url": "https://www.ycombinator.com/companies/senic",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Meta",
+    "canonical_name": "Meta",
+    "source_url": "https://www.ycombinator.com/companies/meta",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "One Month",
+    "canonical_name": "One Month",
+    "source_url": "https://www.ycombinator.com/companies/one-month",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Panorama Education",
+    "canonical_name": "Panorama Education",
+    "source_url": "https://www.ycombinator.com/companies/panorama-education",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Watchsend",
+    "canonical_name": "Watchsend",
+    "source_url": "https://www.ycombinator.com/companies/watchsend",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Lob",
+    "canonical_name": "Lob",
+    "source_url": "https://www.ycombinator.com/companies/lob",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Amulyte",
+    "canonical_name": "Amulyte",
+    "source_url": "https://www.ycombinator.com/companies/amulyte",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "RealCrowd",
+    "canonical_name": "RealCrowd",
+    "source_url": "https://www.ycombinator.com/companies/realcrowd",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Reebee",
+    "canonical_name": "Reebee",
+    "source_url": "https://www.ycombinator.com/companies/reebee",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Arcus",
+    "canonical_name": "Arcus",
+    "source_url": "https://www.ycombinator.com/companies/arcus",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Audobox",
+    "canonical_name": "Audobox",
+    "source_url": "https://www.ycombinator.com/companies/audobox",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Bop.fm",
+    "canonical_name": "Bop.fm",
+    "source_url": "https://www.ycombinator.com/companies/bop-fm",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Butter Systems",
+    "canonical_name": "Butter Systems",
+    "source_url": "https://www.ycombinator.com/companies/butter-systems",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "StatusPage",
+    "canonical_name": "StatusPage",
+    "source_url": "https://www.ycombinator.com/companies/statuspage",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Lumoid",
+    "canonical_name": "Lumoid",
+    "source_url": "https://www.ycombinator.com/companies/lumoid",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "SoundFocus",
+    "canonical_name": "SoundFocus",
+    "source_url": "https://www.ycombinator.com/companies/soundfocus",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "True Link",
+    "canonical_name": "True Link",
+    "source_url": "https://www.ycombinator.com/companies/true-link",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Datarank",
+    "canonical_name": "Datarank",
+    "source_url": "https://www.ycombinator.com/companies/datarank",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Kivo",
+    "canonical_name": "Kivo",
+    "source_url": "https://www.ycombinator.com/companies/kivo",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Webflow",
+    "canonical_name": "Webflow",
+    "source_url": "https://www.ycombinator.com/companies/webflow",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Weilos",
+    "canonical_name": "Weilos",
+    "source_url": "https://www.ycombinator.com/companies/weilos",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "WebCake",
+    "canonical_name": "WebCake",
+    "source_url": "https://www.ycombinator.com/companies/webcake",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Ixiplay",
+    "canonical_name": "Ixiplay",
+    "source_url": "https://www.ycombinator.com/companies/ixiplay",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Echo Locker",
+    "canonical_name": "Echo Locker",
+    "source_url": "https://www.ycombinator.com/companies/echo-locker",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "42",
+    "canonical_name": "42",
+    "source_url": "https://www.ycombinator.com/companies/42",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Abacus",
+    "canonical_name": "Abacus",
+    "source_url": "https://www.ycombinator.com/companies/abacus",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Boostable",
+    "canonical_name": "Boostable",
+    "source_url": "https://www.ycombinator.com/companies/boostable",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "AirHelp",
+    "canonical_name": "AirHelp",
+    "source_url": "https://www.ycombinator.com/companies/airhelp",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Two Tap",
+    "canonical_name": "Two Tap",
+    "source_url": "https://www.ycombinator.com/companies/two-tap",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Ambition",
+    "canonical_name": "Ambition",
+    "source_url": "https://www.ycombinator.com/companies/ambition",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "CareMessage",
+    "canonical_name": "CareMessage",
+    "source_url": "https://www.ycombinator.com/companies/caremessage",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "AptDeco",
+    "canonical_name": "AptDeco",
+    "source_url": "https://www.ycombinator.com/companies/aptdeco",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Awesometalk",
+    "canonical_name": "Awesometalk",
+    "source_url": "https://www.ycombinator.com/companies/awesometalk",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Bellabeat",
+    "canonical_name": "Bellabeat",
+    "source_url": "https://www.ycombinator.com/companies/bellabeat",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Chargehound",
+    "canonical_name": "Chargehound",
+    "source_url": "https://www.ycombinator.com/companies/chargehound",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Cambly",
+    "canonical_name": "Cambly",
+    "source_url": "https://www.ycombinator.com/companies/cambly",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Futureleague",
+    "canonical_name": "Futureleague",
+    "source_url": "https://www.ycombinator.com/companies/futureleague",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Noora Health",
+    "canonical_name": "Noora Health",
+    "source_url": "https://www.ycombinator.com/companies/noora-health",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "CodeCombat",
+    "canonical_name": "CodeCombat",
+    "source_url": "https://www.ycombinator.com/companies/codecombat",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "CodeNow",
+    "canonical_name": "CodeNow",
+    "source_url": "https://www.ycombinator.com/companies/codenow",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Threadable",
+    "canonical_name": "Threadable",
+    "source_url": "https://www.ycombinator.com/companies/threadable",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Cruise",
+    "canonical_name": "Cruise",
+    "source_url": "https://www.ycombinator.com/companies/cruise",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Dating Ring",
+    "canonical_name": "Dating Ring",
+    "source_url": "https://www.ycombinator.com/companies/dating-ring",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Yumbin",
+    "canonical_name": "Yumbin",
+    "source_url": "https://www.ycombinator.com/companies/yumbin",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Drive Pulse",
+    "canonical_name": "Drive Pulse",
+    "source_url": "https://www.ycombinator.com/companies/drive-pulse",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Eventjoy",
+    "canonical_name": "Eventjoy",
+    "source_url": "https://www.ycombinator.com/companies/eventjoy",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Flexport",
+    "canonical_name": "Flexport",
+    "source_url": "https://www.ycombinator.com/companies/flexport",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Axoni",
+    "canonical_name": "Axoni",
+    "source_url": "https://www.ycombinator.com/companies/axoni",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Kimono Labs",
+    "canonical_name": "Kimono Labs",
+    "source_url": "https://www.ycombinator.com/companies/kimono-labs",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Kuna Systems",
+    "canonical_name": "Kuna Systems",
+    "source_url": "https://www.ycombinator.com/companies/kuna-systems",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "DevCycle",
+    "canonical_name": "DevCycle",
+    "source_url": "https://www.ycombinator.com/companies/devcycle",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "MadeSolid",
+    "canonical_name": "MadeSolid",
+    "source_url": "https://www.ycombinator.com/companies/madesolid",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Emailio",
+    "canonical_name": "Emailio",
+    "source_url": "https://www.ycombinator.com/companies/emailio",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "MBX",
+    "canonical_name": "MBX",
+    "source_url": "https://www.ycombinator.com/companies/mbx",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Motionlead",
+    "canonical_name": "Motionlead",
+    "source_url": "https://www.ycombinator.com/companies/motionlead",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Move Loot",
+    "canonical_name": "Move Loot",
+    "source_url": "https://www.ycombinator.com/companies/move-loot",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Next Caller",
+    "canonical_name": "Next Caller",
+    "source_url": "https://www.ycombinator.com/companies/next-caller",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "HoverChat",
+    "canonical_name": "HoverChat",
+    "source_url": "https://www.ycombinator.com/companies/hoverchat",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "One Degree",
+    "canonical_name": "One Degree",
+    "source_url": "https://www.ycombinator.com/companies/one-degree",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "StackLead",
+    "canonical_name": "StackLead",
+    "source_url": "https://www.ycombinator.com/companies/stacklead",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Theorem",
+    "canonical_name": "Theorem",
+    "source_url": "https://www.ycombinator.com/companies/theorem",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Liftigniter",
+    "canonical_name": "Liftigniter",
+    "source_url": "https://www.ycombinator.com/companies/liftigniter",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "PiinPoint",
+    "canonical_name": "PiinPoint",
+    "source_url": "https://www.ycombinator.com/companies/piinpoint",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "PipelineDB",
+    "canonical_name": "PipelineDB",
+    "source_url": "https://www.ycombinator.com/companies/pipelinedb",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Povio",
+    "canonical_name": "Povio",
+    "source_url": "https://www.ycombinator.com/companies/povio",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Pushbullet",
+    "canonical_name": "Pushbullet",
+    "source_url": "https://www.ycombinator.com/companies/pushbullet",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Rickshaw",
+    "canonical_name": "Rickshaw",
+    "source_url": "https://www.ycombinator.com/companies/rickshaw",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Rocketrip",
+    "canonical_name": "Rocketrip",
+    "source_url": "https://www.ycombinator.com/companies/rocketrip",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Shoobs",
+    "canonical_name": "Shoobs",
+    "source_url": "https://www.ycombinator.com/companies/shoobs",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "SketchDeck",
+    "canonical_name": "SketchDeck",
+    "source_url": "https://www.ycombinator.com/companies/sketchdeck",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "MerryMint",
+    "canonical_name": "MerryMint",
+    "source_url": "https://www.ycombinator.com/companies/merrymint",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Snapdocs",
+    "canonical_name": "Snapdocs",
+    "source_url": "https://www.ycombinator.com/companies/snapdocs",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Shopagram",
+    "canonical_name": "Shopagram",
+    "source_url": "https://www.ycombinator.com/companies/shopagram",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Edyn",
+    "canonical_name": "Edyn",
+    "source_url": "https://www.ycombinator.com/companies/edyn",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Style Lend",
+    "canonical_name": "Style Lend",
+    "source_url": "https://www.ycombinator.com/companies/style-lend",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Guesty",
+    "canonical_name": "Guesty",
+    "source_url": "https://www.ycombinator.com/companies/guesty",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Terravion",
+    "canonical_name": "Terravion",
+    "source_url": "https://www.ycombinator.com/companies/terravion",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "TrueVault",
+    "canonical_name": "TrueVault",
+    "source_url": "https://www.ycombinator.com/companies/truevault",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Unicornly",
+    "canonical_name": "Unicornly",
+    "source_url": "https://www.ycombinator.com/companies/unicornly",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Weave",
+    "canonical_name": "Weave",
+    "source_url": "https://www.ycombinator.com/companies/weave",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Wit.ai",
+    "canonical_name": "Wit.ai",
+    "source_url": "https://www.ycombinator.com/companies/wit-ai",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Zesty",
+    "canonical_name": "Zesty",
+    "source_url": "https://www.ycombinator.com/companies/zesty",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Zidisha",
+    "canonical_name": "Zidisha",
+    "source_url": "https://www.ycombinator.com/companies/zidisha",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Zinc",
+    "canonical_name": "Zinc",
+    "source_url": "https://www.ycombinator.com/companies/zinc",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "ZowPow",
+    "canonical_name": "ZowPow",
+    "source_url": "https://www.ycombinator.com/companies/zowpow",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Algolia",
+    "canonical_name": "Algolia",
+    "source_url": "https://www.ycombinator.com/companies/algolia",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Gobble",
+    "canonical_name": "Gobble",
+    "source_url": "https://www.ycombinator.com/companies/gobble",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "AirPair",
+    "canonical_name": "AirPair",
+    "source_url": "https://www.ycombinator.com/companies/airpair",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "GBatteries",
+    "canonical_name": "GBatteries",
+    "source_url": "https://www.ycombinator.com/companies/gbatteries",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Unbabel",
+    "canonical_name": "Unbabel",
+    "source_url": "https://www.ycombinator.com/companies/unbabel",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "MixerBox",
+    "canonical_name": "MixerBox",
+    "source_url": "https://www.ycombinator.com/companies/mixerbox",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "OpenCurriculum",
+    "canonical_name": "OpenCurriculum",
+    "source_url": "https://www.ycombinator.com/companies/opencurriculum",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Dyspatch",
+    "canonical_name": "Dyspatch",
+    "source_url": "https://www.ycombinator.com/companies/dyspatch",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Whirlscape",
+    "canonical_name": "Whirlscape",
+    "source_url": "https://www.ycombinator.com/companies/whirlscape",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Avametric",
+    "canonical_name": "Avametric",
+    "source_url": "https://www.ycombinator.com/companies/avametric",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Framed Data",
+    "canonical_name": "Framed Data",
+    "source_url": "https://www.ycombinator.com/companies/framed-data",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Immunity Project",
+    "canonical_name": "Immunity Project",
+    "source_url": "https://www.ycombinator.com/companies/immunity-project",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Vidpresso",
+    "canonical_name": "Vidpresso",
+    "source_url": "https://www.ycombinator.com/companies/vidpresso",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Aptible",
+    "canonical_name": "Aptible",
+    "source_url": "https://www.ycombinator.com/companies/aptible",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Zip Phone",
+    "canonical_name": "Zip Phone",
+    "source_url": "https://www.ycombinator.com/companies/zip-phone",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Backpack",
+    "canonical_name": "Backpack",
+    "source_url": "https://www.ycombinator.com/companies/backpack",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Bannerman",
+    "canonical_name": "Bannerman",
+    "source_url": "https://www.ycombinator.com/companies/bannerman",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Parenthoods",
+    "canonical_name": "Parenthoods",
+    "source_url": "https://www.ycombinator.com/companies/parenthoods",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "SpringWit",
+    "canonical_name": "SpringWit",
+    "source_url": "https://www.ycombinator.com/companies/springwit",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Bikanta",
+    "canonical_name": "Bikanta",
+    "source_url": "https://www.ycombinator.com/companies/bikanta",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Billforward",
+    "canonical_name": "Billforward",
+    "source_url": "https://www.ycombinator.com/companies/billforward",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Bitaccess",
+    "canonical_name": "Bitaccess",
+    "source_url": "https://www.ycombinator.com/companies/bitaccess",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Carlypso",
+    "canonical_name": "Carlypso",
+    "source_url": "https://www.ycombinator.com/companies/carlypso",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Checkr",
+    "canonical_name": "Checkr",
+    "source_url": "https://www.ycombinator.com/companies/checkr",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Clara Labs",
+    "canonical_name": "Clara Labs",
+    "source_url": "https://www.ycombinator.com/companies/clara-labs",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Clear",
+    "canonical_name": "Clear",
+    "source_url": "https://www.ycombinator.com/companies/cleartax",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Craft Coffee",
+    "canonical_name": "Craft Coffee",
+    "source_url": "https://www.ycombinator.com/companies/craft-coffee",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "PersistIQ",
+    "canonical_name": "PersistIQ",
+    "source_url": "https://www.ycombinator.com/companies/persistiq",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Doblet",
+    "canonical_name": "Doblet",
+    "source_url": "https://www.ycombinator.com/companies/doblet",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Owners Circle",
+    "canonical_name": "Owners Circle",
+    "source_url": "https://www.ycombinator.com/companies/owners-circle",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Fixed",
+    "canonical_name": "Fixed",
+    "source_url": "https://www.ycombinator.com/companies/fixed",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Flaviar",
+    "canonical_name": "Flaviar",
+    "source_url": "https://www.ycombinator.com/companies/flaviar",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Flytenow",
+    "canonical_name": "Flytenow",
+    "source_url": "https://www.ycombinator.com/companies/flytenow",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Hyperpad",
+    "canonical_name": "Hyperpad",
+    "source_url": "https://www.ycombinator.com/companies/hyperpad",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "TAXA Biotechnologies",
+    "canonical_name": "TAXA Biotechnologies",
+    "source_url": "https://www.ycombinator.com/companies/taxa-biotechnologies",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "GovPredict",
+    "canonical_name": "GovPredict",
+    "source_url": "https://www.ycombinator.com/companies/govpredict",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Blockspring",
+    "canonical_name": "Blockspring",
+    "source_url": "https://www.ycombinator.com/companies/blockspring",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Greentoe",
+    "canonical_name": "Greentoe",
+    "source_url": "https://www.ycombinator.com/companies/greentoe",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Hublo",
+    "canonical_name": "Hublo",
+    "source_url": "https://www.ycombinator.com/companies/hublo",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "VizeraLabs",
+    "canonical_name": "VizeraLabs",
+    "source_url": "https://www.ycombinator.com/companies/vizeralabs",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Impraise",
+    "canonical_name": "Impraise",
+    "source_url": "https://www.ycombinator.com/companies/impraise",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Protocol Labs",
+    "canonical_name": "Protocol Labs",
+    "source_url": "https://www.ycombinator.com/companies/protocol-labs",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Kash",
+    "canonical_name": "Kash",
+    "source_url": "https://www.ycombinator.com/companies/kash",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Lawn Love",
+    "canonical_name": "Lawn Love",
+    "source_url": "https://www.ycombinator.com/companies/lawn-love",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "ListRunner",
+    "canonical_name": "ListRunner",
+    "source_url": "https://www.ycombinator.com/companies/listrunner",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Replenish",
+    "canonical_name": "Replenish",
+    "source_url": "https://www.ycombinator.com/companies/replenish",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "MetricWire",
+    "canonical_name": "MetricWire",
+    "source_url": "https://www.ycombinator.com/companies/metricwire",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "MTailor",
+    "canonical_name": "MTailor",
+    "source_url": "https://www.ycombinator.com/companies/mtailor",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Naytev",
+    "canonical_name": "Naytev",
+    "source_url": "https://www.ycombinator.com/companies/naytev",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Neptune.io",
+    "canonical_name": "Neptune.io",
+    "source_url": "https://www.ycombinator.com/companies/neptune-io",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Alchemy",
+    "canonical_name": "Alchemy",
+    "source_url": "https://www.ycombinator.com/companies/alchemy",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Nightingale",
+    "canonical_name": "Nightingale",
+    "source_url": "https://www.ycombinator.com/companies/nightingale",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Permutive",
+    "canonical_name": "Permutive",
+    "source_url": "https://www.ycombinator.com/companies/permutive",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "PicnicAI",
+    "canonical_name": "PicnicAI",
+    "source_url": "https://www.ycombinator.com/companies/picnicai",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "In Your Corner",
+    "canonical_name": "In Your Corner",
+    "source_url": "https://www.ycombinator.com/companies/in-your-corner",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Product Hunt",
+    "canonical_name": "Product Hunt",
+    "source_url": "https://www.ycombinator.com/companies/product-hunt",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Cheddar",
+    "canonical_name": "Cheddar",
+    "source_url": "https://www.ycombinator.com/companies/cheddar",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Rigetti Computing",
+    "canonical_name": "Rigetti Computing",
+    "source_url": "https://www.ycombinator.com/companies/rigetti-computing",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Roost",
+    "canonical_name": "Roost",
+    "source_url": "https://www.ycombinator.com/companies/roost",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "SFOX",
+    "canonical_name": "SFOX",
+    "source_url": "https://www.ycombinator.com/companies/sfox",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "UserGems",
+    "canonical_name": "UserGems",
+    "source_url": "https://www.ycombinator.com/companies/usergems",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Apto Payments",
+    "canonical_name": "Apto Payments",
+    "source_url": "https://www.ycombinator.com/companies/apto-payments",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "ShipBob",
+    "canonical_name": "ShipBob",
+    "source_url": "https://www.ycombinator.com/companies/shipbob",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Shout",
+    "canonical_name": "Shout",
+    "source_url": "https://www.ycombinator.com/companies/shout",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "SalesSift",
+    "canonical_name": "SalesSift",
+    "source_url": "https://www.ycombinator.com/companies/salessift",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "SpotAngels",
+    "canonical_name": "SpotAngels",
+    "source_url": "https://www.ycombinator.com/companies/spotangels",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "HauteDay",
+    "canonical_name": "HauteDay",
+    "source_url": "https://www.ycombinator.com/companies/hauteday",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Tenjin",
+    "canonical_name": "Tenjin",
+    "source_url": "https://www.ycombinator.com/companies/tenjin",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Paid",
+    "canonical_name": "Paid",
+    "source_url": "https://www.ycombinator.com/companies/paid",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Think Gaming",
+    "canonical_name": "Think Gaming",
+    "source_url": "https://www.ycombinator.com/companies/think-gaming",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Hive",
+    "canonical_name": "Hive",
+    "source_url": "https://www.ycombinator.com/companies/hive",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Payable",
+    "canonical_name": "Payable",
+    "source_url": "https://www.ycombinator.com/companies/payable",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Tinker",
+    "canonical_name": "Tinker",
+    "source_url": "https://www.ycombinator.com/companies/tinker",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Tule",
+    "canonical_name": "Tule",
+    "source_url": "https://www.ycombinator.com/companies/tule",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Roomstorm",
+    "canonical_name": "Roomstorm",
+    "source_url": "https://www.ycombinator.com/companies/roomstorm",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Weave",
+    "canonical_name": "Weave",
+    "source_url": "https://www.ycombinator.com/companies/weave-2",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Whirl",
+    "canonical_name": "Whirl",
+    "source_url": "https://www.ycombinator.com/companies/whirl",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Women.com",
+    "canonical_name": "Women.com",
+    "source_url": "https://www.ycombinator.com/companies/women-com",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Zoomer",
+    "canonical_name": "Zoomer",
+    "source_url": "https://www.ycombinator.com/companies/zoomer",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Beep",
+    "canonical_name": "Beep",
+    "source_url": "https://www.ycombinator.com/companies/beep",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Front",
+    "canonical_name": "Front",
+    "source_url": "https://www.ycombinator.com/companies/front",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Cognito",
+    "canonical_name": "Cognito",
+    "source_url": "https://www.ycombinator.com/companies/cognito",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Ginkgo Bioworks",
+    "canonical_name": "Ginkgo Bioworks",
+    "source_url": "https://www.ycombinator.com/companies/ginkgo-bioworks",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Helion Energy",
+    "canonical_name": "Helion Energy",
+    "source_url": "https://www.ycombinator.com/companies/helion-energy",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Oklo",
+    "canonical_name": "Oklo",
+    "source_url": "https://www.ycombinator.com/companies/oklo",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Bayes Impact",
+    "canonical_name": "Bayes Impact",
+    "source_url": "https://www.ycombinator.com/companies/bayes-impact",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Zenamins",
+    "canonical_name": "Zenamins",
+    "source_url": "https://www.ycombinator.com/companies/zenamins",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "One Codex",
+    "canonical_name": "One Codex",
+    "source_url": "https://www.ycombinator.com/companies/one-codex",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Ravti",
+    "canonical_name": "Ravti",
+    "source_url": "https://www.ycombinator.com/companies/ravti",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Sliced Investing",
+    "canonical_name": "Sliced Investing",
+    "source_url": "https://www.ycombinator.com/companies/sliced-investing",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Unwind Me",
+    "canonical_name": "Unwind Me",
+    "source_url": "https://www.ycombinator.com/companies/unwind-me",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Notable Labs",
+    "canonical_name": "Notable Labs",
+    "source_url": "https://www.ycombinator.com/companies/notable-labs",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Qventus",
+    "canonical_name": "Qventus",
+    "source_url": "https://www.ycombinator.com/companies/qventus",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "3dot",
+    "canonical_name": "3dot",
+    "source_url": "https://www.ycombinator.com/companies/3dot",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Final",
+    "canonical_name": "Final",
+    "source_url": "https://www.ycombinator.com/companies/final",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Pomello",
+    "canonical_name": "Pomello",
+    "source_url": "https://www.ycombinator.com/companies/pomello",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Tech in Asia",
+    "canonical_name": "Tech in Asia",
+    "source_url": "https://www.ycombinator.com/companies/tech-in-asia",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "20n",
+    "canonical_name": "20n",
+    "source_url": "https://www.ycombinator.com/companies/20n",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Akido Labs",
+    "canonical_name": "Akido Labs",
+    "source_url": "https://www.ycombinator.com/companies/akido-labs",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Mezmo",
+    "canonical_name": "Mezmo",
+    "source_url": "https://www.ycombinator.com/companies/mezmo",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Smyte",
+    "canonical_name": "Smyte",
+    "source_url": "https://www.ycombinator.com/companies/smyte",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Magic",
+    "canonical_name": "Magic",
+    "source_url": "https://www.ycombinator.com/companies/magic",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Bizzy",
+    "canonical_name": "Bizzy",
+    "source_url": "https://www.ycombinator.com/companies/bizzy",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Bluesmart",
+    "canonical_name": "Bluesmart",
+    "source_url": "https://www.ycombinator.com/companies/bluesmart",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Booktrope",
+    "canonical_name": "Booktrope",
+    "source_url": "https://www.ycombinator.com/companies/booktrope",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Bright",
+    "canonical_name": "Bright",
+    "source_url": "https://www.ycombinator.com/companies/bright",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Numerion Labs",
+    "canonical_name": "Numerion Labs",
+    "source_url": "https://www.ycombinator.com/companies/numerion-labs",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Cribspot",
+    "canonical_name": "Cribspot",
+    "source_url": "https://www.ycombinator.com/companies/cribspot",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "CyberFend",
+    "canonical_name": "CyberFend",
+    "source_url": "https://www.ycombinator.com/companies/cyberfend",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Democracy Earth",
+    "canonical_name": "Democracy Earth",
+    "source_url": "https://www.ycombinator.com/companies/democracy-earth",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "The Human Utility",
+    "canonical_name": "The Human Utility",
+    "source_url": "https://www.ycombinator.com/companies/the-human-utility",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Zeitview",
+    "canonical_name": "Zeitview",
+    "source_url": "https://www.ycombinator.com/companies/zeitview",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Bankjoy",
+    "canonical_name": "Bankjoy",
+    "source_url": "https://www.ycombinator.com/companies/bankjoy",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "GiveMeTap",
+    "canonical_name": "GiveMeTap",
+    "source_url": "https://www.ycombinator.com/companies/givemetap",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "SparkGift",
+    "canonical_name": "SparkGift",
+    "source_url": "https://www.ycombinator.com/companies/sparkgift",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "GroupAhead",
+    "canonical_name": "GroupAhead",
+    "source_url": "https://www.ycombinator.com/companies/groupahead",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "GrubMarket",
+    "canonical_name": "GrubMarket",
+    "source_url": "https://www.ycombinator.com/companies/grubmarket",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "WorkLife",
+    "canonical_name": "WorkLife",
+    "source_url": "https://www.ycombinator.com/companies/worklife",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "HigherMe",
+    "canonical_name": "HigherMe",
+    "source_url": "https://www.ycombinator.com/companies/higherme",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Instavest",
+    "canonical_name": "Instavest",
+    "source_url": "https://www.ycombinator.com/companies/instavest",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Kickpay",
+    "canonical_name": "Kickpay",
+    "source_url": "https://www.ycombinator.com/companies/kickpay",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Labdoor",
+    "canonical_name": "Labdoor",
+    "source_url": "https://www.ycombinator.com/companies/labdoor",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Platzi",
+    "canonical_name": "Platzi",
+    "source_url": "https://www.ycombinator.com/companies/platzi",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Omniref",
+    "canonical_name": "Omniref",
+    "source_url": "https://www.ycombinator.com/companies/omniref",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Open Listings",
+    "canonical_name": "Open Listings",
+    "source_url": "https://www.ycombinator.com/companies/open-listings",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Pachyderm",
+    "canonical_name": "Pachyderm",
+    "source_url": "https://www.ycombinator.com/companies/pachyderm",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Pakible",
+    "canonical_name": "Pakible",
+    "source_url": "https://www.ycombinator.com/companies/pakible",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Paperspace",
+    "canonical_name": "Paperspace",
+    "source_url": "https://www.ycombinator.com/companies/paperspace",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "BuildScience",
+    "canonical_name": "BuildScience",
+    "source_url": "https://www.ycombinator.com/companies/buildscience",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "ReadMe",
+    "canonical_name": "ReadMe",
+    "source_url": "https://www.ycombinator.com/companies/readme",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "ReSchedule Med",
+    "canonical_name": "ReSchedule Med",
+    "source_url": "https://www.ycombinator.com/companies/reschedule-med",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Shift Messenger",
+    "canonical_name": "Shift Messenger",
+    "source_url": "https://www.ycombinator.com/companies/shift-messenger",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Shift Labs",
+    "canonical_name": "Shift Labs",
+    "source_url": "https://www.ycombinator.com/companies/shift-labs",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Sails Co.",
+    "canonical_name": "Sails Co.",
+    "source_url": "https://www.ycombinator.com/companies/sails-co",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "SIRUM",
+    "canonical_name": "SIRUM",
+    "source_url": "https://www.ycombinator.com/companies/sirum",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Smarking",
+    "canonical_name": "Smarking",
+    "source_url": "https://www.ycombinator.com/companies/smarking",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Tempo",
+    "canonical_name": "Tempo",
+    "source_url": "https://www.ycombinator.com/companies/tempo",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "TeamNote",
+    "canonical_name": "TeamNote",
+    "source_url": "https://www.ycombinator.com/companies/teamnote",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Makrwatch",
+    "canonical_name": "Makrwatch",
+    "source_url": "https://www.ycombinator.com/companies/makrwatch",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Mobydish",
+    "canonical_name": "Mobydish",
+    "source_url": "https://www.ycombinator.com/companies/mobydish",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Remix",
+    "canonical_name": "Remix",
+    "source_url": "https://www.ycombinator.com/companies/remix",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Rare Door",
+    "canonical_name": "Rare Door",
+    "source_url": "https://www.ycombinator.com/companies/rare-door",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Underground Cellar",
+    "canonical_name": "Underground Cellar",
+    "source_url": "https://www.ycombinator.com/companies/underground-cellar",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Vest",
+    "canonical_name": "Vest",
+    "source_url": "https://www.ycombinator.com/companies/vest",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Resolve",
+    "canonical_name": "Resolve",
+    "source_url": "https://www.ycombinator.com/companies/resolve",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "YesGraph",
+    "canonical_name": "YesGraph",
+    "source_url": "https://www.ycombinator.com/companies/yesgraph",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Yhat",
+    "canonical_name": "Yhat",
+    "source_url": "https://www.ycombinator.com/companies/yhat",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Bonfire",
+    "canonical_name": "Bonfire",
+    "source_url": "https://www.ycombinator.com/companies/bonfire",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "WayUp",
+    "canonical_name": "WayUp",
+    "source_url": "https://www.ycombinator.com/companies/wayup",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Cleanly",
+    "canonical_name": "Cleanly",
+    "source_url": "https://www.ycombinator.com/companies/cleanly",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Dealyze",
+    "canonical_name": "Dealyze",
+    "source_url": "https://www.ycombinator.com/companies/dealyze",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Lucira Health",
+    "canonical_name": "Lucira Health",
+    "source_url": "https://www.ycombinator.com/companies/lucira-health",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Quantierra",
+    "canonical_name": "Quantierra",
+    "source_url": "https://www.ycombinator.com/companies/quantierra",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "eBrandvalue",
+    "canonical_name": "eBrandvalue",
+    "source_url": "https://www.ycombinator.com/companies/ebrandvalue",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "EquipmentShare",
+    "canonical_name": "EquipmentShare",
+    "source_url": "https://www.ycombinator.com/companies/equipmentshare",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "GitLab",
+    "canonical_name": "GitLab",
+    "source_url": "https://www.ycombinator.com/companies/gitlab",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Giveffect",
+    "canonical_name": "Giveffect",
+    "source_url": "https://www.ycombinator.com/companies/giveffect",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Glassjar",
+    "canonical_name": "Glassjar",
+    "source_url": "https://www.ycombinator.com/companies/glassjar",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Industrial Microbes",
+    "canonical_name": "Industrial Microbes",
+    "source_url": "https://www.ycombinator.com/companies/industrial-microbes",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "NexTravel",
+    "canonical_name": "NexTravel",
+    "source_url": "https://www.ycombinator.com/companies/nextravel",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Level Frames",
+    "canonical_name": "Level Frames",
+    "source_url": "https://www.ycombinator.com/companies/level-frames",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Meadow",
+    "canonical_name": "Meadow",
+    "source_url": "https://www.ycombinator.com/companies/meadow",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Moltin",
+    "canonical_name": "Moltin",
+    "source_url": "https://www.ycombinator.com/companies/moltin",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Nextop",
+    "canonical_name": "Nextop",
+    "source_url": "https://www.ycombinator.com/companies/nextop",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Outbound",
+    "canonical_name": "Outbound",
+    "source_url": "https://www.ycombinator.com/companies/outbound",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Dabble",
+    "canonical_name": "Dabble",
+    "source_url": "https://www.ycombinator.com/companies/dabble",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Pigeonly",
+    "canonical_name": "Pigeonly",
+    "source_url": "https://www.ycombinator.com/companies/pigeonly",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Popular Pays",
+    "canonical_name": "Popular Pays",
+    "source_url": "https://www.ycombinator.com/companies/popular-pays",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Pretty Instant",
+    "canonical_name": "Pretty Instant",
+    "source_url": "https://www.ycombinator.com/companies/pretty-instant",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Priime",
+    "canonical_name": "Priime",
+    "source_url": "https://www.ycombinator.com/companies/priime",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Razorpay",
+    "canonical_name": "Razorpay",
+    "source_url": "https://www.ycombinator.com/companies/razorpay",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Rescue Forensics",
+    "canonical_name": "Rescue Forensics",
+    "source_url": "https://www.ycombinator.com/companies/rescue-forensics",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Seed",
+    "canonical_name": "Seed",
+    "source_url": "https://www.ycombinator.com/companies/seed",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "SigOpt",
+    "canonical_name": "SigOpt",
+    "source_url": "https://www.ycombinator.com/companies/sigopt",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Spoil",
+    "canonical_name": "Spoil",
+    "source_url": "https://www.ycombinator.com/companies/spoil",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Standard Cyborg",
+    "canonical_name": "Standard Cyborg",
+    "source_url": "https://www.ycombinator.com/companies/standard-cyborg",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Tab",
+    "canonical_name": "Tab",
+    "source_url": "https://www.ycombinator.com/companies/tab",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Zenflow",
+    "canonical_name": "Zenflow",
+    "source_url": "https://www.ycombinator.com/companies/zenflow",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Transcriptic",
+    "canonical_name": "Transcriptic",
+    "source_url": "https://www.ycombinator.com/companies/transcriptic",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Valor Water Analytics",
+    "canonical_name": "Valor Water Analytics",
+    "source_url": "https://www.ycombinator.com/companies/valor-water-analytics",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Vanhawks",
+    "canonical_name": "Vanhawks",
+    "source_url": "https://www.ycombinator.com/companies/vanhawks",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "VetPronto",
+    "canonical_name": "VetPronto",
+    "source_url": "https://www.ycombinator.com/companies/vetpronto",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Wink Health",
+    "canonical_name": "Wink Health",
+    "source_url": "https://www.ycombinator.com/companies/wink-health",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "X-Zell",
+    "canonical_name": "X-Zell",
+    "source_url": "https://www.ycombinator.com/companies/x-zell",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Raven Tech",
+    "canonical_name": "Raven Tech",
+    "source_url": "https://www.ycombinator.com/companies/raven-tech",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Bagaveev Corporation",
+    "canonical_name": "Bagaveev Corporation",
+    "source_url": "https://www.ycombinator.com/companies/bagaveev-corporation",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Lully",
+    "canonical_name": "Lully",
+    "source_url": "https://www.ycombinator.com/companies/lully",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Chariot",
+    "canonical_name": "Chariot",
+    "source_url": "https://www.ycombinator.com/companies/chariot",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Flip",
+    "canonical_name": "Flip",
+    "source_url": "https://www.ycombinator.com/companies/flip",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Tara AI",
+    "canonical_name": "Tara AI",
+    "source_url": "https://www.ycombinator.com/companies/tara-ai",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Replika",
+    "canonical_name": "Replika",
+    "source_url": "https://www.ycombinator.com/companies/replika",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Automate Ads",
+    "canonical_name": "Automate Ads",
+    "source_url": "https://www.ycombinator.com/companies/automate-ads",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "NimbleRx",
+    "canonical_name": "NimbleRx",
+    "source_url": "https://www.ycombinator.com/companies/nimblerx",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Nomiku",
+    "canonical_name": "Nomiku",
+    "source_url": "https://www.ycombinator.com/companies/nomiku",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Spire Health",
+    "canonical_name": "Spire Health",
+    "source_url": "https://www.ycombinator.com/companies/spire-health",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "ThinAir",
+    "canonical_name": "ThinAir",
+    "source_url": "https://www.ycombinator.com/companies/thinair",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Lumi",
+    "canonical_name": "Lumi",
+    "source_url": "https://www.ycombinator.com/companies/lumi",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Mashgin",
+    "canonical_name": "Mashgin",
+    "source_url": "https://www.ycombinator.com/companies/mashgin",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Shasqi",
+    "canonical_name": "Shasqi",
+    "source_url": "https://www.ycombinator.com/companies/shasqi",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Triplebyte",
+    "canonical_name": "Triplebyte",
+    "source_url": "https://www.ycombinator.com/companies/triplebyte",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Lugg",
+    "canonical_name": "Lugg",
+    "source_url": "https://www.ycombinator.com/companies/lugg",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Teleport",
+    "canonical_name": "Teleport",
+    "source_url": "https://www.ycombinator.com/companies/teleport",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Serica",
+    "canonical_name": "Serica",
+    "source_url": "https://www.ycombinator.com/companies/serica",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "teaBOT",
+    "canonical_name": "teaBOT",
+    "source_url": "https://www.ycombinator.com/companies/teabot",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Leaders In Tech",
+    "canonical_name": "Leaders In Tech",
+    "source_url": "https://www.ycombinator.com/companies/leaders-in-tech",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Ironclad",
+    "canonical_name": "Ironclad",
+    "source_url": "https://www.ycombinator.com/companies/ironclad",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Jopwell",
+    "canonical_name": "Jopwell",
+    "source_url": "https://www.ycombinator.com/companies/jopwell",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "L.",
+    "canonical_name": "L.",
+    "source_url": "https://www.ycombinator.com/companies/l",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "New Story",
+    "canonical_name": "New Story",
+    "source_url": "https://www.ycombinator.com/companies/new-story",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "OpenInvest",
+    "canonical_name": "OpenInvest",
+    "source_url": "https://www.ycombinator.com/companies/openinvest",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Gemnote",
+    "canonical_name": "Gemnote",
+    "source_url": "https://www.ycombinator.com/companies/gemnote",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Assembly",
+    "canonical_name": "Assembly",
+    "source_url": "https://www.ycombinator.com/companies/assembly",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "PartnerStack",
+    "canonical_name": "PartnerStack",
+    "source_url": "https://www.ycombinator.com/companies/partnerstack",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Roomblocker",
+    "canonical_name": "Roomblocker",
+    "source_url": "https://www.ycombinator.com/companies/roomblocker",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "ROSS Intelligence",
+    "canonical_name": "ROSS Intelligence",
+    "source_url": "https://www.ycombinator.com/companies/ross-intelligence",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Scope AR",
+    "canonical_name": "Scope AR",
+    "source_url": "https://www.ycombinator.com/companies/scope-ar",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Second Measure",
+    "canonical_name": "Second Measure",
+    "source_url": "https://www.ycombinator.com/companies/second-measure",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "SnapMagic",
+    "canonical_name": "SnapMagic",
+    "source_url": "https://www.ycombinator.com/companies/snapmagic",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "SourceDNA",
+    "canonical_name": "SourceDNA",
+    "source_url": "https://www.ycombinator.com/companies/sourcedna",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Vernox",
+    "canonical_name": "Vernox",
+    "source_url": "https://www.ycombinator.com/companies/vernox",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Hickory",
+    "canonical_name": "Hickory",
+    "source_url": "https://www.ycombinator.com/companies/hickory",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Heroic Labs",
+    "canonical_name": "Heroic Labs",
+    "source_url": "https://www.ycombinator.com/companies/heroic-labs",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Airmada",
+    "canonical_name": "Airmada",
+    "source_url": "https://www.ycombinator.com/companies/airmada",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Call9",
+    "canonical_name": "Call9",
+    "source_url": "https://www.ycombinator.com/companies/call9",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "CareLedger",
+    "canonical_name": "CareLedger",
+    "source_url": "https://www.ycombinator.com/companies/careledger",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Branch8",
+    "canonical_name": "Branch8",
+    "source_url": "https://www.ycombinator.com/companies/branch8",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Confident LIMS",
+    "canonical_name": "Confident LIMS",
+    "source_url": "https://www.ycombinator.com/companies/confident-lims",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Convox",
+    "canonical_name": "Convox",
+    "source_url": "https://www.ycombinator.com/companies/convox",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Cymmetria",
+    "canonical_name": "Cymmetria",
+    "source_url": "https://www.ycombinator.com/companies/cymmetria",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Shotput",
+    "canonical_name": "Shotput",
+    "source_url": "https://www.ycombinator.com/companies/shotput",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Eden",
+    "canonical_name": "Eden",
+    "source_url": "https://www.ycombinator.com/companies/eden",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Foxpass",
+    "canonical_name": "Foxpass",
+    "source_url": "https://www.ycombinator.com/companies/foxpass",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "SunFarmer",
+    "canonical_name": "SunFarmer",
+    "source_url": "https://www.ycombinator.com/companies/sunfarmer",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Stitch Health",
+    "canonical_name": "Stitch Health",
+    "source_url": "https://www.ycombinator.com/companies/stitch-health",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Reach",
+    "canonical_name": "Reach",
+    "source_url": "https://www.ycombinator.com/companies/reach",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Tesorio",
+    "canonical_name": "Tesorio",
+    "source_url": "https://www.ycombinator.com/companies/tesorio",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Thrive Agritech",
+    "canonical_name": "Thrive Agritech",
+    "source_url": "https://www.ycombinator.com/companies/thrive-agritech",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Verge Genomics",
+    "canonical_name": "Verge Genomics",
+    "source_url": "https://www.ycombinator.com/companies/verge-genomics",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Afrostream",
+    "canonical_name": "Afrostream",
+    "source_url": "https://www.ycombinator.com/companies/afrostream",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Apollo Health",
+    "canonical_name": "Apollo Health",
+    "source_url": "https://www.ycombinator.com/companies/apollo-health",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Willing",
+    "canonical_name": "Willing",
+    "source_url": "https://www.ycombinator.com/companies/willing",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Bistrobot",
+    "canonical_name": "Bistrobot",
+    "source_url": "https://www.ycombinator.com/companies/bistrobot",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Bluecrew",
+    "canonical_name": "Bluecrew",
+    "source_url": "https://www.ycombinator.com/companies/bluecrew",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Bodyport",
+    "canonical_name": "Bodyport",
+    "source_url": "https://www.ycombinator.com/companies/bodyport",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Appcanary",
+    "canonical_name": "Appcanary",
+    "source_url": "https://www.ycombinator.com/companies/appcanary",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Chaldal",
+    "canonical_name": "Chaldal",
+    "source_url": "https://www.ycombinator.com/companies/chaldal",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Cloudstitch",
+    "canonical_name": "Cloudstitch",
+    "source_url": "https://www.ycombinator.com/companies/cloudstitch",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Sphere Secure Workspace",
+    "canonical_name": "Sphere Secure Workspace",
+    "source_url": "https://www.ycombinator.com/companies/sphere-secure-workspace",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Drip Capital",
+    "canonical_name": "Drip Capital",
+    "source_url": "https://www.ycombinator.com/companies/drip-capital",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "GiveCampus",
+    "canonical_name": "GiveCampus",
+    "source_url": "https://www.ycombinator.com/companies/givecampus",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Circle Medical",
+    "canonical_name": "Circle Medical",
+    "source_url": "https://www.ycombinator.com/companies/circle-medical",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "zPREDICTA",
+    "canonical_name": "zPREDICTA",
+    "source_url": "https://www.ycombinator.com/companies/zpredicta",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "jEugene",
+    "canonical_name": "jEugene",
+    "source_url": "https://www.ycombinator.com/companies/jeugene",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Leada",
+    "canonical_name": "Leada",
+    "source_url": "https://www.ycombinator.com/companies/leada",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Locent",
+    "canonical_name": "Locent",
+    "source_url": "https://www.ycombinator.com/companies/locent",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Markhor",
+    "canonical_name": "Markhor",
+    "source_url": "https://www.ycombinator.com/companies/markhor",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Zeplin",
+    "canonical_name": "Zeplin",
+    "source_url": "https://www.ycombinator.com/companies/zeplin",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Microhealth",
+    "canonical_name": "Microhealth",
+    "source_url": "https://www.ycombinator.com/companies/microhealth",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Ohm",
+    "canonical_name": "Ohm",
+    "source_url": "https://www.ycombinator.com/companies/ohm",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Fountain",
+    "canonical_name": "Fountain",
+    "source_url": "https://www.ycombinator.com/companies/fountain",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Oolu",
+    "canonical_name": "Oolu",
+    "source_url": "https://www.ycombinator.com/companies/oolu",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Paribus",
+    "canonical_name": "Paribus",
+    "source_url": "https://www.ycombinator.com/companies/paribus",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "PickTrace",
+    "canonical_name": "PickTrace",
+    "source_url": "https://www.ycombinator.com/companies/picktrace",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Prayas Analytics",
+    "canonical_name": "Prayas Analytics",
+    "source_url": "https://www.ycombinator.com/companies/prayas-analytics",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Interviewed",
+    "canonical_name": "Interviewed",
+    "source_url": "https://www.ycombinator.com/companies/interviewed",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Plate IQ",
+    "canonical_name": "Plate IQ",
+    "source_url": "https://www.ycombinator.com/companies/plate-iq",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "RedCarpetUp",
+    "canonical_name": "RedCarpetUp",
+    "source_url": "https://www.ycombinator.com/companies/redcarpetup",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Reduced Energy Microsystems",
+    "canonical_name": "Reduced Energy Microsystems",
+    "source_url": "https://www.ycombinator.com/companies/reduced-energy-microsystems",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Scentbird",
+    "canonical_name": "Scentbird",
+    "source_url": "https://www.ycombinator.com/companies/scentbird",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Seva Coffee",
+    "canonical_name": "Seva Coffee",
+    "source_url": "https://www.ycombinator.com/companies/seva-coffee",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Shape (ShapeScale)",
+    "canonical_name": "Shape (ShapeScale)",
+    "source_url": "https://www.ycombinator.com/companies/shape-shapescale",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Shred Video",
+    "canonical_name": "Shred Video",
+    "source_url": "https://www.ycombinator.com/companies/shred-video",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Xendit",
+    "canonical_name": "Xendit",
+    "source_url": "https://www.ycombinator.com/companies/xendit",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Xfers",
+    "canonical_name": "Xfers",
+    "source_url": "https://www.ycombinator.com/companies/xfers",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Traversal Networks",
+    "canonical_name": "Traversal Networks",
+    "source_url": "https://www.ycombinator.com/companies/traversal-networks",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "80,000 Hours",
+    "canonical_name": "80,000 Hours",
+    "source_url": "https://www.ycombinator.com/companies/80-000-hours",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Font Awesome",
+    "canonical_name": "Font Awesome",
+    "source_url": "https://www.ycombinator.com/companies/font-awesome",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Go1",
+    "canonical_name": "Go1",
+    "source_url": "https://www.ycombinator.com/companies/go1",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Saida",
+    "canonical_name": "Saida",
+    "source_url": "https://www.ycombinator.com/companies/saida",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "HER",
+    "canonical_name": "HER",
+    "source_url": "https://www.ycombinator.com/companies/her",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Maderight",
+    "canonical_name": "Maderight",
+    "source_url": "https://www.ycombinator.com/companies/maderight",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Blitz Esports",
+    "canonical_name": "Blitz Esports",
+    "source_url": "https://www.ycombinator.com/companies/blitz-esports",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "The Ticket Fairy",
+    "canonical_name": "The Ticket Fairy",
+    "source_url": "https://www.ycombinator.com/companies/the-ticket-fairy",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Fetch",
+    "canonical_name": "Fetch",
+    "source_url": "https://www.ycombinator.com/companies/fetch",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Wheelys Café",
+    "canonical_name": "Wheelys Café",
+    "source_url": "https://www.ycombinator.com/companies/wheelys-cafe",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "TetraScience",
+    "canonical_name": "TetraScience",
+    "source_url": "https://www.ycombinator.com/companies/tetrascience",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Mimir",
+    "canonical_name": "Mimir",
+    "source_url": "https://www.ycombinator.com/companies/mimir",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Auro Robotics",
+    "canonical_name": "Auro Robotics",
+    "source_url": "https://www.ycombinator.com/companies/auro-robotics",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Klarismo",
+    "canonical_name": "Klarismo",
+    "source_url": "https://www.ycombinator.com/companies/klarismo",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Nebia",
+    "canonical_name": "Nebia",
+    "source_url": "https://www.ycombinator.com/companies/nebia",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "StyleBee",
+    "canonical_name": "StyleBee",
+    "source_url": "https://www.ycombinator.com/companies/stylebee",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "PlateJoy",
+    "canonical_name": "PlateJoy",
+    "source_url": "https://www.ycombinator.com/companies/platejoy",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Bitmovin",
+    "canonical_name": "Bitmovin",
+    "source_url": "https://www.ycombinator.com/companies/bitmovin",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Cofactor Genomics",
+    "canonical_name": "Cofactor Genomics",
+    "source_url": "https://www.ycombinator.com/companies/cofactor-genomics",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Instawork",
+    "canonical_name": "Instawork",
+    "source_url": "https://www.ycombinator.com/companies/instawork",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Eight Sleep",
+    "canonical_name": "Eight Sleep",
+    "source_url": "https://www.ycombinator.com/companies/eight-sleep",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Vive",
+    "canonical_name": "Vive",
+    "source_url": "https://www.ycombinator.com/companies/vive",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Flirtey (SkyDrop)",
+    "canonical_name": "Flirtey (SkyDrop)",
+    "source_url": "https://www.ycombinator.com/companies/flirtey",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Human Interest",
+    "canonical_name": "Human Interest",
+    "source_url": "https://www.ycombinator.com/companies/human-interest",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Halolife",
+    "canonical_name": "Halolife",
+    "source_url": "https://www.ycombinator.com/companies/halolife",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Tenant Turner",
+    "canonical_name": "Tenant Turner",
+    "source_url": "https://www.ycombinator.com/companies/tenant-turner",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "VOIQ",
+    "canonical_name": "VOIQ",
+    "source_url": "https://www.ycombinator.com/companies/voiq",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Gigster",
+    "canonical_name": "Gigster",
+    "source_url": "https://www.ycombinator.com/companies/gigster",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Mux",
+    "canonical_name": "Mux",
+    "source_url": "https://www.ycombinator.com/companies/mux",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Lattice",
+    "canonical_name": "Lattice",
+    "source_url": "https://www.ycombinator.com/companies/lattice",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "SOUNDBOKS",
+    "canonical_name": "SOUNDBOKS",
+    "source_url": "https://www.ycombinator.com/companies/soundboks",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Compgun",
+    "canonical_name": "Compgun",
+    "source_url": "https://www.ycombinator.com/companies/compgun",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Deepgram",
+    "canonical_name": "Deepgram",
+    "source_url": "https://www.ycombinator.com/companies/deepgram",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Stealth Worker",
+    "canonical_name": "Stealth Worker",
+    "source_url": "https://www.ycombinator.com/companies/stealth-worker",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Stilt",
+    "canonical_name": "Stilt",
+    "source_url": "https://www.ycombinator.com/companies/stilt",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Magic Instruments",
+    "canonical_name": "Magic Instruments",
+    "source_url": "https://www.ycombinator.com/companies/magic-instruments",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Embark Trucks",
+    "canonical_name": "Embark Trucks",
+    "source_url": "https://www.ycombinator.com/companies/embark-trucks",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "VINEBOX (Usual Beverage Co.)",
+    "canonical_name": "VINEBOX (Usual Beverage Co.)",
+    "source_url": "https://www.ycombinator.com/companies/vinebox",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Yardbook",
+    "canonical_name": "Yardbook",
+    "source_url": "https://www.ycombinator.com/companies/yardbook",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Chatfuel",
+    "canonical_name": "Chatfuel",
+    "source_url": "https://www.ycombinator.com/companies/chatfuel",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "AlphaFlow",
+    "canonical_name": "AlphaFlow",
+    "source_url": "https://www.ycombinator.com/companies/alphaflow",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "GetAccept",
+    "canonical_name": "GetAccept",
+    "source_url": "https://www.ycombinator.com/companies/getaccept",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "iSono Health",
+    "canonical_name": "iSono Health",
+    "source_url": "https://www.ycombinator.com/companies/isono-health",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Tovala",
+    "canonical_name": "Tovala",
+    "source_url": "https://www.ycombinator.com/companies/tovala",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "MagicBus",
+    "canonical_name": "MagicBus",
+    "source_url": "https://www.ycombinator.com/companies/magicbus",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Mason",
+    "canonical_name": "Mason",
+    "source_url": "https://www.ycombinator.com/companies/mason",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Outschool",
+    "canonical_name": "Outschool",
+    "source_url": "https://www.ycombinator.com/companies/outschool",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Petcube",
+    "canonical_name": "Petcube",
+    "source_url": "https://www.ycombinator.com/companies/petcube",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Daily",
+    "canonical_name": "Daily",
+    "source_url": "https://www.ycombinator.com/companies/daily",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Mio",
+    "canonical_name": "Mio",
+    "source_url": "https://www.ycombinator.com/companies/mio",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Algoriz",
+    "canonical_name": "Algoriz",
+    "source_url": "https://www.ycombinator.com/companies/algoriz",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Focal Systems",
+    "canonical_name": "Focal Systems",
+    "source_url": "https://www.ycombinator.com/companies/focal-systems",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Loop Genomics",
+    "canonical_name": "Loop Genomics",
+    "source_url": "https://www.ycombinator.com/companies/loop-genomics",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Toymail",
+    "canonical_name": "Toymail",
+    "source_url": "https://www.ycombinator.com/companies/toymail",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "UpLabs",
+    "canonical_name": "UpLabs",
+    "source_url": "https://www.ycombinator.com/companies/uplabs",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "WorldCover",
+    "canonical_name": "WorldCover",
+    "source_url": "https://www.ycombinator.com/companies/worldcover",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Able Health",
+    "canonical_name": "Able Health",
+    "source_url": "https://www.ycombinator.com/companies/able-health",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Truebill",
+    "canonical_name": "Truebill",
+    "source_url": "https://www.ycombinator.com/companies/truebill",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Chillabit",
+    "canonical_name": "Chillabit",
+    "source_url": "https://www.ycombinator.com/companies/chillabit",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Deako",
+    "canonical_name": "Deako",
+    "source_url": "https://www.ycombinator.com/companies/deako",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "DoseDr",
+    "canonical_name": "DoseDr",
+    "source_url": "https://www.ycombinator.com/companies/dosedr",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Copia",
+    "canonical_name": "Copia",
+    "source_url": "https://www.ycombinator.com/companies/copia",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Gigwell",
+    "canonical_name": "Gigwell",
+    "source_url": "https://www.ycombinator.com/companies/gigwell",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "InnoVein",
+    "canonical_name": "InnoVein",
+    "source_url": "https://www.ycombinator.com/companies/innovein",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Inevitable Tech",
+    "canonical_name": "Inevitable Tech",
+    "source_url": "https://www.ycombinator.com/companies/inevitable-tech",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "LendEDU",
+    "canonical_name": "LendEDU",
+    "source_url": "https://www.ycombinator.com/companies/lendedu",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Luminist Labs",
+    "canonical_name": "Luminist Labs",
+    "source_url": "https://www.ycombinator.com/companies/luminist-labs",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Meter Feeder",
+    "canonical_name": "Meter Feeder",
+    "source_url": "https://www.ycombinator.com/companies/meter-feeder",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "MineralSoft",
+    "canonical_name": "MineralSoft",
+    "source_url": "https://www.ycombinator.com/companies/mineralsoft",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "PocketSuite",
+    "canonical_name": "PocketSuite",
+    "source_url": "https://www.ycombinator.com/companies/pocketsuite",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Pulpix",
+    "canonical_name": "Pulpix",
+    "source_url": "https://www.ycombinator.com/companies/pulpix",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Revl",
+    "canonical_name": "Revl",
+    "source_url": "https://www.ycombinator.com/companies/revl",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Paystack",
+    "canonical_name": "Paystack",
+    "source_url": "https://www.ycombinator.com/companies/paystack",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Bus.com",
+    "canonical_name": "Bus.com",
+    "source_url": "https://www.ycombinator.com/companies/bus-com",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Unima",
+    "canonical_name": "Unima",
+    "source_url": "https://www.ycombinator.com/companies/unima",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Enflux",
+    "canonical_name": "Enflux",
+    "source_url": "https://www.ycombinator.com/companies/enflux",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Goodybag",
+    "canonical_name": "Goodybag",
+    "source_url": "https://www.ycombinator.com/companies/goodybag",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Open Motors",
+    "canonical_name": "Open Motors",
+    "source_url": "https://www.ycombinator.com/companies/open-motors",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Start Closing",
+    "canonical_name": "Start Closing",
+    "source_url": "https://www.ycombinator.com/companies/start-closing",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "MailTime",
+    "canonical_name": "MailTime",
+    "source_url": "https://www.ycombinator.com/companies/mailtime",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Monthli",
+    "canonical_name": "Monthli",
+    "source_url": "https://www.ycombinator.com/companies/monthli",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Opentrons",
+    "canonical_name": "Opentrons",
+    "source_url": "https://www.ycombinator.com/companies/opentrons",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Castle",
+    "canonical_name": "Castle",
+    "source_url": "https://www.ycombinator.com/companies/castle",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Castle",
+    "canonical_name": "Castle",
+    "source_url": "https://www.ycombinator.com/companies/castle-2",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Netomi",
+    "canonical_name": "Netomi",
+    "source_url": "https://www.ycombinator.com/companies/netomi",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Superside",
+    "canonical_name": "Superside",
+    "source_url": "https://www.ycombinator.com/companies/superside",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "ConstructVR",
+    "canonical_name": "ConstructVR",
+    "source_url": "https://www.ycombinator.com/companies/constructvr",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Function of Beauty",
+    "canonical_name": "Function of Beauty",
+    "source_url": "https://www.ycombinator.com/companies/function-of-beauty",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Luciq (formerly Instabug)",
+    "canonical_name": "Luciq (formerly Instabug)",
+    "source_url": "https://www.ycombinator.com/companies/luciq",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Interstate Analytics",
+    "canonical_name": "Interstate Analytics",
+    "source_url": "https://www.ycombinator.com/companies/interstate-analytics",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Patchwork Security",
+    "canonical_name": "Patchwork Security",
+    "source_url": "https://www.ycombinator.com/companies/patchwork-security",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Pave",
+    "canonical_name": "Pave",
+    "source_url": "https://www.ycombinator.com/companies/pave",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Podium",
+    "canonical_name": "Podium",
+    "source_url": "https://www.ycombinator.com/companies/podium",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Salt Security",
+    "canonical_name": "Salt Security",
+    "source_url": "https://www.ycombinator.com/companies/salt-security",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Apollo.io",
+    "canonical_name": "Apollo.io",
+    "source_url": "https://www.ycombinator.com/companies/apollo-io",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Poppy",
+    "canonical_name": "Poppy",
+    "source_url": "https://www.ycombinator.com/companies/poppy",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Anchor Health",
+    "canonical_name": "Anchor Health",
+    "source_url": "https://www.ycombinator.com/companies/anchor-health",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Thunkable",
+    "canonical_name": "Thunkable",
+    "source_url": "https://www.ycombinator.com/companies/thunkable",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Plato",
+    "canonical_name": "Plato",
+    "source_url": "https://www.ycombinator.com/companies/plato",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Lynks",
+    "canonical_name": "Lynks",
+    "source_url": "https://www.ycombinator.com/companies/lynks",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Emburse",
+    "canonical_name": "Emburse",
+    "source_url": "https://www.ycombinator.com/companies/emburse",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Gecko Robotics",
+    "canonical_name": "Gecko Robotics",
+    "source_url": "https://www.ycombinator.com/companies/gecko-robotics",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "GoLorry",
+    "canonical_name": "GoLorry",
+    "source_url": "https://www.ycombinator.com/companies/golorry",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "HistoWiz",
+    "canonical_name": "HistoWiz",
+    "source_url": "https://www.ycombinator.com/companies/histowiz",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Landed",
+    "canonical_name": "Landed",
+    "source_url": "https://www.ycombinator.com/companies/landed",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "mRelief",
+    "canonical_name": "mRelief",
+    "source_url": "https://www.ycombinator.com/companies/mrelief",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "NetBeez",
+    "canonical_name": "NetBeez",
+    "source_url": "https://www.ycombinator.com/companies/netbeez",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Redspread",
+    "canonical_name": "Redspread",
+    "source_url": "https://www.ycombinator.com/companies/redspread",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "Caper",
+    "canonical_name": "Caper",
+    "source_url": "https://www.ycombinator.com/companies/caper",
+    "method": "normalized_exact"
+  },
+  {
+    "raw_name": "TRAC",
+    "canonical_name": "TRAC",
+    "source_url": "https://www.ycombinator.com/companies/trac",
+    "method": "normalized_exact"
+  }
+]

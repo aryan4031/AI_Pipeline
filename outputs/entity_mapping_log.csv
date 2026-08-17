@@ -1,0 +1,1001 @@
+raw_name,canonical_name,source_url,method
+CircuitHub,CircuitHub,https://www.ycombinator.com/companies/circuithub,normalized_exact
+iCracked,iCracked,https://www.ycombinator.com/companies/icracked,normalized_exact
+42Floors,42Floors,https://www.ycombinator.com/companies/42floors,normalized_exact
+PlanGrid,PlanGrid,https://www.ycombinator.com/companies/plangrid,normalized_exact
+WireOver,WireOver,https://www.ycombinator.com/companies/wireover,normalized_exact
+The Muse,The Muse,https://www.ycombinator.com/companies/the-muse,normalized_exact
+SendHub,SendHub,https://www.ycombinator.com/companies/sendhub,normalized_exact
+Hipmob,Hipmob,https://www.ycombinator.com/companies/hipmob,normalized_exact
+MyVR,MyVR,https://www.ycombinator.com/companies/myvr,normalized_exact
+HireArt,HireArt,https://www.ycombinator.com/companies/hireart,normalized_exact
+Amiato,Amiato,https://www.ycombinator.com/companies/amiato,normalized_exact
+Medigram,Medigram,https://www.ycombinator.com/companies/medigram,normalized_exact
+Couple,Couple,https://www.ycombinator.com/companies/couple,normalized_exact
+HackPad,HackPad,https://www.ycombinator.com/companies/hackpad,normalized_exact
+Rescale,Rescale,https://www.ycombinator.com/companies/rescale,normalized_exact
+SlidePay,SlidePay,https://www.ycombinator.com/companies/slidepay,normalized_exact
+Tap to Learn,Tap to Learn,https://www.ycombinator.com/companies/tap-to-learn,normalized_exact
+Optilly/Installmonetizer,Optilly/Installmonetizer,https://www.ycombinator.com/companies/optilly-installmonetizer,normalized_exact
+BookSolid,BookSolid,https://www.ycombinator.com/companies/booksolid,normalized_exact
+Gusto,Gusto,https://www.ycombinator.com/companies/gusto,normalized_exact
+FamilyLeaf,FamilyLeaf,https://www.ycombinator.com/companies/familyleaf,normalized_exact
+Marft,Marft,https://www.ycombinator.com/companies/marft,normalized_exact
+Minefold,Minefold,https://www.ycombinator.com/companies/minefold,normalized_exact
+Zipio,Zipio,https://www.ycombinator.com/companies/zipio,normalized_exact
+Chute,Chute,https://www.ycombinator.com/companies/chute,normalized_exact
+Matterport,Matterport,https://www.ycombinator.com/companies/matterport,normalized_exact
+Shoptiques,Shoptiques,https://www.ycombinator.com/companies/shoptiques,normalized_exact
+CleverDeck,CleverDeck,https://www.ycombinator.com/companies/cleverdeck,normalized_exact
+Make School,Make School,https://www.ycombinator.com/companies/make-school,normalized_exact
+Pixelapse,Pixelapse,https://www.ycombinator.com/companies/pixelapse,normalized_exact
+Screenleap,Screenleap,https://www.ycombinator.com/companies/screenleap-inc,normalized_exact
+Talkray (TiKL),Talkray (TiKL),https://www.ycombinator.com/companies/talkray-tikl,normalized_exact
+Zillabyte,Zillabyte,https://www.ycombinator.com/companies/zillabyte,normalized_exact
+Exec,Exec,https://www.ycombinator.com/companies/exec,normalized_exact
+Grouper,Grouper,https://www.ycombinator.com/companies/grouper,normalized_exact
+Amplitude,Amplitude,https://www.ycombinator.com/companies/amplitude,normalized_exact
+LendUp,LendUp,https://www.ycombinator.com/companies/lendup,normalized_exact
+Tilt,Tilt,https://www.ycombinator.com/companies/tilt,normalized_exact
+Brace,Brace,https://www.ycombinator.com/companies/brace,normalized_exact
+Swiftype,Swiftype,https://www.ycombinator.com/companies/swiftype,normalized_exact
+LVL6,LVL6,https://www.ycombinator.com/companies/lvl6,normalized_exact
+BarSense,BarSense,https://www.ycombinator.com/companies/barsense,normalized_exact
+FarmLogs,FarmLogs,https://www.ycombinator.com/companies/farmlogs,normalized_exact
+99dresses,99dresses,https://www.ycombinator.com/companies/99dresses,normalized_exact
+Authy,Authy,https://www.ycombinator.com/companies/authy,normalized_exact
+Flutter,Flutter,https://www.ycombinator.com/companies/flutter,normalized_exact
+Fond,Fond,https://www.ycombinator.com/companies/fond,normalized_exact
+Per Vices,Per Vices,https://www.ycombinator.com/companies/per-vices,normalized_exact
+Loom,Loom,https://www.ycombinator.com/companies/loom,normalized_exact
+Documents.Me,Documents.Me,https://www.ycombinator.com/companies/documents-me,normalized_exact
+Ark,Ark,https://www.ycombinator.com/companies/ark,normalized_exact
+SolidStage,SolidStage,https://www.ycombinator.com/companies/solidstage,normalized_exact
+YourMechanic,YourMechanic,https://www.ycombinator.com/companies/yourmechanic,normalized_exact
+Priceonomics,Priceonomics,https://www.ycombinator.com/companies/priceonomics,normalized_exact
+Sendwave,Sendwave,https://www.ycombinator.com/companies/sendwave,normalized_exact
+Glider,Glider,https://www.ycombinator.com/companies/glider,normalized_exact
+Medmonk,Medmonk,https://www.ycombinator.com/companies/medmonk,normalized_exact
+Carsabi,Carsabi,https://www.ycombinator.com/companies/carsabi,normalized_exact
+Y Combinator,Y Combinator,https://www.ycombinator.com/companies/y-combinator,normalized_exact
+Socialcam,Socialcam,https://www.ycombinator.com/companies/socialcam,normalized_exact
+GiveSpark,GiveSpark,https://www.ycombinator.com/companies/givespark,normalized_exact
+Shopular,Shopular,https://www.ycombinator.com/companies/shopular,normalized_exact
+Picplum,Picplum,https://www.ycombinator.com/companies/picplum,normalized_exact
+Freshplum,Freshplum,https://www.ycombinator.com/companies/freshplum,normalized_exact
+Clutch,Clutch,https://www.ycombinator.com/companies/clutch,normalized_exact
+Apollo,Apollo,https://www.ycombinator.com/companies/apollo,normalized_exact
+HackerRank,HackerRank,https://www.ycombinator.com/companies/hackerrank,normalized_exact
+Stypi,Stypi,https://www.ycombinator.com/companies/stypi,normalized_exact
+Genius,Genius,https://www.ycombinator.com/companies/genius,normalized_exact
+OneSignal,OneSignal,https://www.ycombinator.com/companies/onesignal,normalized_exact
+Zigfu,Zigfu,https://www.ycombinator.com/companies/zigfu,normalized_exact
+PayDragon,PayDragon,https://www.ycombinator.com/companies/paydragon,normalized_exact
+Aisle50,Aisle50,https://www.ycombinator.com/companies/aisle50,normalized_exact
+Debteye,Debteye,https://www.ycombinator.com/companies/debteye,normalized_exact
+Proxino,Proxino,https://www.ycombinator.com/companies/proxino,normalized_exact
+Streak,Streak,https://www.ycombinator.com/companies/streak,normalized_exact
+Science Exchange,Science Exchange,https://www.ycombinator.com/companies/science-exchange,normalized_exact
+PhoneSys,PhoneSys,https://www.ycombinator.com/companies/phonesys,normalized_exact
+Quartzy,Quartzy,https://www.ycombinator.com/companies/quartzy,normalized_exact
+Codecademy,Codecademy,https://www.ycombinator.com/companies/codecademy,normalized_exact
+Cryptoseal,Cryptoseal,https://www.ycombinator.com/companies/cryptoseal,normalized_exact
+Segment,Segment,https://www.ycombinator.com/companies/segment,normalized_exact
+Citus Data,Citus Data,https://www.ycombinator.com/companies/citus-data,normalized_exact
+AgileMD,AgileMD,https://www.ycombinator.com/companies/agilemd,normalized_exact
+Clerky,Clerky,https://www.ycombinator.com/companies/clerky,normalized_exact
+Quad,Quad,https://www.ycombinator.com/companies/quad,normalized_exact
+Dubjoy,Dubjoy,https://www.ycombinator.com/companies/dubjoy,normalized_exact
+Zenbox,Zenbox,https://www.ycombinator.com/companies/zenbox,normalized_exact
+Realm,Realm,https://www.ycombinator.com/companies/realm,normalized_exact
+Firebase,Firebase,https://www.ycombinator.com/companies/firebase,normalized_exact
+GoCardless,GoCardless,https://www.ycombinator.com/companies/gocardless,normalized_exact
+Pagelever,Pagelever,https://www.ycombinator.com/companies/pagelever,normalized_exact
+MarketBrief,MarketBrief,https://www.ycombinator.com/companies/marketbrief,normalized_exact
+Fobo,Fobo,https://www.ycombinator.com/companies/fobo,normalized_exact
+Sift,Sift,https://www.ycombinator.com/companies/sift,normalized_exact
+Verbling,Verbling,https://www.ycombinator.com/companies/verbling,normalized_exact
+Embark,Embark,https://www.ycombinator.com/companies/embark,normalized_exact
+LeadGenius,LeadGenius,https://www.ycombinator.com/companies/leadgenius,normalized_exact
+Caviar,Caviar,https://www.ycombinator.com/companies/caviar,normalized_exact
+Interstate,Interstate,https://www.ycombinator.com/companies/interstate,normalized_exact
+Everyme,Everyme,https://www.ycombinator.com/companies/everyme,normalized_exact
+Opez,Opez,https://www.ycombinator.com/companies/opez,normalized_exact
+MixRank,MixRank,https://www.ycombinator.com/companies/mixrank,normalized_exact
+Kicksend,Kicksend,https://www.ycombinator.com/companies/kicksend,normalized_exact
+Videopixie,Videopixie,https://www.ycombinator.com/companies/videopixie,normalized_exact
+Vapor,Vapor,https://www.ycombinator.com/companies/vapor,normalized_exact
+Launchpad Toys,Launchpad Toys,https://www.ycombinator.com/companies/launchpad-toys,normalized_exact
+Imgix,Imgix,https://www.ycombinator.com/companies/imgix,normalized_exact
+Compose,Compose,https://www.ycombinator.com/companies/compose,normalized_exact
+GlassMap,GlassMap,https://www.ycombinator.com/companies/glassmap,normalized_exact
+Vidyard,Vidyard,https://www.ycombinator.com/companies/vidyard,normalized_exact
+Leaky,Leaky,https://www.ycombinator.com/companies/leaky,normalized_exact
+Ridejoy,Ridejoy,https://www.ycombinator.com/companies/ridejoy,normalized_exact
+TapEngage,TapEngage,https://www.ycombinator.com/companies/tapengage,normalized_exact
+Snapjoy,Snapjoy,https://www.ycombinator.com/companies/snapjoy,normalized_exact
+Perfect Audience,Perfect Audience,https://www.ycombinator.com/companies/perfect-audience,normalized_exact
+Rentobo,Rentobo,https://www.ycombinator.com/companies/rentobo,normalized_exact
+Draft,Draft,https://www.ycombinator.com/companies/draft,normalized_exact
+Parse,Parse,https://www.ycombinator.com/companies/parse,normalized_exact
+Zeus,Zeus,https://www.ycombinator.com/companies/zeus,normalized_exact
+Userfox,Userfox,https://www.ycombinator.com/companies/userfox,normalized_exact
+Automatic,Automatic,https://www.ycombinator.com/companies/automatic,normalized_exact
+Hungry Labs,Hungry Labs,https://www.ycombinator.com/companies/hungry-labs,normalized_exact
+Inporia,Inporia,https://www.ycombinator.com/companies/inporia,normalized_exact
+Upverter,Upverter,https://www.ycombinator.com/companies/upverter,normalized_exact
+SingleStore,SingleStore,https://www.ycombinator.com/companies/singlestore,normalized_exact
+Beetailer,Beetailer,https://www.ycombinator.com/companies/beetailer,normalized_exact
+TellFi,TellFi,https://www.ycombinator.com/companies/tellfi,normalized_exact
+Assembled,Assembled,https://www.ycombinator.com/companies/assembled,normalized_exact
+Talkable,Talkable,https://www.ycombinator.com/companies/talkable,normalized_exact
+FitFu,FitFu,https://www.ycombinator.com/companies/fitfu,normalized_exact
+AppHarbor,AppHarbor,https://www.ycombinator.com/companies/appharbor,normalized_exact
+Tumult,Tumult,https://www.ycombinator.com/companies/tumult,normalized_exact
+Earbits,Earbits,https://www.ycombinator.com/companies/earbits,normalized_exact
+Acunote,Acunote,https://www.ycombinator.com/companies/acunote,normalized_exact
+Sendoid,Sendoid,https://www.ycombinator.com/companies/sendoid,normalized_exact
+HelloSign,HelloSign,https://www.ycombinator.com/companies/hellosign,normalized_exact
+Instapainting,Instapainting,https://www.ycombinator.com/companies/instapainting,normalized_exact
+You Got Listings,You Got Listings,https://www.ycombinator.com/companies/you-got-listings-inc,normalized_exact
+Hotspots,Hotspots,https://www.ycombinator.com/companies/hotspots,normalized_exact
+Tremendous,Tremendous,https://www.ycombinator.com/companies/tremendous,normalized_exact
+Custora,Custora,https://www.ycombinator.com/companies/custora,normalized_exact
+Comprehend,Comprehend,https://www.ycombinator.com/companies/comprehend,normalized_exact
+Humble Bundle,Humble Bundle,https://www.ycombinator.com/companies/humble-bundle,normalized_exact
+Pebble,Pebble,https://www.ycombinator.com/companies/pebble,normalized_exact
+Hyperink,Hyperink,https://www.ycombinator.com/companies/hyperink,normalized_exact
+Insight Data Science,Insight Data Science,https://www.ycombinator.com/companies/insight-data-science,normalized_exact
+Convore,Convore,https://www.ycombinator.com/companies/convore,normalized_exact
+Flotype,Flotype,https://www.ycombinator.com/companies/flotype,normalized_exact
+Fivestars,Fivestars,https://www.ycombinator.com/companies/fivestars,normalized_exact
+Apportable,Apportable,https://www.ycombinator.com/companies/apportable,normalized_exact
+Close,Close,https://www.ycombinator.com/companies/close,normalized_exact
+Balanced,Balanced,https://www.ycombinator.com/companies/balanced,normalized_exact
+Mailgun,Mailgun,https://www.ycombinator.com/companies/mailgun,normalized_exact
+Tutorspree,Tutorspree,https://www.ycombinator.com/companies/tutorspree,normalized_exact
+Mino Games,Mino Games,https://www.ycombinator.com/companies/mino-games,normalized_exact
+Lanyrd,Lanyrd,https://www.ycombinator.com/companies/lanyrd,normalized_exact
+TrustEgg,TrustEgg,https://www.ycombinator.com/companies/trustegg,normalized_exact
+Siasto,Siasto,https://www.ycombinator.com/companies/siasto,normalized_exact
+GOAT Group,GOAT Group,https://www.ycombinator.com/companies/goat-group,normalized_exact
+OrderAhead,OrderAhead,https://www.ycombinator.com/companies/orderahead,normalized_exact
+DrChrono,DrChrono,https://www.ycombinator.com/companies/drchrono,normalized_exact
+Zerocater,Zerocater,https://www.ycombinator.com/companies/zerocater,normalized_exact
+Storyworth,Storyworth,https://www.ycombinator.com/companies/storyworth,normalized_exact
+TalkBin,TalkBin,https://www.ycombinator.com/companies/talkbin,normalized_exact
+Venuetastic,Venuetastic,https://www.ycombinator.com/companies/venuetastic,normalized_exact
+SimplyListed,SimplyListed,https://www.ycombinator.com/companies/simplylisted,normalized_exact
+Chartio,Chartio,https://www.ycombinator.com/companies/chartio,normalized_exact
+Presto,Presto,https://www.ycombinator.com/companies/presto,normalized_exact
+Hipmunk,Hipmunk,https://www.ycombinator.com/companies/hipmunk,normalized_exact
+Teevox,Teevox,https://www.ycombinator.com/companies/teevox,normalized_exact
+Rapportive,Rapportive,https://www.ycombinator.com/companies/rapportive,normalized_exact
+Recurse Center,Recurse Center,https://www.ycombinator.com/companies/recurse-center,normalized_exact
+Simperium,Simperium,https://www.ycombinator.com/companies/simperium,normalized_exact
+AeroFS,AeroFS,https://www.ycombinator.com/companies/aerofs,normalized_exact
+Chirply,Chirply,https://www.ycombinator.com/companies/chirply,normalized_exact
+Habit Labs,Habit Labs,https://www.ycombinator.com/companies/habit-labs,normalized_exact
+PadMapper,PadMapper,https://www.ycombinator.com/companies/padmapper,normalized_exact
+DemandSphere,DemandSphere,https://www.ycombinator.com/companies/demandsphere,normalized_exact
+AnyList,AnyList,https://www.ycombinator.com/companies/anylist,normalized_exact
+Brushes,Brushes,https://www.ycombinator.com/companies/brushes,normalized_exact
+Gantto,Gantto,https://www.ycombinator.com/companies/gantto,normalized_exact
+Homejoy,Homejoy,https://www.ycombinator.com/companies/homejoy,normalized_exact
+1000Memories,1000Memories,https://www.ycombinator.com/companies/1000memories,normalized_exact
+GazeHawk,GazeHawk,https://www.ycombinator.com/companies/gazehawk,normalized_exact
+Leftronic,Leftronic,https://www.ycombinator.com/companies/leftronic,normalized_exact
+Upbeat,Upbeat,https://www.ycombinator.com/companies/upbeat,normalized_exact
+Opzi,Opzi,https://www.ycombinator.com/companies/opzi,normalized_exact
+FutureAdvisor,FutureAdvisor,https://www.ycombinator.com/companies/futureadvisor,normalized_exact
+Docker,Docker,https://www.ycombinator.com/companies/docker,normalized_exact
+Post.fm,Post.fm,https://www.ycombinator.com/companies/post-fm,normalized_exact
+inDinero,inDinero,https://www.ycombinator.com/companies/indinero,normalized_exact
+WorkFlowy,WorkFlowy,https://www.ycombinator.com/companies/workflowy,normalized_exact
+PagerDuty,PagerDuty,https://www.ycombinator.com/companies/pagerduty,normalized_exact
+Ready For Zero,Ready For Zero,https://www.ycombinator.com/companies/ready-for-zero,normalized_exact
+MessageParty,MessageParty,https://www.ycombinator.com/companies/messageparty,normalized_exact
+Fanvibe,Fanvibe,https://www.ycombinator.com/companies/fanvibe,normalized_exact
+Fridge,Fridge,https://www.ycombinator.com/companies/fridge,normalized_exact
+Tapzilla,Tapzilla,https://www.ycombinator.com/companies/tapzilla,normalized_exact
+Whereoscope,Whereoscope,https://www.ycombinator.com/companies/whereoscope,normalized_exact
+AdGrok,AdGrok,https://www.ycombinator.com/companies/adgrok,normalized_exact
+Pribbit,Pribbit,https://www.ycombinator.com/companies/pribbit,normalized_exact
+Koduco,Koduco,https://www.ycombinator.com/companies/koduco,normalized_exact
+Mertado,Mertado,https://www.ycombinator.com/companies/mertado,normalized_exact
+500Friends,500Friends,https://www.ycombinator.com/companies/500friends,normalized_exact
+All Screen,All Screen,https://www.ycombinator.com/companies/all-screen,normalized_exact
+Crocodoc,Crocodoc,https://www.ycombinator.com/companies/crocodoc,normalized_exact
+Bitplay,Bitplay,https://www.ycombinator.com/companies/bitplay,normalized_exact
+Fabricly,Fabricly,https://www.ycombinator.com/companies/fabricly,normalized_exact
+Embedly,Embedly,https://www.ycombinator.com/companies/embedly,normalized_exact
+Creative Market,Creative Market,https://www.ycombinator.com/companies/creative-market,normalized_exact
+Nowmov,Nowmov,https://www.ycombinator.com/companies/nowmov,normalized_exact
+Optimizely,Optimizely,https://www.ycombinator.com/companies/optimizely,normalized_exact
+LaunchHear,LaunchHear,https://www.ycombinator.com/companies/launchhear,normalized_exact
+Zencoder,Zencoder,https://www.ycombinator.com/companies/zencoder,normalized_exact
+Cue,Cue,https://www.ycombinator.com/companies/cue,normalized_exact
+Answerly,Answerly,https://www.ycombinator.com/companies/answerly,normalized_exact
+OwnLocal,OwnLocal,https://www.ycombinator.com/companies/ownlocal,normalized_exact
+Zenedy,Zenedy,https://www.ycombinator.com/companies/zenedy,normalized_exact
+Gamador,Gamador,https://www.ycombinator.com/companies/gamador,normalized_exact
+Fithub,Fithub,https://www.ycombinator.com/companies/fithub,normalized_exact
+Cardpool,Cardpool,https://www.ycombinator.com/companies/cardpool,normalized_exact
+Movity,Movity,https://www.ycombinator.com/companies/movity,normalized_exact
+Etacts,Etacts,https://www.ycombinator.com/companies/etacts,normalized_exact
+Data Marketplace,Data Marketplace,https://www.ycombinator.com/companies/data-marketplace,normalized_exact
+Newslabs,Newslabs,https://www.ycombinator.com/companies/newslabs,normalized_exact
+Newcope,Newcope,https://www.ycombinator.com/companies/newcope,normalized_exact
+Infoharmoni,Infoharmoni,https://www.ycombinator.com/companies/infoharmoni,normalized_exact
+Notifo,Notifo,https://www.ycombinator.com/companies/notifo,normalized_exact
+Listia,Listia,https://www.ycombinator.com/companies/listia,normalized_exact
+Stripe,Stripe,https://www.ycombinator.com/companies/stripe,normalized_exact
+HighlightCam,HighlightCam,https://www.ycombinator.com/companies/highlightcam,normalized_exact
+DailyBooth,DailyBooth,https://www.ycombinator.com/companies/dailybooth,normalized_exact
+Bump,Bump,https://www.ycombinator.com/companies/bump,normalized_exact
+WePay,WePay,https://www.ycombinator.com/companies/wepay,normalized_exact
+Directed Edge,Directed Edge,https://www.ycombinator.com/companies/directed-edge,normalized_exact
+RethinkDB,RethinkDB,https://www.ycombinator.com/companies/rethinkdb,normalized_exact
+Jobspice,Jobspice,https://www.ycombinator.com/companies/jobspice,normalized_exact
+Mixpanel,Mixpanel,https://www.ycombinator.com/companies/mixpanel,normalized_exact
+Olark,Olark,https://www.ycombinator.com/companies/olark,normalized_exact
+Lockitron,Lockitron,https://www.ycombinator.com/companies/lockitron,normalized_exact
+CarWoo,CarWoo,https://www.ycombinator.com/companies/carwoo,normalized_exact
+Tuxebo,Tuxebo,https://www.ycombinator.com/companies/tuxebo,normalized_exact
+Fanchatter,Fanchatter,https://www.ycombinator.com/companies/fanchatter,normalized_exact
+Plurchase,Plurchase,https://www.ycombinator.com/companies/plurchase,normalized_exact
+GraffitiGeo,GraffitiGeo,https://www.ycombinator.com/companies/graffitigeo,normalized_exact
+Flightcaster,Flightcaster,https://www.ycombinator.com/companies/flightcaster,normalized_exact
+NudgePad,NudgePad,https://www.ycombinator.com/companies/nudgepad,normalized_exact
+RentHop,RentHop,https://www.ycombinator.com/companies/renthop,normalized_exact
+Lingt,Lingt,https://www.ycombinator.com/companies/lingt,normalized_exact
+RoboHR,RoboHR,https://www.ycombinator.com/companies/robohr,normalized_exact
+AdThrow,AdThrow,https://www.ycombinator.com/companies/adthrow,normalized_exact
+Stackq,Stackq,https://www.ycombinator.com/companies/stackq,normalized_exact
+Wakemate,Wakemate,https://www.ycombinator.com/companies/wakemate,normalized_exact
+Instantq,Instantq,https://www.ycombinator.com/companies/instantq,normalized_exact
+Recurious,Recurious,https://www.ycombinator.com/companies/recurious,normalized_exact
+Skysheet,Skysheet,https://www.ycombinator.com/companies/skysheet,normalized_exact
+Heyzap,Heyzap,https://www.ycombinator.com/companies/heyzap,normalized_exact
+Wattvision,Wattvision,https://www.ycombinator.com/companies/wattvision,normalized_exact
+Foodoro,Foodoro,https://www.ycombinator.com/companies/foodoro,normalized_exact
+Volantio,Volantio,https://www.ycombinator.com/companies/volantio,normalized_exact
+Airbnb,Airbnb,https://www.ycombinator.com/companies/airbnb,normalized_exact
+Divvyshot,Divvyshot,https://www.ycombinator.com/companies/divvyshot,normalized_exact
+reMail,reMail,https://www.ycombinator.com/companies/remail,normalized_exact
+Echodio,Echodio,https://www.ycombinator.com/companies/echodio,normalized_exact
+Cloudkick,Cloudkick,https://www.ycombinator.com/companies/cloudkick,normalized_exact
+Spaces Life,Spaces Life,https://www.ycombinator.com/companies/spaces-life,normalized_exact
+Picurio,Picurio,https://www.ycombinator.com/companies/picurio,normalized_exact
+Nambii,Nambii,https://www.ycombinator.com/companies/nambii,normalized_exact
+Voxli,Voxli,https://www.ycombinator.com/companies/voxli,normalized_exact
+PetaSales,PetaSales,https://www.ycombinator.com/companies/petasales,normalized_exact
+Posterous,Posterous,https://www.ycombinator.com/companies/posterous,normalized_exact
+Poll Everywhere,Poll Everywhere,https://www.ycombinator.com/companies/poll-everywhere,normalized_exact
+OhLife,OhLife,https://www.ycombinator.com/companies/ohlife,normalized_exact
+Cloudant,Cloudant,https://www.ycombinator.com/companies/cloudant,normalized_exact
+Job Alchemist,Job Alchemist,https://www.ycombinator.com/companies/job-alchemist,normalized_exact
+Frogmetrics,Frogmetrics,https://www.ycombinator.com/companies/frogmetrics,normalized_exact
+Anyvite,Anyvite,https://www.ycombinator.com/companies/anyvite,normalized_exact
+CO2Stats,CO2Stats,https://www.ycombinator.com/companies/co2stats,normalized_exact
+JustSpotted,JustSpotted,https://www.ycombinator.com/companies/justspotted,normalized_exact
+Picwing,Picwing,https://www.ycombinator.com/companies/picwing,normalized_exact
+BackType,BackType,https://www.ycombinator.com/companies/backtype,normalized_exact
+Precognate,Precognate,https://www.ycombinator.com/companies/precognate,normalized_exact
+Youlicit,Youlicit,https://www.ycombinator.com/companies/youlicit,normalized_exact
+Team Apart,Team Apart,https://www.ycombinator.com/companies/team-apart,normalized_exact
+Claimspotting,Claimspotting,https://www.ycombinator.com/companies/claimspotting,normalized_exact
+Ticket Stumbler,Ticket Stumbler,https://www.ycombinator.com/companies/ticket-stumbler,normalized_exact
+Snipd,Snipd,https://www.ycombinator.com/companies/snipd,normalized_exact
+Popcuts,Popcuts,https://www.ycombinator.com/companies/popcuts,normalized_exact
+People & Pages,People & Pages,https://www.ycombinator.com/companies/people-and-pages,normalized_exact
+PlayReader,PlayReader,https://www.ycombinator.com/companies/playreader,normalized_exact
+Treehouse,Treehouse,https://www.ycombinator.com/companies/treehouse,normalized_exact
+Slinkset,Slinkset,https://www.ycombinator.com/companies/slinkset,normalized_exact
+Trigger,Trigger,https://www.ycombinator.com/companies/trigger,normalized_exact
+RescueTime,RescueTime,https://www.ycombinator.com/companies/rescuetime,normalized_exact
+A Thinking Ape,A Thinking Ape,https://www.ycombinator.com/companies/a-thinking-ape,normalized_exact
+Ninite,Ninite,https://www.ycombinator.com/companies/ninite,normalized_exact
+Machine Zone,Machine Zone,https://www.ycombinator.com/companies/machine-zone,normalized_exact
+MightyQuiz,MightyQuiz,https://www.ycombinator.com/companies/mightyquiz,normalized_exact
+FathomDB,FathomDB,https://www.ycombinator.com/companies/fathomdb,normalized_exact
+Omnisio,Omnisio,https://www.ycombinator.com/companies/omnisio,normalized_exact
+Heroku,Heroku,https://www.ycombinator.com/companies/heroku,normalized_exact
+280 North,280 North,https://www.ycombinator.com/companies/280-north,normalized_exact
+Wundrbar,Wundrbar,https://www.ycombinator.com/companies/wundrbar,normalized_exact
+Socialbrowse,Socialbrowse,https://www.ycombinator.com/companies/socialbrowse,normalized_exact
+Mixwit,Mixwit,https://www.ycombinator.com/companies/mixwit,normalized_exact
+Tipjoy,Tipjoy,https://www.ycombinator.com/companies/tipjoy,normalized_exact
+Kirkland North,Kirkland North,https://www.ycombinator.com/companies/kirkland-north,normalized_exact
+Deluux,Deluux,https://www.ycombinator.com/companies/deluux,normalized_exact
+YumDots,YumDots,https://www.ycombinator.com/companies/yumdots,normalized_exact
+Snaptalent,Snaptalent,https://www.ycombinator.com/companies/snaptalent,normalized_exact
+Insoshi,Insoshi,https://www.ycombinator.com/companies/insoshi,normalized_exact
+Joberator,Joberator,https://www.ycombinator.com/companies/joberator,normalized_exact
+BitSample,BitSample,https://www.ycombinator.com/companies/bitsample,normalized_exact
+Songkick,Songkick,https://www.ycombinator.com/companies/songkick,normalized_exact
+Dropbox,Dropbox,https://www.ycombinator.com/companies/dropbox,normalized_exact
+Blue Frog Gaming,Blue Frog Gaming,https://www.ycombinator.com/companies/blue-frog-gaming,normalized_exact
+Disqus,Disqus,https://www.ycombinator.com/companies/disqus,normalized_exact
+Bountii,Bountii,https://www.ycombinator.com/companies/bountii,normalized_exact
+Hello Chair,Hello Chair,https://www.ycombinator.com/companies/hello-chair,normalized_exact
+iJigg/Top440,iJigg/Top440,https://www.ycombinator.com/companies/ijigg-top440,normalized_exact
+Splashup,Splashup,https://www.ycombinator.com/companies/splashup,normalized_exact
+ContestMachine,ContestMachine,https://www.ycombinator.com/companies/contestmachine,normalized_exact
+ZumoDrive,ZumoDrive,https://www.ycombinator.com/companies/zumodrive,normalized_exact
+SocialPicks,SocialPicks,https://www.ycombinator.com/companies/socialpicks,normalized_exact
+Clickpass,Clickpass,https://www.ycombinator.com/companies/clickpass,normalized_exact
+Appjet,Appjet,https://www.ycombinator.com/companies/appjet,normalized_exact
+Anywhere.FM,Anywhere.FM,https://www.ycombinator.com/companies/anywhere-fm,normalized_exact
+Reble,Reble,https://www.ycombinator.com/companies/reble,normalized_exact
+Meetyu,Meetyu,https://www.ycombinator.com/companies/meetyu,normalized_exact
+Fuzzwich,Fuzzwich,https://www.ycombinator.com/companies/fuzzwich,normalized_exact
+Eivod,Eivod,https://www.ycombinator.com/companies/eivod,normalized_exact
+Biographicon,Biographicon,https://www.ycombinator.com/companies/biographicon,normalized_exact
+Virtualmin,Virtualmin,https://www.ycombinator.com/companies/virtualmin,normalized_exact
+Weebly,Weebly,https://www.ycombinator.com/companies/weebly,normalized_exact
+Tsumobi,Tsumobi,https://www.ycombinator.com/companies/tsumobi,normalized_exact
+Octopart,Octopart,https://www.ycombinator.com/companies/octopart,normalized_exact
+Buxfer,Buxfer,https://www.ycombinator.com/companies/buxfer,normalized_exact
+Zenter,Zenter,https://www.ycombinator.com/companies/zenter,normalized_exact
+Auctomatic,Auctomatic,https://www.ycombinator.com/companies/auctomatic,normalized_exact
+WriteWith,WriteWith,https://www.ycombinator.com/companies/writewith,normalized_exact
+Whitenoise,Whitenoise,https://www.ycombinator.com/companies/whitenoise,normalized_exact
+View3,View3,https://www.ycombinator.com/companies/view3,normalized_exact
+Socialmoth,Socialmoth,https://www.ycombinator.com/companies/socialmoth,normalized_exact
+Heysan,Heysan,https://www.ycombinator.com/companies/heysan,normalized_exact
+Xobni,Xobni,https://www.ycombinator.com/companies/xobni,normalized_exact
+Scribd,Scribd,https://www.ycombinator.com/companies/scribd,normalized_exact
+OMGPop,OMGPop,https://www.ycombinator.com/companies/omgpop,normalized_exact
+Jamglue,Jamglue,https://www.ycombinator.com/companies/jamglue,normalized_exact
+Thinkature,Thinkature,https://www.ycombinator.com/companies/thinkature,normalized_exact
+Talkito,Talkito,https://www.ycombinator.com/companies/talkito,normalized_exact
+Shoutfit,Shoutfit,https://www.ycombinator.com/companies/shoutfit,normalized_exact
+Pollground,Pollground,https://www.ycombinator.com/companies/pollground,normalized_exact
+Zanbazaar,Zanbazaar,https://www.ycombinator.com/companies/zanbazaar,normalized_exact
+Likebetter,Likebetter,https://www.ycombinator.com/companies/likebetter,normalized_exact
+Jumpchat,Jumpchat,https://www.ycombinator.com/companies/jumpchat,normalized_exact
+Inkling,Inkling,https://www.ycombinator.com/companies/inkling,normalized_exact
+Clustrix,Clustrix,https://www.ycombinator.com/companies/clustrix,normalized_exact
+Snipshot,Snipshot,https://www.ycombinator.com/companies/snipshot,normalized_exact
+Project Wedding,Project Wedding,https://www.ycombinator.com/companies/project-wedding,normalized_exact
+Wufoo,Wufoo,https://www.ycombinator.com/companies/wufoo,normalized_exact
+Flagr,Flagr,https://www.ycombinator.com/companies/flagr,normalized_exact
+Audiobeta,Audiobeta,https://www.ycombinator.com/companies/audiobeta,normalized_exact
+Loopt,Loopt,https://www.ycombinator.com/companies/loopt,normalized_exact
+TextPayMe,TextPayMe,https://www.ycombinator.com/companies/textpayme,normalized_exact
+Clickfacts,Clickfacts,https://www.ycombinator.com/companies/clickfacts,normalized_exact
+Simmery,Simmery,https://www.ycombinator.com/companies/simmery,normalized_exact
+Memamp,Memamp,https://www.ycombinator.com/companies/memamp,normalized_exact
+Kiko,Kiko,https://www.ycombinator.com/companies/kiko,normalized_exact
+Reddit,Reddit,https://www.ycombinator.com/companies/reddit,normalized_exact
+Infogami,Infogami,https://www.ycombinator.com/companies/infogami,normalized_exact
+Mixed Media Labs,Mixed Media Labs,https://www.ycombinator.com/companies/mixed-media-labs,normalized_exact
+Twitch,Twitch,https://www.ycombinator.com/companies/twitch,normalized_exact
+Parakey,Parakey,https://www.ycombinator.com/companies/parakey,normalized_exact
+TomoGuides,TomoGuides,https://www.ycombinator.com/companies/tomoguides,normalized_exact
+Pixate,Pixate,https://www.ycombinator.com/companies/pixate,normalized_exact
+Knowmia,Knowmia,https://www.ycombinator.com/companies/knowmia,normalized_exact
+Boosted,Boosted,https://www.ycombinator.com/companies/boosted,normalized_exact
+ZeroMailer,ZeroMailer,https://www.ycombinator.com/companies/zeromailer,normalized_exact
+Canopy Labs,Canopy Labs,https://www.ycombinator.com/companies/canopy-labs,normalized_exact
+LeanMarket,LeanMarket,https://www.ycombinator.com/companies/leanmarket,normalized_exact
+Kamcord,Kamcord,https://www.ycombinator.com/companies/kamcord,normalized_exact
+Statwing,Statwing,https://www.ycombinator.com/companies/statwing,normalized_exact
+Rainforest,Rainforest,https://www.ycombinator.com/companies/rainforest,normalized_exact
+Imgfave,Imgfave,https://www.ycombinator.com/companies/imgfave,normalized_exact
+Fullstack Academy,Fullstack Academy,https://www.ycombinator.com/companies/fullstack-academy,normalized_exact
+OmniVirt,OmniVirt,https://www.ycombinator.com/companies/omnivirt,normalized_exact
+Arc,Arc,https://www.ycombinator.com/companies/arc,normalized_exact
+Streem,Streem,https://www.ycombinator.com/companies/streem,normalized_exact
+Mth Sense,Mth Sense,https://www.ycombinator.com/companies/mth-sense,normalized_exact
+Human Dx,Human Dx,https://www.ycombinator.com/companies/human-dx,normalized_exact
+Testmunk,Testmunk,https://www.ycombinator.com/companies/testmunk,normalized_exact
+HealthSherpa,HealthSherpa,https://www.ycombinator.com/companies/healthsherpa,normalized_exact
+Framebase,Framebase,https://www.ycombinator.com/companies/framebase,normalized_exact
+Mattermost,Mattermost,https://www.ycombinator.com/companies/mattermost,normalized_exact
+Airshared,Airshared,https://www.ycombinator.com/companies/airshared,normalized_exact
+Zentail,Zentail,https://www.ycombinator.com/companies/zentail,normalized_exact
+Soylent,Soylent,https://www.ycombinator.com/companies/soylent,normalized_exact
+DataNitro,DataNitro,https://www.ycombinator.com/companies/datanitro,normalized_exact
+Clever,Clever,https://www.ycombinator.com/companies/clever,normalized_exact
+Vayable,Vayable,https://www.ycombinator.com/companies/vayable,normalized_exact
+SmartAsset,SmartAsset,https://www.ycombinator.com/companies/smartasset,normalized_exact
+FundersClub,FundersClub,https://www.ycombinator.com/companies/fundersclub,normalized_exact
+Grid,Grid,https://www.ycombinator.com/companies/binary-thumb,normalized_exact
+Eligible,Eligible,https://www.ycombinator.com/companies/eligible,normalized_exact
+Crohnology (by Healthy Labs),Crohnology (by Healthy Labs),https://www.ycombinator.com/companies/crohnology-by-healthy-labs,normalized_exact
+BrainTripping,BrainTripping,https://www.ycombinator.com/companies/braintripping,normalized_exact
+Markupwand,Markupwand,https://www.ycombinator.com/companies/markupwand,normalized_exact
+Hiptype,Hiptype,https://www.ycombinator.com/companies/hiptype,normalized_exact
+Kippt,Kippt,https://www.ycombinator.com/companies/kippt,normalized_exact
+Easel,Easel,https://www.ycombinator.com/companies/easel,normalized_exact
+Hipset,Hipset,https://www.ycombinator.com/companies/hipset,normalized_exact
+FileStack,FileStack,https://www.ycombinator.com/companies/filestack,normalized_exact
+Collections,Collections,https://www.ycombinator.com/companies/collections,normalized_exact
+Dreamforge,Dreamforge,https://www.ycombinator.com/companies/dreamforge,normalized_exact
+Upwave,Upwave,https://www.ycombinator.com/companies/upwave,normalized_exact
+Lever,Lever,https://www.ycombinator.com/companies/lever,normalized_exact
+ReelSurfer,ReelSurfer,https://www.ycombinator.com/companies/reelsurfer,normalized_exact
+Keychain Logistics,Keychain Logistics,https://www.ycombinator.com/companies/keychain-logistics,normalized_exact
+OctaveWealth,OctaveWealth,https://www.ycombinator.com/companies/octavewealth,normalized_exact
+BufferBox,BufferBox,https://www.ycombinator.com/companies/bufferbox,normalized_exact
+Natero,Natero,https://www.ycombinator.com/companies/natero,normalized_exact
+Profig,Profig,https://www.ycombinator.com/companies/profig,normalized_exact
+Partnered,Partnered,https://www.ycombinator.com/companies/partnered,normalized_exact
+NewsBlur,NewsBlur,https://www.ycombinator.com/companies/newsblur,normalized_exact
+Coinbase,Coinbase,https://www.ycombinator.com/companies/coinbase,normalized_exact
+Submittable,Submittable,https://www.ycombinator.com/companies/submittable,normalized_exact
+Mattermark,Mattermark,https://www.ycombinator.com/companies/mattermark,normalized_exact
+Zapier,Zapier,https://www.ycombinator.com/companies/zapier,normalized_exact
+VoiceGem,VoiceGem,https://www.ycombinator.com/companies/voicegem,normalized_exact
+BackerKit,BackerKit,https://www.ycombinator.com/companies/backerkit,normalized_exact
+Benchling,Benchling,https://www.ycombinator.com/companies/benchling,normalized_exact
+Flightfox,Flightfox,https://www.ycombinator.com/companies/flightfox,normalized_exact
+Coco Controller,Coco Controller,https://www.ycombinator.com/companies/coco-controller,normalized_exact
+Tastemaker,Tastemaker,https://www.ycombinator.com/companies/tastemaker,normalized_exact
+GoScale,GoScale,https://www.ycombinator.com/companies/goscale,normalized_exact
+RegistryLove,RegistryLove,https://www.ycombinator.com/companies/registrylove,normalized_exact
+Credictive,Credictive,https://www.ycombinator.com/companies/credictive,normalized_exact
+MicroEval,MicroEval,https://www.ycombinator.com/companies/microeval,normalized_exact
+Everyday.me,Everyday.me,https://www.ycombinator.com/companies/everyday-me,normalized_exact
+Celery,Celery,https://www.ycombinator.com/companies/celery,normalized_exact
+Virool,Virool,https://www.ycombinator.com/companies/virool,normalized_exact
+Parallel Universe,Parallel Universe,https://www.ycombinator.com/companies/parallel-universe,normalized_exact
+Viacycle,Viacycle,https://www.ycombinator.com/companies/viacycle,normalized_exact
+Assorted Bits,Assorted Bits,https://www.ycombinator.com/companies/assorted-bits,normalized_exact
+Scoutzie,Scoutzie,https://www.ycombinator.com/companies/scoutzie,normalized_exact
+Vastrm,Vastrm,https://www.ycombinator.com/companies/vastrm,normalized_exact
+Double Robotics,Double Robotics,https://www.ycombinator.com/companies/double-robotics,normalized_exact
+Study Edge,Study Edge,https://www.ycombinator.com/companies/study-edge,normalized_exact
+GetGoing,GetGoing,https://www.ycombinator.com/companies/getgoing,normalized_exact
+Plivo,Plivo,https://www.ycombinator.com/companies/plivo,normalized_exact
+Thread,Thread,https://www.ycombinator.com/companies/thread,normalized_exact
+Light Table/Eve,Light Table/Eve,https://www.ycombinator.com/companies/light-table-eve,normalized_exact
+Svbtle,Svbtle,https://www.ycombinator.com/companies/svbtle,normalized_exact
+Instacart,Instacart,https://www.ycombinator.com/companies/instacart,normalized_exact
+9gag,9gag,https://www.ycombinator.com/companies/9gag,normalized_exact
+StyleUp,StyleUp,https://www.ycombinator.com/companies/styleup,normalized_exact
+CircuitLab,CircuitLab,https://www.ycombinator.com/companies/circuitlab,normalized_exact
+Screenhero,Screenhero,https://www.ycombinator.com/companies/screenhero,normalized_exact
+Scuba,Scuba,https://www.ycombinator.com/companies/interana,normalized_exact
+Appcubator,Appcubator,https://www.ycombinator.com/companies/appcubator,normalized_exact
+North,North,https://www.ycombinator.com/companies/north,normalized_exact
+Swish,Swish,https://www.ycombinator.com/companies/swish,normalized_exact
+PayTango,PayTango,https://www.ycombinator.com/companies/paytango,normalized_exact
+VaycayHero,VaycayHero,https://www.ycombinator.com/companies/vaycayhero,normalized_exact
+BuildZoom,BuildZoom,https://www.ycombinator.com/companies/buildzoom,normalized_exact
+Trainzen,Trainzen,https://www.ycombinator.com/companies/trainzen,normalized_exact
+Padlet,Padlet,https://www.ycombinator.com/companies/padlet,normalized_exact
+Fivetran,Fivetran,https://www.ycombinator.com/companies/fivetran,normalized_exact
+GrepData,GrepData,https://www.ycombinator.com/companies/grepdata,normalized_exact
+Lawdingo,Lawdingo,https://www.ycombinator.com/companies/lawdingo,normalized_exact
+Bitnami,Bitnami,https://www.ycombinator.com/companies/bitnami,normalized_exact
+Cheetah,Cheetah,https://www.ycombinator.com/companies/cheetah,normalized_exact
+Medisas,Medisas,https://www.ycombinator.com/companies/medisas,normalized_exact
+Etleap,Etleap,https://www.ycombinator.com/companies/etleap,normalized_exact
+RoverRide,RoverRide,https://www.ycombinator.com/companies/roverride,normalized_exact
+InfluxData,InfluxData,https://www.ycombinator.com/companies/influxdata,normalized_exact
+Strikingly,Strikingly,https://www.ycombinator.com/companies/strikingly,normalized_exact
+Lollipuff,Lollipuff,https://www.ycombinator.com/companies/lollipuff,normalized_exact
+RADAR,RADAR,https://www.ycombinator.com/companies/radar,normalized_exact
+Meldium,Meldium,https://www.ycombinator.com/companies/meldium,normalized_exact
+BeatDeck,BeatDeck,https://www.ycombinator.com/companies/beatdeck,normalized_exact
+Swapbox,Swapbox,https://www.ycombinator.com/companies/swapbox,normalized_exact
+Experiment,Experiment,https://www.ycombinator.com/companies/experiment,normalized_exact
+Heap,Heap,https://www.ycombinator.com/companies/heap,normalized_exact
+MedXT,MedXT,https://www.ycombinator.com/companies/medxt,normalized_exact
+SimplyInsured,SimplyInsured,https://www.ycombinator.com/companies/simplyinsured,normalized_exact
+FlightCar,FlightCar,https://www.ycombinator.com/companies/flightcar,normalized_exact
+CrowdMed,CrowdMed,https://www.ycombinator.com/companies/crowdmed,normalized_exact
+Wefunder,Wefunder,https://www.ycombinator.com/companies/wefunder,normalized_exact
+Coin,Coin,https://www.ycombinator.com/companies/coin,normalized_exact
+Wevorce,Wevorce,https://www.ycombinator.com/companies/wevorce,normalized_exact
+Kalibrr,Kalibrr,https://www.ycombinator.com/companies/kalibrr,normalized_exact
+Zenefits,Zenefits,https://www.ycombinator.com/companies/zenefits,normalized_exact
+Goldbelly,Goldbelly,https://www.ycombinator.com/companies/goldbelly,normalized_exact
+Logiblock,Logiblock,https://www.ycombinator.com/companies/logiblock,normalized_exact
+Semantics3,Semantics3,https://www.ycombinator.com/companies/semantics3,normalized_exact
+Teespring,Teespring,https://www.ycombinator.com/companies/teespring,normalized_exact
+Airware,Airware,https://www.ycombinator.com/companies/airware,normalized_exact
+Posmetrics,Posmetrics,https://www.ycombinator.com/companies/posmetrics,normalized_exact
+Prophecy Sciences,Prophecy Sciences,https://www.ycombinator.com/companies/prophecy-sciences,normalized_exact
+Watsi,Watsi,https://www.ycombinator.com/companies/watsi,normalized_exact
+7cups,7cups,https://www.ycombinator.com/companies/7cups,normalized_exact
+URX,URX,https://www.ycombinator.com/companies/urx,normalized_exact
+Teleborder,Teleborder,https://www.ycombinator.com/companies/teleborder,normalized_exact
+FanHero,FanHero,https://www.ycombinator.com/companies/fanhero,normalized_exact
+Apptimize,Apptimize,https://www.ycombinator.com/companies/apptimize,normalized_exact
+Asseta,Asseta,https://www.ycombinator.com/companies/asseta,normalized_exact
+Standard Treasury,Standard Treasury,https://www.ycombinator.com/companies/standard-treasury,normalized_exact
+BloomThat,BloomThat,https://www.ycombinator.com/companies/bloomthat,normalized_exact
+StackMachine,StackMachine,https://www.ycombinator.com/companies/stackmachine,normalized_exact
+Hackermeter,Hackermeter,https://www.ycombinator.com/companies/hackermeter,normalized_exact
+Buttercoin,Buttercoin,https://www.ycombinator.com/companies/buttercoin,normalized_exact
+CoreOS,CoreOS,https://www.ycombinator.com/companies/coreos,normalized_exact
+Crowdery,Crowdery,https://www.ycombinator.com/companies/crowdery,normalized_exact
+GoComm,GoComm,https://www.ycombinator.com/companies/gocomm,normalized_exact
+DoorDash,DoorDash,https://www.ycombinator.com/companies/doordash,normalized_exact
+EasyPost,EasyPost,https://www.ycombinator.com/companies/easypost,normalized_exact
+SimpleLegal,SimpleLegal,https://www.ycombinator.com/companies/simplelegal,normalized_exact
+"Estimote, Inc.","Estimote, Inc.",https://www.ycombinator.com/companies/estimote-inc,normalized_exact
+Floobits,Floobits,https://www.ycombinator.com/companies/floobits,normalized_exact
+Glio,Glio,https://www.ycombinator.com/companies/glio,normalized_exact
+Graft Concepts,Graft Concepts,https://www.ycombinator.com/companies/graft-concepts,normalized_exact
+Hum,Hum,https://www.ycombinator.com/companies/hum,normalized_exact
+Cratejoy,Cratejoy,https://www.ycombinator.com/companies/cratejoy,normalized_exact
+SpoonRocket,SpoonRocket,https://www.ycombinator.com/companies/spoonrocket,normalized_exact
+Casetext,Casetext,https://www.ycombinator.com/companies/casetext,normalized_exact
+Layer By Layer,Layer By Layer,https://www.ycombinator.com/companies/layer-by-layer,normalized_exact
+Le Tote,Le Tote,https://www.ycombinator.com/companies/le-tote,normalized_exact
+LocalOn,LocalOn,https://www.ycombinator.com/companies/localon,normalized_exact
+Senic,Senic,https://www.ycombinator.com/companies/senic,normalized_exact
+Meta,Meta,https://www.ycombinator.com/companies/meta,normalized_exact
+One Month,One Month,https://www.ycombinator.com/companies/one-month,normalized_exact
+Panorama Education,Panorama Education,https://www.ycombinator.com/companies/panorama-education,normalized_exact
+Watchsend,Watchsend,https://www.ycombinator.com/companies/watchsend,normalized_exact
+Lob,Lob,https://www.ycombinator.com/companies/lob,normalized_exact
+Amulyte,Amulyte,https://www.ycombinator.com/companies/amulyte,normalized_exact
+RealCrowd,RealCrowd,https://www.ycombinator.com/companies/realcrowd,normalized_exact
+Reebee,Reebee,https://www.ycombinator.com/companies/reebee,normalized_exact
+Arcus,Arcus,https://www.ycombinator.com/companies/arcus,normalized_exact
+Audobox,Audobox,https://www.ycombinator.com/companies/audobox,normalized_exact
+Bop.fm,Bop.fm,https://www.ycombinator.com/companies/bop-fm,normalized_exact
+Butter Systems,Butter Systems,https://www.ycombinator.com/companies/butter-systems,normalized_exact
+StatusPage,StatusPage,https://www.ycombinator.com/companies/statuspage,normalized_exact
+Lumoid,Lumoid,https://www.ycombinator.com/companies/lumoid,normalized_exact
+SoundFocus,SoundFocus,https://www.ycombinator.com/companies/soundfocus,normalized_exact
+True Link,True Link,https://www.ycombinator.com/companies/true-link,normalized_exact
+Datarank,Datarank,https://www.ycombinator.com/companies/datarank,normalized_exact
+Kivo,Kivo,https://www.ycombinator.com/companies/kivo,normalized_exact
+Webflow,Webflow,https://www.ycombinator.com/companies/webflow,normalized_exact
+Weilos,Weilos,https://www.ycombinator.com/companies/weilos,normalized_exact
+WebCake,WebCake,https://www.ycombinator.com/companies/webcake,normalized_exact
+Ixiplay,Ixiplay,https://www.ycombinator.com/companies/ixiplay,normalized_exact
+Echo Locker,Echo Locker,https://www.ycombinator.com/companies/echo-locker,normalized_exact
+42,42,https://www.ycombinator.com/companies/42,normalized_exact
+Abacus,Abacus,https://www.ycombinator.com/companies/abacus,normalized_exact
+Boostable,Boostable,https://www.ycombinator.com/companies/boostable,normalized_exact
+AirHelp,AirHelp,https://www.ycombinator.com/companies/airhelp,normalized_exact
+Two Tap,Two Tap,https://www.ycombinator.com/companies/two-tap,normalized_exact
+Ambition,Ambition,https://www.ycombinator.com/companies/ambition,normalized_exact
+CareMessage,CareMessage,https://www.ycombinator.com/companies/caremessage,normalized_exact
+AptDeco,AptDeco,https://www.ycombinator.com/companies/aptdeco,normalized_exact
+Awesometalk,Awesometalk,https://www.ycombinator.com/companies/awesometalk,normalized_exact
+Bellabeat,Bellabeat,https://www.ycombinator.com/companies/bellabeat,normalized_exact
+Chargehound,Chargehound,https://www.ycombinator.com/companies/chargehound,normalized_exact
+Cambly,Cambly,https://www.ycombinator.com/companies/cambly,normalized_exact
+Futureleague,Futureleague,https://www.ycombinator.com/companies/futureleague,normalized_exact
+Noora Health,Noora Health,https://www.ycombinator.com/companies/noora-health,normalized_exact
+CodeCombat,CodeCombat,https://www.ycombinator.com/companies/codecombat,normalized_exact
+CodeNow,CodeNow,https://www.ycombinator.com/companies/codenow,normalized_exact
+Threadable,Threadable,https://www.ycombinator.com/companies/threadable,normalized_exact
+Cruise,Cruise,https://www.ycombinator.com/companies/cruise,normalized_exact
+Dating Ring,Dating Ring,https://www.ycombinator.com/companies/dating-ring,normalized_exact
+Yumbin,Yumbin,https://www.ycombinator.com/companies/yumbin,normalized_exact
+Drive Pulse,Drive Pulse,https://www.ycombinator.com/companies/drive-pulse,normalized_exact
+Eventjoy,Eventjoy,https://www.ycombinator.com/companies/eventjoy,normalized_exact
+Flexport,Flexport,https://www.ycombinator.com/companies/flexport,normalized_exact
+Axoni,Axoni,https://www.ycombinator.com/companies/axoni,normalized_exact
+Kimono Labs,Kimono Labs,https://www.ycombinator.com/companies/kimono-labs,normalized_exact
+Kuna Systems,Kuna Systems,https://www.ycombinator.com/companies/kuna-systems,normalized_exact
+DevCycle,DevCycle,https://www.ycombinator.com/companies/devcycle,normalized_exact
+MadeSolid,MadeSolid,https://www.ycombinator.com/companies/madesolid,normalized_exact
+Emailio,Emailio,https://www.ycombinator.com/companies/emailio,normalized_exact
+MBX,MBX,https://www.ycombinator.com/companies/mbx,normalized_exact
+Motionlead,Motionlead,https://www.ycombinator.com/companies/motionlead,normalized_exact
+Move Loot,Move Loot,https://www.ycombinator.com/companies/move-loot,normalized_exact
+Next Caller,Next Caller,https://www.ycombinator.com/companies/next-caller,normalized_exact
+HoverChat,HoverChat,https://www.ycombinator.com/companies/hoverchat,normalized_exact
+One Degree,One Degree,https://www.ycombinator.com/companies/one-degree,normalized_exact
+StackLead,StackLead,https://www.ycombinator.com/companies/stacklead,normalized_exact
+Theorem,Theorem,https://www.ycombinator.com/companies/theorem,normalized_exact
+Liftigniter,Liftigniter,https://www.ycombinator.com/companies/liftigniter,normalized_exact
+PiinPoint,PiinPoint,https://www.ycombinator.com/companies/piinpoint,normalized_exact
+PipelineDB,PipelineDB,https://www.ycombinator.com/companies/pipelinedb,normalized_exact
+Povio,Povio,https://www.ycombinator.com/companies/povio,normalized_exact
+Pushbullet,Pushbullet,https://www.ycombinator.com/companies/pushbullet,normalized_exact
+Rickshaw,Rickshaw,https://www.ycombinator.com/companies/rickshaw,normalized_exact
+Rocketrip,Rocketrip,https://www.ycombinator.com/companies/rocketrip,normalized_exact
+Shoobs,Shoobs,https://www.ycombinator.com/companies/shoobs,normalized_exact
+SketchDeck,SketchDeck,https://www.ycombinator.com/companies/sketchdeck,normalized_exact
+MerryMint,MerryMint,https://www.ycombinator.com/companies/merrymint,normalized_exact
+Snapdocs,Snapdocs,https://www.ycombinator.com/companies/snapdocs,normalized_exact
+Shopagram,Shopagram,https://www.ycombinator.com/companies/shopagram,normalized_exact
+Edyn,Edyn,https://www.ycombinator.com/companies/edyn,normalized_exact
+Style Lend,Style Lend,https://www.ycombinator.com/companies/style-lend,normalized_exact
+Guesty,Guesty,https://www.ycombinator.com/companies/guesty,normalized_exact
+Terravion,Terravion,https://www.ycombinator.com/companies/terravion,normalized_exact
+TrueVault,TrueVault,https://www.ycombinator.com/companies/truevault,normalized_exact
+Unicornly,Unicornly,https://www.ycombinator.com/companies/unicornly,normalized_exact
+Weave,Weave,https://www.ycombinator.com/companies/weave,normalized_exact
+Wit.ai,Wit.ai,https://www.ycombinator.com/companies/wit-ai,normalized_exact
+Zesty,Zesty,https://www.ycombinator.com/companies/zesty,normalized_exact
+Zidisha,Zidisha,https://www.ycombinator.com/companies/zidisha,normalized_exact
+Zinc,Zinc,https://www.ycombinator.com/companies/zinc,normalized_exact
+ZowPow,ZowPow,https://www.ycombinator.com/companies/zowpow,normalized_exact
+Algolia,Algolia,https://www.ycombinator.com/companies/algolia,normalized_exact
+Gobble,Gobble,https://www.ycombinator.com/companies/gobble,normalized_exact
+AirPair,AirPair,https://www.ycombinator.com/companies/airpair,normalized_exact
+GBatteries,GBatteries,https://www.ycombinator.com/companies/gbatteries,normalized_exact
+Unbabel,Unbabel,https://www.ycombinator.com/companies/unbabel,normalized_exact
+MixerBox,MixerBox,https://www.ycombinator.com/companies/mixerbox,normalized_exact
+OpenCurriculum,OpenCurriculum,https://www.ycombinator.com/companies/opencurriculum,normalized_exact
+Dyspatch,Dyspatch,https://www.ycombinator.com/companies/dyspatch,normalized_exact
+Whirlscape,Whirlscape,https://www.ycombinator.com/companies/whirlscape,normalized_exact
+Avametric,Avametric,https://www.ycombinator.com/companies/avametric,normalized_exact
+Framed Data,Framed Data,https://www.ycombinator.com/companies/framed-data,normalized_exact
+Immunity Project,Immunity Project,https://www.ycombinator.com/companies/immunity-project,normalized_exact
+Vidpresso,Vidpresso,https://www.ycombinator.com/companies/vidpresso,normalized_exact
+Aptible,Aptible,https://www.ycombinator.com/companies/aptible,normalized_exact
+Zip Phone,Zip Phone,https://www.ycombinator.com/companies/zip-phone,normalized_exact
+Backpack,Backpack,https://www.ycombinator.com/companies/backpack,normalized_exact
+Bannerman,Bannerman,https://www.ycombinator.com/companies/bannerman,normalized_exact
+Parenthoods,Parenthoods,https://www.ycombinator.com/companies/parenthoods,normalized_exact
+SpringWit,SpringWit,https://www.ycombinator.com/companies/springwit,normalized_exact
+Bikanta,Bikanta,https://www.ycombinator.com/companies/bikanta,normalized_exact
+Billforward,Billforward,https://www.ycombinator.com/companies/billforward,normalized_exact
+Bitaccess,Bitaccess,https://www.ycombinator.com/companies/bitaccess,normalized_exact
+Carlypso,Carlypso,https://www.ycombinator.com/companies/carlypso,normalized_exact
+Checkr,Checkr,https://www.ycombinator.com/companies/checkr,normalized_exact
+Clara Labs,Clara Labs,https://www.ycombinator.com/companies/clara-labs,normalized_exact
+Clear,Clear,https://www.ycombinator.com/companies/cleartax,normalized_exact
+Craft Coffee,Craft Coffee,https://www.ycombinator.com/companies/craft-coffee,normalized_exact
+PersistIQ,PersistIQ,https://www.ycombinator.com/companies/persistiq,normalized_exact
+Doblet,Doblet,https://www.ycombinator.com/companies/doblet,normalized_exact
+Owners Circle,Owners Circle,https://www.ycombinator.com/companies/owners-circle,normalized_exact
+Fixed,Fixed,https://www.ycombinator.com/companies/fixed,normalized_exact
+Flaviar,Flaviar,https://www.ycombinator.com/companies/flaviar,normalized_exact
+Flytenow,Flytenow,https://www.ycombinator.com/companies/flytenow,normalized_exact
+Hyperpad,Hyperpad,https://www.ycombinator.com/companies/hyperpad,normalized_exact
+TAXA Biotechnologies,TAXA Biotechnologies,https://www.ycombinator.com/companies/taxa-biotechnologies,normalized_exact
+GovPredict,GovPredict,https://www.ycombinator.com/companies/govpredict,normalized_exact
+Blockspring,Blockspring,https://www.ycombinator.com/companies/blockspring,normalized_exact
+Greentoe,Greentoe,https://www.ycombinator.com/companies/greentoe,normalized_exact
+Hublo,Hublo,https://www.ycombinator.com/companies/hublo,normalized_exact
+VizeraLabs,VizeraLabs,https://www.ycombinator.com/companies/vizeralabs,normalized_exact
+Impraise,Impraise,https://www.ycombinator.com/companies/impraise,normalized_exact
+Protocol Labs,Protocol Labs,https://www.ycombinator.com/companies/protocol-labs,normalized_exact
+Kash,Kash,https://www.ycombinator.com/companies/kash,normalized_exact
+Lawn Love,Lawn Love,https://www.ycombinator.com/companies/lawn-love,normalized_exact
+ListRunner,ListRunner,https://www.ycombinator.com/companies/listrunner,normalized_exact
+Replenish,Replenish,https://www.ycombinator.com/companies/replenish,normalized_exact
+MetricWire,MetricWire,https://www.ycombinator.com/companies/metricwire,normalized_exact
+MTailor,MTailor,https://www.ycombinator.com/companies/mtailor,normalized_exact
+Naytev,Naytev,https://www.ycombinator.com/companies/naytev,normalized_exact
+Neptune.io,Neptune.io,https://www.ycombinator.com/companies/neptune-io,normalized_exact
+Alchemy,Alchemy,https://www.ycombinator.com/companies/alchemy,normalized_exact
+Nightingale,Nightingale,https://www.ycombinator.com/companies/nightingale,normalized_exact
+Permutive,Permutive,https://www.ycombinator.com/companies/permutive,normalized_exact
+PicnicAI,PicnicAI,https://www.ycombinator.com/companies/picnicai,normalized_exact
+In Your Corner,In Your Corner,https://www.ycombinator.com/companies/in-your-corner,normalized_exact
+Product Hunt,Product Hunt,https://www.ycombinator.com/companies/product-hunt,normalized_exact
+Cheddar,Cheddar,https://www.ycombinator.com/companies/cheddar,normalized_exact
+Rigetti Computing,Rigetti Computing,https://www.ycombinator.com/companies/rigetti-computing,normalized_exact
+Roost,Roost,https://www.ycombinator.com/companies/roost,normalized_exact
+SFOX,SFOX,https://www.ycombinator.com/companies/sfox,normalized_exact
+UserGems,UserGems,https://www.ycombinator.com/companies/usergems,normalized_exact
+Apto Payments,Apto Payments,https://www.ycombinator.com/companies/apto-payments,normalized_exact
+ShipBob,ShipBob,https://www.ycombinator.com/companies/shipbob,normalized_exact
+Shout,Shout,https://www.ycombinator.com/companies/shout,normalized_exact
+SalesSift,SalesSift,https://www.ycombinator.com/companies/salessift,normalized_exact
+SpotAngels,SpotAngels,https://www.ycombinator.com/companies/spotangels,normalized_exact
+HauteDay,HauteDay,https://www.ycombinator.com/companies/hauteday,normalized_exact
+Tenjin,Tenjin,https://www.ycombinator.com/companies/tenjin,normalized_exact
+Paid,Paid,https://www.ycombinator.com/companies/paid,normalized_exact
+Think Gaming,Think Gaming,https://www.ycombinator.com/companies/think-gaming,normalized_exact
+Hive,Hive,https://www.ycombinator.com/companies/hive,normalized_exact
+Payable,Payable,https://www.ycombinator.com/companies/payable,normalized_exact
+Tinker,Tinker,https://www.ycombinator.com/companies/tinker,normalized_exact
+Tule,Tule,https://www.ycombinator.com/companies/tule,normalized_exact
+Roomstorm,Roomstorm,https://www.ycombinator.com/companies/roomstorm,normalized_exact
+Weave,Weave,https://www.ycombinator.com/companies/weave-2,normalized_exact
+Whirl,Whirl,https://www.ycombinator.com/companies/whirl,normalized_exact
+Women.com,Women.com,https://www.ycombinator.com/companies/women-com,normalized_exact
+Zoomer,Zoomer,https://www.ycombinator.com/companies/zoomer,normalized_exact
+Beep,Beep,https://www.ycombinator.com/companies/beep,normalized_exact
+Front,Front,https://www.ycombinator.com/companies/front,normalized_exact
+Cognito,Cognito,https://www.ycombinator.com/companies/cognito,normalized_exact
+Ginkgo Bioworks,Ginkgo Bioworks,https://www.ycombinator.com/companies/ginkgo-bioworks,normalized_exact
+Helion Energy,Helion Energy,https://www.ycombinator.com/companies/helion-energy,normalized_exact
+Oklo,Oklo,https://www.ycombinator.com/companies/oklo,normalized_exact
+Bayes Impact,Bayes Impact,https://www.ycombinator.com/companies/bayes-impact,normalized_exact
+Zenamins,Zenamins,https://www.ycombinator.com/companies/zenamins,normalized_exact
+One Codex,One Codex,https://www.ycombinator.com/companies/one-codex,normalized_exact
+Ravti,Ravti,https://www.ycombinator.com/companies/ravti,normalized_exact
+Sliced Investing,Sliced Investing,https://www.ycombinator.com/companies/sliced-investing,normalized_exact
+Unwind Me,Unwind Me,https://www.ycombinator.com/companies/unwind-me,normalized_exact
+Notable Labs,Notable Labs,https://www.ycombinator.com/companies/notable-labs,normalized_exact
+Qventus,Qventus,https://www.ycombinator.com/companies/qventus,normalized_exact
+3dot,3dot,https://www.ycombinator.com/companies/3dot,normalized_exact
+Final,Final,https://www.ycombinator.com/companies/final,normalized_exact
+Pomello,Pomello,https://www.ycombinator.com/companies/pomello,normalized_exact
+Tech in Asia,Tech in Asia,https://www.ycombinator.com/companies/tech-in-asia,normalized_exact
+20n,20n,https://www.ycombinator.com/companies/20n,normalized_exact
+Akido Labs,Akido Labs,https://www.ycombinator.com/companies/akido-labs,normalized_exact
+Mezmo,Mezmo,https://www.ycombinator.com/companies/mezmo,normalized_exact
+Smyte,Smyte,https://www.ycombinator.com/companies/smyte,normalized_exact
+Magic,Magic,https://www.ycombinator.com/companies/magic,normalized_exact
+Bizzy,Bizzy,https://www.ycombinator.com/companies/bizzy,normalized_exact
+Bluesmart,Bluesmart,https://www.ycombinator.com/companies/bluesmart,normalized_exact
+Booktrope,Booktrope,https://www.ycombinator.com/companies/booktrope,normalized_exact
+Bright,Bright,https://www.ycombinator.com/companies/bright,normalized_exact
+Numerion Labs,Numerion Labs,https://www.ycombinator.com/companies/numerion-labs,normalized_exact
+Cribspot,Cribspot,https://www.ycombinator.com/companies/cribspot,normalized_exact
+CyberFend,CyberFend,https://www.ycombinator.com/companies/cyberfend,normalized_exact
+Democracy Earth,Democracy Earth,https://www.ycombinator.com/companies/democracy-earth,normalized_exact
+The Human Utility,The Human Utility,https://www.ycombinator.com/companies/the-human-utility,normalized_exact
+Zeitview,Zeitview,https://www.ycombinator.com/companies/zeitview,normalized_exact
+Bankjoy,Bankjoy,https://www.ycombinator.com/companies/bankjoy,normalized_exact
+GiveMeTap,GiveMeTap,https://www.ycombinator.com/companies/givemetap,normalized_exact
+SparkGift,SparkGift,https://www.ycombinator.com/companies/sparkgift,normalized_exact
+GroupAhead,GroupAhead,https://www.ycombinator.com/companies/groupahead,normalized_exact
+GrubMarket,GrubMarket,https://www.ycombinator.com/companies/grubmarket,normalized_exact
+WorkLife,WorkLife,https://www.ycombinator.com/companies/worklife,normalized_exact
+HigherMe,HigherMe,https://www.ycombinator.com/companies/higherme,normalized_exact
+Instavest,Instavest,https://www.ycombinator.com/companies/instavest,normalized_exact
+Kickpay,Kickpay,https://www.ycombinator.com/companies/kickpay,normalized_exact
+Labdoor,Labdoor,https://www.ycombinator.com/companies/labdoor,normalized_exact
+Platzi,Platzi,https://www.ycombinator.com/companies/platzi,normalized_exact
+Omniref,Omniref,https://www.ycombinator.com/companies/omniref,normalized_exact
+Open Listings,Open Listings,https://www.ycombinator.com/companies/open-listings,normalized_exact
+Pachyderm,Pachyderm,https://www.ycombinator.com/companies/pachyderm,normalized_exact
+Pakible,Pakible,https://www.ycombinator.com/companies/pakible,normalized_exact
+Paperspace,Paperspace,https://www.ycombinator.com/companies/paperspace,normalized_exact
+BuildScience,BuildScience,https://www.ycombinator.com/companies/buildscience,normalized_exact
+ReadMe,ReadMe,https://www.ycombinator.com/companies/readme,normalized_exact
+ReSchedule Med,ReSchedule Med,https://www.ycombinator.com/companies/reschedule-med,normalized_exact
+Shift Messenger,Shift Messenger,https://www.ycombinator.com/companies/shift-messenger,normalized_exact
+Shift Labs,Shift Labs,https://www.ycombinator.com/companies/shift-labs,normalized_exact
+Sails Co.,Sails Co.,https://www.ycombinator.com/companies/sails-co,normalized_exact
+SIRUM,SIRUM,https://www.ycombinator.com/companies/sirum,normalized_exact
+Smarking,Smarking,https://www.ycombinator.com/companies/smarking,normalized_exact
+Tempo,Tempo,https://www.ycombinator.com/companies/tempo,normalized_exact
+TeamNote,TeamNote,https://www.ycombinator.com/companies/teamnote,normalized_exact
+Makrwatch,Makrwatch,https://www.ycombinator.com/companies/makrwatch,normalized_exact
+Mobydish,Mobydish,https://www.ycombinator.com/companies/mobydish,normalized_exact
+Remix,Remix,https://www.ycombinator.com/companies/remix,normalized_exact
+Rare Door,Rare Door,https://www.ycombinator.com/companies/rare-door,normalized_exact
+Underground Cellar,Underground Cellar,https://www.ycombinator.com/companies/underground-cellar,normalized_exact
+Vest,Vest,https://www.ycombinator.com/companies/vest,normalized_exact
+Resolve,Resolve,https://www.ycombinator.com/companies/resolve,normalized_exact
+YesGraph,YesGraph,https://www.ycombinator.com/companies/yesgraph,normalized_exact
+Yhat,Yhat,https://www.ycombinator.com/companies/yhat,normalized_exact
+Bonfire,Bonfire,https://www.ycombinator.com/companies/bonfire,normalized_exact
+WayUp,WayUp,https://www.ycombinator.com/companies/wayup,normalized_exact
+Cleanly,Cleanly,https://www.ycombinator.com/companies/cleanly,normalized_exact
+Dealyze,Dealyze,https://www.ycombinator.com/companies/dealyze,normalized_exact
+Lucira Health,Lucira Health,https://www.ycombinator.com/companies/lucira-health,normalized_exact
+Quantierra,Quantierra,https://www.ycombinator.com/companies/quantierra,normalized_exact
+eBrandvalue,eBrandvalue,https://www.ycombinator.com/companies/ebrandvalue,normalized_exact
+EquipmentShare,EquipmentShare,https://www.ycombinator.com/companies/equipmentshare,normalized_exact
+GitLab,GitLab,https://www.ycombinator.com/companies/gitlab,normalized_exact
+Giveffect,Giveffect,https://www.ycombinator.com/companies/giveffect,normalized_exact
+Glassjar,Glassjar,https://www.ycombinator.com/companies/glassjar,normalized_exact
+Industrial Microbes,Industrial Microbes,https://www.ycombinator.com/companies/industrial-microbes,normalized_exact
+NexTravel,NexTravel,https://www.ycombinator.com/companies/nextravel,normalized_exact
+Level Frames,Level Frames,https://www.ycombinator.com/companies/level-frames,normalized_exact
+Meadow,Meadow,https://www.ycombinator.com/companies/meadow,normalized_exact
+Moltin,Moltin,https://www.ycombinator.com/companies/moltin,normalized_exact
+Nextop,Nextop,https://www.ycombinator.com/companies/nextop,normalized_exact
+Outbound,Outbound,https://www.ycombinator.com/companies/outbound,normalized_exact
+Dabble,Dabble,https://www.ycombinator.com/companies/dabble,normalized_exact
+Pigeonly,Pigeonly,https://www.ycombinator.com/companies/pigeonly,normalized_exact
+Popular Pays,Popular Pays,https://www.ycombinator.com/companies/popular-pays,normalized_exact
+Pretty Instant,Pretty Instant,https://www.ycombinator.com/companies/pretty-instant,normalized_exact
+Priime,Priime,https://www.ycombinator.com/companies/priime,normalized_exact
+Razorpay,Razorpay,https://www.ycombinator.com/companies/razorpay,normalized_exact
+Rescue Forensics,Rescue Forensics,https://www.ycombinator.com/companies/rescue-forensics,normalized_exact
+Seed,Seed,https://www.ycombinator.com/companies/seed,normalized_exact
+SigOpt,SigOpt,https://www.ycombinator.com/companies/sigopt,normalized_exact
+Spoil,Spoil,https://www.ycombinator.com/companies/spoil,normalized_exact
+Standard Cyborg,Standard Cyborg,https://www.ycombinator.com/companies/standard-cyborg,normalized_exact
+Tab,Tab,https://www.ycombinator.com/companies/tab,normalized_exact
+Zenflow,Zenflow,https://www.ycombinator.com/companies/zenflow,normalized_exact
+Transcriptic,Transcriptic,https://www.ycombinator.com/companies/transcriptic,normalized_exact
+Valor Water Analytics,Valor Water Analytics,https://www.ycombinator.com/companies/valor-water-analytics,normalized_exact
+Vanhawks,Vanhawks,https://www.ycombinator.com/companies/vanhawks,normalized_exact
+VetPronto,VetPronto,https://www.ycombinator.com/companies/vetpronto,normalized_exact
+Wink Health,Wink Health,https://www.ycombinator.com/companies/wink-health,normalized_exact
+X-Zell,X-Zell,https://www.ycombinator.com/companies/x-zell,normalized_exact
+Raven Tech,Raven Tech,https://www.ycombinator.com/companies/raven-tech,normalized_exact
+Bagaveev Corporation,Bagaveev Corporation,https://www.ycombinator.com/companies/bagaveev-corporation,normalized_exact
+Lully,Lully,https://www.ycombinator.com/companies/lully,normalized_exact
+Chariot,Chariot,https://www.ycombinator.com/companies/chariot,normalized_exact
+Flip,Flip,https://www.ycombinator.com/companies/flip,normalized_exact
+Tara AI,Tara AI,https://www.ycombinator.com/companies/tara-ai,normalized_exact
+Replika,Replika,https://www.ycombinator.com/companies/replika,normalized_exact
+Automate Ads,Automate Ads,https://www.ycombinator.com/companies/automate-ads,normalized_exact
+NimbleRx,NimbleRx,https://www.ycombinator.com/companies/nimblerx,normalized_exact
+Nomiku,Nomiku,https://www.ycombinator.com/companies/nomiku,normalized_exact
+Spire Health,Spire Health,https://www.ycombinator.com/companies/spire-health,normalized_exact
+ThinAir,ThinAir,https://www.ycombinator.com/companies/thinair,normalized_exact
+Lumi,Lumi,https://www.ycombinator.com/companies/lumi,normalized_exact
+Mashgin,Mashgin,https://www.ycombinator.com/companies/mashgin,normalized_exact
+Shasqi,Shasqi,https://www.ycombinator.com/companies/shasqi,normalized_exact
+Triplebyte,Triplebyte,https://www.ycombinator.com/companies/triplebyte,normalized_exact
+Lugg,Lugg,https://www.ycombinator.com/companies/lugg,normalized_exact
+Teleport,Teleport,https://www.ycombinator.com/companies/teleport,normalized_exact
+Serica,Serica,https://www.ycombinator.com/companies/serica,normalized_exact
+teaBOT,teaBOT,https://www.ycombinator.com/companies/teabot,normalized_exact
+Leaders In Tech,Leaders In Tech,https://www.ycombinator.com/companies/leaders-in-tech,normalized_exact
+Ironclad,Ironclad,https://www.ycombinator.com/companies/ironclad,normalized_exact
+Jopwell,Jopwell,https://www.ycombinator.com/companies/jopwell,normalized_exact
+L.,L.,https://www.ycombinator.com/companies/l,normalized_exact
+New Story,New Story,https://www.ycombinator.com/companies/new-story,normalized_exact
+OpenInvest,OpenInvest,https://www.ycombinator.com/companies/openinvest,normalized_exact
+Gemnote,Gemnote,https://www.ycombinator.com/companies/gemnote,normalized_exact
+Assembly,Assembly,https://www.ycombinator.com/companies/assembly,normalized_exact
+PartnerStack,PartnerStack,https://www.ycombinator.com/companies/partnerstack,normalized_exact
+Roomblocker,Roomblocker,https://www.ycombinator.com/companies/roomblocker,normalized_exact
+ROSS Intelligence,ROSS Intelligence,https://www.ycombinator.com/companies/ross-intelligence,normalized_exact
+Scope AR,Scope AR,https://www.ycombinator.com/companies/scope-ar,normalized_exact
+Second Measure,Second Measure,https://www.ycombinator.com/companies/second-measure,normalized_exact
+SnapMagic,SnapMagic,https://www.ycombinator.com/companies/snapmagic,normalized_exact
+SourceDNA,SourceDNA,https://www.ycombinator.com/companies/sourcedna,normalized_exact
+Vernox,Vernox,https://www.ycombinator.com/companies/vernox,normalized_exact
+Hickory,Hickory,https://www.ycombinator.com/companies/hickory,normalized_exact
+Heroic Labs,Heroic Labs,https://www.ycombinator.com/companies/heroic-labs,normalized_exact
+Airmada,Airmada,https://www.ycombinator.com/companies/airmada,normalized_exact
+Call9,Call9,https://www.ycombinator.com/companies/call9,normalized_exact
+CareLedger,CareLedger,https://www.ycombinator.com/companies/careledger,normalized_exact
+Branch8,Branch8,https://www.ycombinator.com/companies/branch8,normalized_exact
+Confident LIMS,Confident LIMS,https://www.ycombinator.com/companies/confident-lims,normalized_exact
+Convox,Convox,https://www.ycombinator.com/companies/convox,normalized_exact
+Cymmetria,Cymmetria,https://www.ycombinator.com/companies/cymmetria,normalized_exact
+Shotput,Shotput,https://www.ycombinator.com/companies/shotput,normalized_exact
+Eden,Eden,https://www.ycombinator.com/companies/eden,normalized_exact
+Foxpass,Foxpass,https://www.ycombinator.com/companies/foxpass,normalized_exact
+SunFarmer,SunFarmer,https://www.ycombinator.com/companies/sunfarmer,normalized_exact
+Stitch Health,Stitch Health,https://www.ycombinator.com/companies/stitch-health,normalized_exact
+Reach,Reach,https://www.ycombinator.com/companies/reach,normalized_exact
+Tesorio,Tesorio,https://www.ycombinator.com/companies/tesorio,normalized_exact
+Thrive Agritech,Thrive Agritech,https://www.ycombinator.com/companies/thrive-agritech,normalized_exact
+Verge Genomics,Verge Genomics,https://www.ycombinator.com/companies/verge-genomics,normalized_exact
+Afrostream,Afrostream,https://www.ycombinator.com/companies/afrostream,normalized_exact
+Apollo Health,Apollo Health,https://www.ycombinator.com/companies/apollo-health,normalized_exact
+Willing,Willing,https://www.ycombinator.com/companies/willing,normalized_exact
+Bistrobot,Bistrobot,https://www.ycombinator.com/companies/bistrobot,normalized_exact
+Bluecrew,Bluecrew,https://www.ycombinator.com/companies/bluecrew,normalized_exact
+Bodyport,Bodyport,https://www.ycombinator.com/companies/bodyport,normalized_exact
+Appcanary,Appcanary,https://www.ycombinator.com/companies/appcanary,normalized_exact
+Chaldal,Chaldal,https://www.ycombinator.com/companies/chaldal,normalized_exact
+Cloudstitch,Cloudstitch,https://www.ycombinator.com/companies/cloudstitch,normalized_exact
+Sphere Secure Workspace,Sphere Secure Workspace,https://www.ycombinator.com/companies/sphere-secure-workspace,normalized_exact
+Drip Capital,Drip Capital,https://www.ycombinator.com/companies/drip-capital,normalized_exact
+GiveCampus,GiveCampus,https://www.ycombinator.com/companies/givecampus,normalized_exact
+Circle Medical,Circle Medical,https://www.ycombinator.com/companies/circle-medical,normalized_exact
+zPREDICTA,zPREDICTA,https://www.ycombinator.com/companies/zpredicta,normalized_exact
+jEugene,jEugene,https://www.ycombinator.com/companies/jeugene,normalized_exact
+Leada,Leada,https://www.ycombinator.com/companies/leada,normalized_exact
+Locent,Locent,https://www.ycombinator.com/companies/locent,normalized_exact
+Markhor,Markhor,https://www.ycombinator.com/companies/markhor,normalized_exact
+Zeplin,Zeplin,https://www.ycombinator.com/companies/zeplin,normalized_exact
+Microhealth,Microhealth,https://www.ycombinator.com/companies/microhealth,normalized_exact
+Ohm,Ohm,https://www.ycombinator.com/companies/ohm,normalized_exact
+Fountain,Fountain,https://www.ycombinator.com/companies/fountain,normalized_exact
+Oolu,Oolu,https://www.ycombinator.com/companies/oolu,normalized_exact
+Paribus,Paribus,https://www.ycombinator.com/companies/paribus,normalized_exact
+PickTrace,PickTrace,https://www.ycombinator.com/companies/picktrace,normalized_exact
+Prayas Analytics,Prayas Analytics,https://www.ycombinator.com/companies/prayas-analytics,normalized_exact
+Interviewed,Interviewed,https://www.ycombinator.com/companies/interviewed,normalized_exact
+Plate IQ,Plate IQ,https://www.ycombinator.com/companies/plate-iq,normalized_exact
+RedCarpetUp,RedCarpetUp,https://www.ycombinator.com/companies/redcarpetup,normalized_exact
+Reduced Energy Microsystems,Reduced Energy Microsystems,https://www.ycombinator.com/companies/reduced-energy-microsystems,normalized_exact
+Scentbird,Scentbird,https://www.ycombinator.com/companies/scentbird,normalized_exact
+Seva Coffee,Seva Coffee,https://www.ycombinator.com/companies/seva-coffee,normalized_exact
+Shape (ShapeScale),Shape (ShapeScale),https://www.ycombinator.com/companies/shape-shapescale,normalized_exact
+Shred Video,Shred Video,https://www.ycombinator.com/companies/shred-video,normalized_exact
+Xendit,Xendit,https://www.ycombinator.com/companies/xendit,normalized_exact
+Xfers,Xfers,https://www.ycombinator.com/companies/xfers,normalized_exact
+Traversal Networks,Traversal Networks,https://www.ycombinator.com/companies/traversal-networks,normalized_exact
+"80,000 Hours","80,000 Hours",https://www.ycombinator.com/companies/80-000-hours,normalized_exact
+Font Awesome,Font Awesome,https://www.ycombinator.com/companies/font-awesome,normalized_exact
+Go1,Go1,https://www.ycombinator.com/companies/go1,normalized_exact
+Saida,Saida,https://www.ycombinator.com/companies/saida,normalized_exact
+HER,HER,https://www.ycombinator.com/companies/her,normalized_exact
+Maderight,Maderight,https://www.ycombinator.com/companies/maderight,normalized_exact
+Blitz Esports,Blitz Esports,https://www.ycombinator.com/companies/blitz-esports,normalized_exact
+The Ticket Fairy,The Ticket Fairy,https://www.ycombinator.com/companies/the-ticket-fairy,normalized_exact
+Fetch,Fetch,https://www.ycombinator.com/companies/fetch,normalized_exact
+Wheelys Café,Wheelys Café,https://www.ycombinator.com/companies/wheelys-cafe,normalized_exact
+TetraScience,TetraScience,https://www.ycombinator.com/companies/tetrascience,normalized_exact
+Mimir,Mimir,https://www.ycombinator.com/companies/mimir,normalized_exact
+Auro Robotics,Auro Robotics,https://www.ycombinator.com/companies/auro-robotics,normalized_exact
+Klarismo,Klarismo,https://www.ycombinator.com/companies/klarismo,normalized_exact
+Nebia,Nebia,https://www.ycombinator.com/companies/nebia,normalized_exact
+StyleBee,StyleBee,https://www.ycombinator.com/companies/stylebee,normalized_exact
+PlateJoy,PlateJoy,https://www.ycombinator.com/companies/platejoy,normalized_exact
+Bitmovin,Bitmovin,https://www.ycombinator.com/companies/bitmovin,normalized_exact
+Cofactor Genomics,Cofactor Genomics,https://www.ycombinator.com/companies/cofactor-genomics,normalized_exact
+Instawork,Instawork,https://www.ycombinator.com/companies/instawork,normalized_exact
+Eight Sleep,Eight Sleep,https://www.ycombinator.com/companies/eight-sleep,normalized_exact
+Vive,Vive,https://www.ycombinator.com/companies/vive,normalized_exact
+Flirtey (SkyDrop),Flirtey (SkyDrop),https://www.ycombinator.com/companies/flirtey,normalized_exact
+Human Interest,Human Interest,https://www.ycombinator.com/companies/human-interest,normalized_exact
+Halolife,Halolife,https://www.ycombinator.com/companies/halolife,normalized_exact
+Tenant Turner,Tenant Turner,https://www.ycombinator.com/companies/tenant-turner,normalized_exact
+VOIQ,VOIQ,https://www.ycombinator.com/companies/voiq,normalized_exact
+Gigster,Gigster,https://www.ycombinator.com/companies/gigster,normalized_exact
+Mux,Mux,https://www.ycombinator.com/companies/mux,normalized_exact
+Lattice,Lattice,https://www.ycombinator.com/companies/lattice,normalized_exact
+SOUNDBOKS,SOUNDBOKS,https://www.ycombinator.com/companies/soundboks,normalized_exact
+Compgun,Compgun,https://www.ycombinator.com/companies/compgun,normalized_exact
+Deepgram,Deepgram,https://www.ycombinator.com/companies/deepgram,normalized_exact
+Stealth Worker,Stealth Worker,https://www.ycombinator.com/companies/stealth-worker,normalized_exact
+Stilt,Stilt,https://www.ycombinator.com/companies/stilt,normalized_exact
+Magic Instruments,Magic Instruments,https://www.ycombinator.com/companies/magic-instruments,normalized_exact
+Embark Trucks,Embark Trucks,https://www.ycombinator.com/companies/embark-trucks,normalized_exact
+VINEBOX (Usual Beverage Co.),VINEBOX (Usual Beverage Co.),https://www.ycombinator.com/companies/vinebox,normalized_exact
+Yardbook,Yardbook,https://www.ycombinator.com/companies/yardbook,normalized_exact
+Chatfuel,Chatfuel,https://www.ycombinator.com/companies/chatfuel,normalized_exact
+AlphaFlow,AlphaFlow,https://www.ycombinator.com/companies/alphaflow,normalized_exact
+GetAccept,GetAccept,https://www.ycombinator.com/companies/getaccept,normalized_exact
+iSono Health,iSono Health,https://www.ycombinator.com/companies/isono-health,normalized_exact
+Tovala,Tovala,https://www.ycombinator.com/companies/tovala,normalized_exact
+MagicBus,MagicBus,https://www.ycombinator.com/companies/magicbus,normalized_exact
+Mason,Mason,https://www.ycombinator.com/companies/mason,normalized_exact
+Outschool,Outschool,https://www.ycombinator.com/companies/outschool,normalized_exact
+Petcube,Petcube,https://www.ycombinator.com/companies/petcube,normalized_exact
+Daily,Daily,https://www.ycombinator.com/companies/daily,normalized_exact
+Mio,Mio,https://www.ycombinator.com/companies/mio,normalized_exact
+Algoriz,Algoriz,https://www.ycombinator.com/companies/algoriz,normalized_exact
+Focal Systems,Focal Systems,https://www.ycombinator.com/companies/focal-systems,normalized_exact
+Loop Genomics,Loop Genomics,https://www.ycombinator.com/companies/loop-genomics,normalized_exact
+Toymail,Toymail,https://www.ycombinator.com/companies/toymail,normalized_exact
+UpLabs,UpLabs,https://www.ycombinator.com/companies/uplabs,normalized_exact
+WorldCover,WorldCover,https://www.ycombinator.com/companies/worldcover,normalized_exact
+Able Health,Able Health,https://www.ycombinator.com/companies/able-health,normalized_exact
+Truebill,Truebill,https://www.ycombinator.com/companies/truebill,normalized_exact
+Chillabit,Chillabit,https://www.ycombinator.com/companies/chillabit,normalized_exact
+Deako,Deako,https://www.ycombinator.com/companies/deako,normalized_exact
+DoseDr,DoseDr,https://www.ycombinator.com/companies/dosedr,normalized_exact
+Copia,Copia,https://www.ycombinator.com/companies/copia,normalized_exact
+Gigwell,Gigwell,https://www.ycombinator.com/companies/gigwell,normalized_exact
+InnoVein,InnoVein,https://www.ycombinator.com/companies/innovein,normalized_exact
+Inevitable Tech,Inevitable Tech,https://www.ycombinator.com/companies/inevitable-tech,normalized_exact
+LendEDU,LendEDU,https://www.ycombinator.com/companies/lendedu,normalized_exact
+Luminist Labs,Luminist Labs,https://www.ycombinator.com/companies/luminist-labs,normalized_exact
+Meter Feeder,Meter Feeder,https://www.ycombinator.com/companies/meter-feeder,normalized_exact
+MineralSoft,MineralSoft,https://www.ycombinator.com/companies/mineralsoft,normalized_exact
+PocketSuite,PocketSuite,https://www.ycombinator.com/companies/pocketsuite,normalized_exact
+Pulpix,Pulpix,https://www.ycombinator.com/companies/pulpix,normalized_exact
+Revl,Revl,https://www.ycombinator.com/companies/revl,normalized_exact
+Paystack,Paystack,https://www.ycombinator.com/companies/paystack,normalized_exact
+Bus.com,Bus.com,https://www.ycombinator.com/companies/bus-com,normalized_exact
+Unima,Unima,https://www.ycombinator.com/companies/unima,normalized_exact
+Enflux,Enflux,https://www.ycombinator.com/companies/enflux,normalized_exact
+Goodybag,Goodybag,https://www.ycombinator.com/companies/goodybag,normalized_exact
+Open Motors,Open Motors,https://www.ycombinator.com/companies/open-motors,normalized_exact
+Start Closing,Start Closing,https://www.ycombinator.com/companies/start-closing,normalized_exact
+MailTime,MailTime,https://www.ycombinator.com/companies/mailtime,normalized_exact
+Monthli,Monthli,https://www.ycombinator.com/companies/monthli,normalized_exact
+Opentrons,Opentrons,https://www.ycombinator.com/companies/opentrons,normalized_exact
+Castle,Castle,https://www.ycombinator.com/companies/castle,normalized_exact
+Castle,Castle,https://www.ycombinator.com/companies/castle-2,normalized_exact
+Netomi,Netomi,https://www.ycombinator.com/companies/netomi,normalized_exact
+Superside,Superside,https://www.ycombinator.com/companies/superside,normalized_exact
+ConstructVR,ConstructVR,https://www.ycombinator.com/companies/constructvr,normalized_exact
+Function of Beauty,Function of Beauty,https://www.ycombinator.com/companies/function-of-beauty,normalized_exact
+Luciq (formerly Instabug),Luciq (formerly Instabug),https://www.ycombinator.com/companies/luciq,normalized_exact
+Interstate Analytics,Interstate Analytics,https://www.ycombinator.com/companies/interstate-analytics,normalized_exact
+Patchwork Security,Patchwork Security,https://www.ycombinator.com/companies/patchwork-security,normalized_exact
+Pave,Pave,https://www.ycombinator.com/companies/pave,normalized_exact
+Podium,Podium,https://www.ycombinator.com/companies/podium,normalized_exact
+Salt Security,Salt Security,https://www.ycombinator.com/companies/salt-security,normalized_exact
+Apollo.io,Apollo.io,https://www.ycombinator.com/companies/apollo-io,normalized_exact
+Poppy,Poppy,https://www.ycombinator.com/companies/poppy,normalized_exact
+Anchor Health,Anchor Health,https://www.ycombinator.com/companies/anchor-health,normalized_exact
+Thunkable,Thunkable,https://www.ycombinator.com/companies/thunkable,normalized_exact
+Plato,Plato,https://www.ycombinator.com/companies/plato,normalized_exact
+Lynks,Lynks,https://www.ycombinator.com/companies/lynks,normalized_exact
+Emburse,Emburse,https://www.ycombinator.com/companies/emburse,normalized_exact
+Gecko Robotics,Gecko Robotics,https://www.ycombinator.com/companies/gecko-robotics,normalized_exact
+GoLorry,GoLorry,https://www.ycombinator.com/companies/golorry,normalized_exact
+HistoWiz,HistoWiz,https://www.ycombinator.com/companies/histowiz,normalized_exact
+Landed,Landed,https://www.ycombinator.com/companies/landed,normalized_exact
+mRelief,mRelief,https://www.ycombinator.com/companies/mrelief,normalized_exact
+NetBeez,NetBeez,https://www.ycombinator.com/companies/netbeez,normalized_exact
+Redspread,Redspread,https://www.ycombinator.com/companies/redspread,normalized_exact
+Caper,Caper,https://www.ycombinator.com/companies/caper,normalized_exact
+TRAC,TRAC,https://www.ycombinator.com/companies/trac,normalized_exact
